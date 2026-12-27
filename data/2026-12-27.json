@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2026-12-27",
  "date_long": "Sunday 27 December 2026",
- "generated_at": "2026-12-27T17:02:06+00:00",
+ "generated_at": "2026-12-27T17:32:23+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Wolverhampton"
@@ -957,7 +957,7 @@
    "score": 22,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "7/2",
+   "odds": "9/2",
    "jockey": "Shay Farmer",
    "jockey_claim": 5,
    "trainer": "Adam Kirby",
@@ -1062,7 +1062,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "7th"
   },
   {
    "race_id": 955302,
@@ -1076,7 +1076,7 @@
    "score": 22,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "8/1",
+   "odds": "13/2",
    "jockey": "Joe Leavy",
    "jockey_claim": 0,
    "trainer": "K Frost",
@@ -1175,7 +1175,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "4th"
   },
   {
    "race_id": 955296,
@@ -6706,7 +6706,7 @@
    "non_runners": [
     "Karakula Dancer"
    ],
-   "settled": false,
+   "settled": true,
    "top_score": 22,
    "top_horse": "Blue Hill",
    "top_grade": "radar",
@@ -6735,8 +6735,8 @@
      "jockey": "Shay Farmer",
      "jockey_claim": 5,
      "trainer": "Adam Kirby",
-     "odds": "7/2",
-     "odds_dec": 4.5,
+     "odds": "9/2",
+     "odds_dec": 5.5,
      "timeform_stars": 5,
      "commentary": "Improving since joining new yard, shaping well a few times before winning a 12-runner handicap at Lingfield 2 weeks ago before following up under a penalty in a 13-runner handicap (3/1) at this C&D 8 days ago. Should remain very competitive in this higher grade.",
      "history": {
@@ -6849,8 +6849,8 @@
       "jockey_claim": 5,
       "comment": "Prominent, bumped when disputed lead 2f out, narrowly led inside final furlong, asserted towards finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "7th",
+     "today_pos": 7,
      "rank": 1
     },
     {
@@ -6875,8 +6875,8 @@
      "jockey": "Joe Leavy",
      "jockey_claim": 0,
      "trainer": "K Frost",
-     "odds": "8/1",
-     "odds_dec": 9.0,
+     "odds": "13/2",
+     "odds_dec": 7.5,
      "timeform_stars": 3,
      "commentary": "Disappointing on turf since making a winning stable debut over 8.6f here in January but stopped the slide from an easing mark when fourth of 12 at that same C&D 19 days ago. Well treated if able to build on that in a reapplied hood, though has wide stall to contend with.",
      "history": {
@@ -6983,8 +6983,8 @@
       "jockey_claim": 0,
       "comment": "Slowly into stride, headway to lead over 7f out, headed inside final furlong, no extra towards finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 2
     },
     {
@@ -7009,8 +7009,8 @@
      "jockey": "Jack Doughty",
      "jockey_claim": 0,
      "trainer": "Steph Hollinshead",
-     "odds": "25/1",
-     "odds_dec": 26.0,
+     "odds": "50/1",
+     "odds_dec": 51.0,
      "timeform_stars": 2,
      "commentary": "Ex-Irish gelding took a step back in right direction in a first-time visor when 2¾ lengths fourth of 8 to Oxford Circus in handicap at this C&D 15 days ago but will likely need more again if he's to make a greater impact.",
      "history": {
@@ -7117,8 +7117,8 @@
       "jockey_claim": 0,
       "comment": "Disputed lead early, not much room and dropped to mid-division after 1f, headway 2f out, close up over 1f out, no extra well inside final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 3
     },
     {
@@ -7143,8 +7143,8 @@
      "jockey": "H Crouch",
      "jockey_claim": 0,
      "trainer": "M Botti",
-     "odds": "4/1",
-     "odds_dec": 5.0,
+     "odds": "10/3",
+     "odds_dec": 4.333,
      "timeform_stars": 4,
      "commentary": "No better than mid-field in maidens/novices in recent months for Jessica Macey but has improved in handicaps for this yard with a pair of second-placed finishes at Chelmsford (1¼m), headed only late on in a 9-runner race there 10 days ago. Can go well again now sporting cheekpieces.",
      "history": {
@@ -7251,8 +7251,8 @@
       "jockey_claim": 0,
       "comment": "Prominent, led over 8f out, headed over 4f out, led again over 1f out, headed well inside final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 4
     },
     {
@@ -7273,8 +7273,8 @@
      "jockey": "Billy Loughnane",
      "jockey_claim": 0,
      "trainer": "A W Carroll",
-     "odds": "8/1",
-     "odds_dec": 9.0,
+     "odds": "9/2",
+     "odds_dec": 5.5,
      "timeform_stars": 3,
      "commentary": "Scored at Bath in April and held his form into the summer, again emerging with credit when third of 6 in handicap at Nottingham (1¼m, good) when last seen in July. Ran well after a break last season, so not discounted after 150 days off.",
      "history": {
@@ -7380,8 +7380,8 @@
       "jockey_claim": 0,
       "comment": "Chased winner, ridden and two lengths down 2f out, soon outpaced, lost second inside final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 5
     },
     {
@@ -7402,8 +7402,8 @@
      "jockey": "R Havlin",
      "jockey_claim": 0,
      "trainer": "T Faulkner",
-     "odds": "20/1",
-     "odds_dec": 21.0,
+     "odds": "11/1",
+     "odds_dec": 12.0,
      "timeform_stars": 3,
      "commentary": "Three-time C&D winner who had slipped back to his last winning mark when runner-up over C&D at the start of November. Looked a non-stayer upped in trip last time and it'd be no surprise if he was competitive back at this distance.",
      "history": {
@@ -7510,8 +7510,8 @@
       "jockey_claim": 0,
       "comment": "Held up in close third, ridden 2f out, weakened from over 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 6
     },
     {
@@ -7538,8 +7538,8 @@
      "jockey": "Lloyd Applegate",
      "jockey_claim": 7,
      "trainer": "Dr R Newland",
-     "odds": "20/1",
-     "odds_dec": 21.0,
+     "odds": "80/1",
+     "odds_dec": 81.0,
      "timeform_stars": 3,
      "commentary": "Improved to double his tally on final start for James Owen at Kempton (7f) in October. Solid start for new yard when fourth of 11 at Lingfield and shaped as if back in form sporting first-time blinkers when fifth of 7 in handicap at this course (8.6f, 22/1) 12 days ago.",
      "history": {
@@ -7640,8 +7640,8 @@
       "jockey_claim": 7,
       "comment": "Chased leader, ridden and every chance over 1f out, weakened well inside final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "9th",
+     "today_pos": 9,
      "rank": 7
     },
     {
@@ -7666,8 +7666,8 @@
      "jockey": "Cieren Fallon",
      "jockey_claim": 0,
      "trainer": "James Owen",
-     "odds": "6/1",
-     "odds_dec": 7.0,
+     "odds": "11/4",
+     "odds_dec": 3.75,
      "timeform_stars": 4,
      "commentary": "On the up for James Owen and secured a third win (including over C&D) for the yard in 8-runner handicap at Wolverhampton (9.5f) 2 weeks ago. Shaped as if still in decent heart without quite picking up as well as expected when third of 7 in handicap at Southwell (1m) 4 days later. Solid place claims.",
      "history": {
@@ -7780,8 +7780,8 @@
       "jockey_claim": 0,
       "comment": "Chased leaders, ridden 2f out, carried right over 1f out, kept on same pace inside final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 8
     },
     {
@@ -7802,8 +7802,8 @@
      "jockey": "Myla Coppins",
      "jockey_claim": 5,
      "trainer": "A W Carroll",
-     "odds": "12/1",
-     "odds_dec": 13.0,
+     "odds": "18/1",
+     "odds_dec": 19.0,
      "timeform_stars": 3,
      "commentary": "Won 3 times on all-weather last winter and returned to form having dropped back in grade when fifth of 11 in handicap at this course (7f) 20 days ago. Longer trip won't be an issue and he's still on a handy mark if able to build on that.",
      "history": {
@@ -7910,8 +7910,8 @@
       "jockey_claim": 5,
       "comment": "Midfield on outer, shaken up over 2f out, plugged on same pace inside final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "10th",
+     "today_pos": 10,
      "rank": 9
     },
     {
@@ -7938,8 +7938,8 @@
      "jockey": "Finley Marsh",
      "jockey_claim": 0,
      "trainer": "A Wintle",
-     "odds": "16/1",
-     "odds_dec": 17.0,
+     "odds": "80/1",
+     "odds_dec": 81.0,
      "timeform_stars": 2,
      "commentary": "Lost his way in Ireland for Mark Fahey and though he's potentially well treated on his first start for new connections, he has something to prove at present.",
      "history": {
@@ -8050,8 +8050,8 @@
       "jockey_claim": 2,
       "comment": "Towards rear, pushed along early straight, 9th and ridden over 1f out, no impression inside final furlong, never a factor"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "8th",
+     "today_pos": 8,
      "rank": 10
     },
     {
@@ -8076,8 +8076,8 @@
      "jockey": "Marco Ghiani",
      "jockey_claim": 0,
      "trainer": "P D Evans",
-     "odds": "20/1",
-     "odds_dec": 21.0,
+     "odds": "16/1",
+     "odds_dec": 17.0,
      "timeform_stars": 2,
      "commentary": "Winner at Salisbury back in May and returned to form when second at Southwell in a first-time visor in October. Not seen to best effect next time but fewer excuses with blinkers applied when down the field here last time.",
      "history": {
@@ -8172,8 +8172,8 @@
       "jockey_claim": 0,
       "comment": "Handy, pushed along over 2f out, gradually dropped away"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "11th",
+     "today_pos": 11,
      "rank": 11
     }
    ]
