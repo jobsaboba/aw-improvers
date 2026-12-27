@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2026-12-27",
  "date_long": "Sunday 27 December 2026",
- "generated_at": "2026-12-27T13:31:59+00:00",
+ "generated_at": "2026-12-27T14:02:12+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Wolverhampton"
@@ -36,7 +36,7 @@
    "score": 31,
    "grade": "live",
    "grade_label": "Live improver",
-   "odds": "8/1",
+   "odds": "5/1",
    "jockey": "Billy Loughnane",
    "jockey_claim": 0,
    "trainer": "D Loughnane",
@@ -141,7 +141,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "1st"
   },
   {
    "race_id": 955300,
@@ -624,7 +624,7 @@
    "score": 22,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "16/1",
+   "odds": "50/1",
    "jockey": "Hope Regan",
    "jockey_claim": 7,
    "trainer": "D M Loughnane",
@@ -711,7 +711,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "9th"
   },
   {
    "race_id": 955300,
@@ -1189,7 +1189,7 @@
    "score": 21,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "10/1",
+   "odds": "50/1",
    "jockey": "William Carson",
    "jockey_claim": 0,
    "trainer": "A W Carroll",
@@ -1300,7 +1300,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "8th"
   },
   {
    "race_id": 955303,
@@ -1434,7 +1434,7 @@
    "non_runners": [
     "Redhot Whisper"
    ],
-   "settled": false,
+   "settled": true,
    "top_score": 31,
    "top_horse": "Snaafy",
    "top_grade": "live",
@@ -1465,8 +1465,8 @@
      "jockey": "Billy Loughnane",
      "jockey_claim": 0,
      "trainer": "D Loughnane",
-     "odds": "8/1",
-     "odds_dec": 9.0,
+     "odds": "5/1",
+     "odds_dec": 6.0,
      "timeform_stars": 3,
      "commentary": "Back to form when third of 12 in a handicap over 8.6f here 20 days ago and is well berthed to employ usual positive tactics. Not had much racing at 7f but mark is a good one and he could prove hard to peg back if Billy Loughnane on board for the first time gets a bit more from him.",
      "history": {
@@ -1579,8 +1579,8 @@
       "jockey_claim": 0,
       "comment": "Led, ridden over 2f out, kept on well when faced sustained challenge inside final furlong, headed towards finish, ran on"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 1
     },
     {
@@ -1605,8 +1605,8 @@
      "jockey": "Hope Regan",
      "jockey_claim": 7,
      "trainer": "D M Loughnane",
-     "odds": "16/1",
-     "odds_dec": 17.0,
+     "odds": "50/1",
+     "odds_dec": 51.0,
      "timeform_stars": 2,
      "commentary": "Well positioned in a tactical race when belatedly off the mark over C&D at the start of the month. Not so good next time and has work to do with claimer taking over.",
      "history": {
@@ -1701,8 +1701,8 @@
       "jockey_claim": 0,
       "comment": "Slowly away, in rear, some headway final furlong, never dangerous"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "9th",
+     "today_pos": 9,
      "rank": 2
     },
     {
@@ -1723,8 +1723,8 @@
      "jockey": "William Carson",
      "jockey_claim": 0,
      "trainer": "A W Carroll",
-     "odds": "10/1",
-     "odds_dec": 11.0,
+     "odds": "50/1",
+     "odds_dec": 51.0,
      "timeform_stars": 2,
      "commentary": "Won on reappearance in July but hasn't built on that in 5 subsequent runs. 2 of which have been since switching to this stable, though didn't look suited by drop back in trip when fourth of 10 over 6f here 19 days ago. Back up to 7f with fully-fledged rider back aboard.",
      "history": {
@@ -1843,8 +1843,8 @@
       "jockey_claim": 5,
       "comment": "Slowly into stride, in rear, ran on against inside rail final 75 yards, nearest finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "8th",
+     "today_pos": 8,
      "rank": 3
     },
     {
@@ -1866,11 +1866,11 @@
       "p"
      ],
      "official_rating": 59,
-     "jockey": "Finley Marsh",
+     "jockey": "Lewis Edmunds",
      "jockey_claim": 0,
      "trainer": "J Mackie",
-     "odds": "7/1",
-     "odds_dec": 8.0,
+     "odds": "14/1",
+     "odds_dec": 15.0,
      "timeform_stars": 3,
      "commentary": "Recorded fourth win of the year here earlier in the month (3 over C&D) and not without hope on the back of a small rise given his small stable's tremendous form.",
      "history": {
@@ -1971,8 +1971,8 @@
       "jockey_claim": 0,
       "comment": "Chased leaders, closed when not much room over 1f out, switched left entering final furlong, led final 110 yards, ran on"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 4
     },
     {
@@ -1997,8 +1997,8 @@
      "jockey": "Joanna Mason",
      "jockey_claim": 0,
      "trainer": "Mrs R Carr",
-     "odds": "7/2",
-     "odds_dec": 4.5,
+     "odds": "11/4",
+     "odds_dec": 3.75,
      "timeform_stars": 3,
      "commentary": "Second twice at Newcastle over 6f before winning there 8 days ago in a 12-runner handicap. Returns to Wolverhampton where he has won twice over C&D and still feasibly treated stepping back up to 7f.",
      "history": {
@@ -2099,8 +2099,8 @@
       "jockey_claim": 0,
       "comment": "Went to post early, chased leaders, pushed along and headway 2f out, pressed leaders closing stages, ran on well to lead final strides"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 5
     },
     {
@@ -2125,8 +2125,8 @@
      "jockey": "H Crouch",
      "jockey_claim": 0,
      "trainer": "Ollie Sangster",
-     "odds": "2/1",
-     "odds_dec": 3.0,
+     "odds": "11/8",
+     "odds_dec": 2.375,
      "timeform_stars": 5,
      "commentary": "Yet to finish outside the placings in 8 starts since handicapping, winning 3 of them, including career-best effort at Southwell 11 days ago. 3 lb higher here but guaranteed to give his running and be bang there.",
      "history": {
@@ -2233,8 +2233,8 @@
       "jockey_claim": 0,
       "comment": "Midfield, ridden and headway 2f out, switched right and pressed leader over 1f out, forced sustained duel inside final furlong, led narrowly 110yds out, kept on gamely near finish, just held on"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 6
     },
     {
@@ -2367,8 +2367,8 @@
       "jockey_claim": 0,
       "comment": "Mid-division on outside, headway over 3f out, every chance inside final furlong, no extra towards finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "7th",
+     "today_pos": 7,
      "rank": 7
     },
     {
@@ -2389,8 +2389,8 @@
      "jockey": "Cieren Fallon",
      "jockey_claim": 0,
      "trainer": "Miss H C Knight",
-     "odds": "14/1",
-     "odds_dec": 15.0,
+     "odds": "28/1",
+     "odds_dec": 29.0,
      "timeform_stars": 1,
      "commentary": "Moved on by Clive Cox after her debut and has run to a modest level in 2 novices since. Lot more needed on handicap debut.",
      "history": {
@@ -2489,8 +2489,8 @@
       "jockey_claim": 0,
       "comment": "Early pace wide to chase winner, ridden over 2f out, weakened 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 8
     },
     {
@@ -2607,8 +2607,8 @@
       "jockey_claim": 3,
       "comment": "Prominent, ridden over 2f out, weakened from over 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 9
     }
    ]
