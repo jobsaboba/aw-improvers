@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2026-12-27",
  "date_long": "Sunday 27 December 2026",
- "generated_at": "2026-12-27T15:32:07+00:00",
+ "generated_at": "2026-12-27T16:32:15+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Wolverhampton"
@@ -155,7 +155,7 @@
    "score": 28,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "16/1",
+   "odds": "14/1",
    "jockey": "Conor Whiteley",
    "jockey_claim": 5,
    "trainer": "D O'Meara",
@@ -254,7 +254,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "7th"
   },
   {
    "race_id": 955301,
@@ -387,7 +387,7 @@
    "score": 23,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "3/1",
+   "odds": "4/1",
    "jockey": "Laura Pearson",
    "jockey_claim": 0,
    "trainer": "D Loughnane",
@@ -492,7 +492,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "2nd"
   },
   {
    "race_id": 955303,
@@ -725,7 +725,7 @@
    "score": 22,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "9/2",
+   "odds": "40/1",
    "jockey": "William Carson",
    "jockey_claim": 0,
    "trainer": "A W Carroll",
@@ -830,7 +830,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "8th"
   },
   {
    "race_id": 955300,
@@ -844,7 +844,7 @@
    "score": 22,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "11/4",
+   "odds": "13/8",
    "jockey": "Billy Loughnane",
    "jockey_claim": 0,
    "trainer": "D M Loughnane",
@@ -943,7 +943,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "1st"
   },
   {
    "race_id": 955302,
@@ -3988,7 +3988,7 @@
    "verdict": "STUDIOUS bounced back with a C&D success recently and is weighted to follow up with the champion jockey taking over. The Sweet Escape has won 6 times this year including twice at Wolverhampton recently and shaped as if still in good form when third here 15 days ago, so he's feared most, while Hitched returns to the venue where he has 3 C&D wins.",
    "runners_total": 9,
    "non_runners": [],
-   "settled": false,
+   "settled": true,
    "top_score": 28,
    "top_horse": "Caromb",
    "top_grade": "radar",
@@ -4019,8 +4019,8 @@
      "jockey": "Conor Whiteley",
      "jockey_claim": 5,
      "trainer": "D O'Meara",
-     "odds": "16/1",
-     "odds_dec": 17.0,
+     "odds": "14/1",
+     "odds_dec": 15.0,
      "timeform_stars": 2,
      "commentary": "Yet to get going since joining current trainer from France 3 starts ago. First-time visor fitted and now dropped in trip and grade.",
      "history": {
@@ -4127,8 +4127,8 @@
       "jockey_claim": 0,
       "comment": "Dwelt, rear mid-division, pushed along 3f out, no progress"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "7th",
+     "today_pos": 7,
      "rank": 1
     },
     {
@@ -4153,8 +4153,8 @@
      "jockey": "Laura Pearson",
      "jockey_claim": 0,
      "trainer": "D Loughnane",
-     "odds": "3/1",
-     "odds_dec": 4.0,
+     "odds": "4/1",
+     "odds_dec": 5.0,
      "timeform_stars": 4,
      "commentary": "Sixth win of the year came over 9.5f here in December. Shaped as if still in good form when third of 6 also at this track 15 days ago and can make his presence felt down slightly in trip.",
      "history": {
@@ -4267,8 +4267,8 @@
       "jockey_claim": 0,
       "comment": "Held up behind leaders, closed on inside 4f out, pressing for second inside final furlong, held but kept on final 50 yards"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 2
     },
     {
@@ -4289,8 +4289,8 @@
      "jockey": "William Carson",
      "jockey_claim": 0,
      "trainer": "A W Carroll",
-     "odds": "9/2",
-     "odds_dec": 5.5,
+     "odds": "40/1",
+     "odds_dec": 41.0,
      "timeform_stars": 2,
      "commentary": "Won a novice over 11f at Windsor in June (second won next time out) on first start for stable after being claimed from a selling hurdle. Now makes handicap debut on the Flat back down in trip after 181 days off.",
      "history": {
@@ -4403,8 +4403,8 @@
       "jockey_claim": 0,
       "comment": "Prominent, went second 4f out, pressed leader 3f out, ridden over 2f out, headway to lead over 1f out, kept on, always doing enough towards finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "8th",
+     "today_pos": 8,
      "rank": 3
     },
     {
@@ -4429,8 +4429,8 @@
      "jockey": "Billy Loughnane",
      "jockey_claim": 0,
      "trainer": "D M Loughnane",
-     "odds": "11/4",
-     "odds_dec": 3.75,
+     "odds": "13/8",
+     "odds_dec": 2.625,
      "timeform_stars": 5,
      "commentary": "Returned to form when winning a 12-runner handicap over C&D 19 days ago with cheekpieces back on. Only 2 lb higher here and with Billy Loughnane back on board so looks sure to go well.",
      "history": {
@@ -4537,8 +4537,8 @@
       "jockey_claim": 0,
       "comment": "Led early, prominent, led inside final furlong, just held on"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 4
     },
     {
@@ -4559,8 +4559,8 @@
      "jockey": "Mikey Sheehy",
      "jockey_claim": 0,
      "trainer": "A Keatley",
-     "odds": "6/1",
-     "odds_dec": 7.0,
+     "odds": "13/2",
+     "odds_dec": 7.5,
      "timeform_stars": 3,
      "commentary": "Consistent since joining current yard but is yet to win a handicap. Not without hope on the form of recent fourth of 9 in a handicap at Newcastle in November, though the visor worn then is now removed.",
      "history": {
@@ -4655,8 +4655,8 @@
       "jockey_claim": 0,
       "comment": "Mid-division, closed 2f out, ridden in fourth over 1f out, one pace"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 5
     },
     {
@@ -4677,8 +4677,8 @@
      "jockey": "C Lee",
      "jockey_claim": 0,
      "trainer": "Steph Hollinshead",
-     "odds": "33/1",
-     "odds_dec": 34.0,
+     "odds": "14/1",
+     "odds_dec": 15.0,
      "timeform_stars": 3,
      "commentary": "No wins for Michael Keady and then tailed off last of 11 over 1½m on debut for this yard at Southwell in November. Drop back in trip may help.",
      "history": {
@@ -4779,8 +4779,8 @@
       "jockey_claim": 0,
       "comment": "Always towards rear, never on terms"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "9th",
+     "today_pos": 9,
      "rank": 6
     },
     {
@@ -4805,8 +4805,8 @@
      "jockey": "L Morris",
      "jockey_claim": 0,
      "trainer": "D M Simcock",
-     "odds": "7/1",
-     "odds_dec": 8.0,
+     "odds": "8/1",
+     "odds_dec": 9.0,
      "timeform_stars": 4,
      "commentary": "Won over C&D in November, then ran twice more and not disgraced in quick succession at Southwell. Returns to Wolverhampton where has 3 C&D wins and merits respect.",
      "history": {
@@ -4907,8 +4907,8 @@
       "jockey_claim": 0,
       "comment": "Prominent on outer, pushed along 2f out, no extra 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 7
     },
     {
@@ -4929,8 +4929,8 @@
      "jockey": "Roisin Leech",
      "jockey_claim": 7,
      "trainer": "Mrs S Leech",
-     "odds": "14/1",
-     "odds_dec": 15.0,
+     "odds": "40/1",
+     "odds_dec": 41.0,
      "timeform_stars": 1,
      "commentary": "Proved frustrating on Flat and over hurdles for Willie Mullins and hood is now removed for stable debut.",
      "history": {
@@ -5007,8 +5007,8 @@
       "jockey_claim": 0,
       "comment": "Led briefly, soon tracked leader, 2nd halfway, mistake 4 out, ridden in 4th before straight, no extra and weakened"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 8
     },
     {
@@ -5029,8 +5029,8 @@
      "jockey": "Paddy Bradley",
      "jockey_claim": 0,
      "trainer": "C Fellowes",
-     "odds": "16/1",
-     "odds_dec": 17.0,
+     "odds": "11/2",
+     "odds_dec": 6.5,
      "timeform_stars": 2,
      "commentary": "Looked promising on all-weather in 2024 and briefly in 2025 but lesser efforts on turf when last seen 521 days ago and has plenty to prove now.",
      "history": {
@@ -5137,8 +5137,8 @@
       "jockey_claim": null,
       "comment": "Held up rear of mid-division, outpaced over 2f out, edged left and well beaten over 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 9
     }
    ]
