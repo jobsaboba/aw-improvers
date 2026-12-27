@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2026-12-27",
  "date_long": "Sunday 27 December 2026",
- "generated_at": "2026-12-27T14:02:12+00:00",
+ "generated_at": "2026-12-27T15:32:07+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Wolverhampton"
@@ -2630,7 +2630,7 @@
    "non_runners": [
     "Sweet Love"
    ],
-   "settled": false,
+   "settled": true,
    "top_score": 5,
    "top_horse": "Corduroy",
    "top_grade": "thin",
@@ -2661,8 +2661,8 @@
      "jockey": "Jack Doughty",
      "jockey_claim": 0,
      "trainer": "Steph Hollinshead",
-     "odds": "33/1",
-     "odds_dec": 34.0,
+     "odds": "80/1",
+     "odds_dec": 81.0,
      "timeform_stars": 2,
      "commentary": "Still a maiden and hasn't returned from 5 months off in much form. Needs a first-time visor to have a transformative effect.",
      "history": {
@@ -2763,8 +2763,8 @@
       "jockey_claim": 0,
       "comment": "Mounted in chute, awkward start, keen in midfield, ridden over 2f out, weakened over 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "10th",
+     "today_pos": 10,
      "rank": 1
     },
     {
@@ -2785,8 +2785,8 @@
      "jockey": "Lewis Edmunds",
      "jockey_claim": 0,
      "trainer": "Jessica Macey",
-     "odds": "14/1",
-     "odds_dec": 15.0,
+     "odds": "12/1",
+     "odds_dec": 13.0,
      "timeform_stars": 3,
      "commentary": "5-time course winner who made a winning debut for this yard over C&D in August and backed that up with good third of 9 at Newcastle the following month. Shaped as if better for the run after 11 weeks off when seventh of 12 at Southwell recently and he remains on a workable mark.",
      "history": {
@@ -2887,8 +2887,8 @@
       "jockey_claim": 0,
       "comment": "Front mid-division, ridden 2f out, weakened 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "9th",
+     "today_pos": 9,
      "rank": 2
     },
     {
@@ -2913,8 +2913,8 @@
      "jockey": "R Havlin",
      "jockey_claim": 0,
      "trainer": "R T Phillips",
-     "odds": "7/2",
-     "odds_dec": 4.5,
+     "odds": "11/4",
+     "odds_dec": 3.75,
      "timeform_stars": 5,
      "commentary": "Left his first 2 handicap efforts well behind when narrowly denied over C&D in September. Backed that up with a couple of fourth-placed efforts since (visored on latest) and he looks set to go close having eased further in the weights.",
      "history": {
@@ -3009,8 +3009,8 @@
       "jockey_claim": 0,
       "comment": "Led, ridden over 2f out, headed inside final furlong, weakened and lost two places close home"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 3
     },
     {
@@ -3035,8 +3035,8 @@
      "jockey": "William Carson",
      "jockey_claim": 0,
      "trainer": "A W Carroll",
-     "odds": "10/1",
-     "odds_dec": 11.0,
+     "odds": "13/2",
+     "odds_dec": 7.5,
      "timeform_stars": 3,
      "commentary": "Dual course winner for Michael Bell in spring 2025. Still finding his feet for this yard but offered something to work on with hood reapplied when seventh of 14 at Lingfield (1¼m) and isn't written off returned to 1½m.",
      "history": {
@@ -3125,8 +3125,8 @@
       "jockey_claim": 0,
       "comment": "Towards rear, ridden and plenty to do 2f out, stayed on inside final furlong, never nearer"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "7th",
+     "today_pos": 7,
      "rank": 4
     },
     {
@@ -3151,8 +3151,8 @@
      "jockey": "K Shoemark",
      "jockey_claim": 0,
      "trainer": "R Menzies",
-     "odds": "12/1",
-     "odds_dec": 13.0,
+     "odds": "14/1",
+     "odds_dec": 15.0,
      "timeform_stars": 3,
      "commentary": "Opened her account in a 3-y-o C&D handicap in April. Went into her shell a little bit during the middle of the year but much more like it in cheekpieces of late, runner-up twice back here. Reported to have lost her action over C&D earlier in the month so needs to bounce back.",
      "history": {
@@ -3253,8 +3253,8 @@
       "jockey_claim": 0,
       "comment": "Always towards rear, never in contention"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 5
     },
     {
@@ -3279,8 +3279,8 @@
      "jockey": "Cieren Fallon",
      "jockey_claim": 0,
      "trainer": "M D I Usher",
-     "odds": "4/1",
-     "odds_dec": 5.0,
+     "odds": "5/1",
+     "odds_dec": 6.0,
      "timeform_stars": 3,
      "commentary": "Landed his first win away from this venue when tackling 1½m for the first time at Lingfield in September. Sent off favourite but ran just a fair race despite a gallop that should have suited him well when sixth of 12 at this course (9.5f) last month. Each-way claims back up in trip.",
      "history": {
@@ -3369,8 +3369,8 @@
       "jockey_claim": 0,
       "comment": "Mid-division, effort 2f out, never on terms"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 6
     },
     {
@@ -3397,8 +3397,8 @@
      "jockey": "Tyler Heard",
      "jockey_claim": 0,
      "trainer": "J Mackie",
-     "odds": "8/1",
-     "odds_dec": 9.0,
+     "odds": "7/1",
+     "odds_dec": 8.0,
      "timeform_stars": 2,
      "commentary": "Sixteen runs since last win in 2025 but again ran creditably sixth of 10 over C&D 12 days ago. Will probably find a few too strong again.",
      "history": {
@@ -3487,8 +3487,8 @@
       "jockey_claim": 7,
       "comment": "Held up towards rear, headway over 1f out, not trouble leaders"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 7
     },
     {
@@ -3513,8 +3513,8 @@
      "jockey": "L Morris",
      "jockey_claim": 0,
      "trainer": "D Flood",
-     "odds": "6/1",
-     "odds_dec": 7.0,
+     "odds": "10/1",
+     "odds_dec": 11.0,
      "timeform_stars": 4,
      "commentary": "Made a positive start for current connections, winning in September at Ffos Las and then beaten only by a well-treated rival at Chelmsford early last month. Raced too freely in reapplied cheekpieces at Lingfield 5 weeks ago and now heads up in trip with the headgear discarded.",
      "history": {
@@ -3597,8 +3597,8 @@
       "jockey_claim": 0,
       "comment": "Took keen hold, prominent, ridden over 2f out, every chance over 1f out, weakened inside final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 8
     },
     {
@@ -3715,8 +3715,8 @@
       "jockey_claim": 3,
       "comment": "In touch on inside, pushed along over 3f out, no impression over 1f out, weakened inside final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "11th",
+     "today_pos": 11,
      "rank": 9
     },
     {
@@ -3833,8 +3833,8 @@
       "jockey_claim": 0,
       "comment": "Chased leaders, outpaced 3f out, no impression final 2f"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 10
     },
     {
@@ -3859,8 +3859,8 @@
      "jockey": "Billy Loughnane",
      "jockey_claim": 0,
      "trainer": "P Morris",
-     "odds": "6/1",
-     "odds_dec": 7.0,
+     "odds": "4/1",
+     "odds_dec": 5.0,
      "timeform_stars": 3,
      "commentary": "Course winner who found the steady pace against him dropped back significantly in trip when fifth of 10 over C&D earlier in the month. Losing run in this sphere goes back to 2023 so others more appealing despite the booking of Loughnane.",
      "history": {
@@ -3967,8 +3967,8 @@
       "jockey_claim": 5,
       "comment": "Held up towards rear, kept on inside final furlong, never dangerous"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "8th",
+     "today_pos": 8,
      "rank": 11
     }
    ]
