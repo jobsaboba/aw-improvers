@@ -66,14 +66,25 @@ function renderDateNav() {
   const newer = $("#newerBtn");
   older.disabled = i < 0 || i >= days.length - 1;
   newer.disabled = i <= 0;
-  older.onclick = () => { if (!older.disabled) selectDay(days[i + 1].date); };
-  newer.onclick = () => { if (!newer.disabled) selectDay(days[i - 1].date); };
+  older.onclick = () => {
+    if (older.disabled) return;
+    window.scrollTo({top: 0, behavior: "smooth"});
+    selectDay(days[i + 1].date);
+  };
+  newer.onclick = () => {
+    if (newer.disabled) return;
+    window.scrollTo({top: 0, behavior: "smooth"});
+    selectDay(days[i - 1].date);
+  };
   const sel = $("#dateSelect");
   sel.innerHTML = days.map((d) =>
-    `<option value="${esc(d.date)}">${esc(shortDate(d.date))} · ${esc((d.meetings || []).join(", "))} · ${num(d.flagged)} flagged</option>`
+    `<option value="${esc(d.date)}">${esc(shortDate(d.date))} · ${esc((d.meetings || []).join(", "))} (${num(d.flagged)})</option>`
   ).join("");
   sel.value = state.current;
-  sel.onchange = () => selectDay(sel.value);
+  sel.onchange = () => {
+    window.scrollTo({top: 0, behavior: "smooth"});
+    selectDay(sel.value);
+  };
 }
 
 function renderHero() {
@@ -619,6 +630,7 @@ function wireEvents() {
 
 async function init() {
   wireEvents();
+  if (!navigator.onLine) $("#offlineBanner").hidden = false;
   try {
     state.idx = await getJson("data/index.json");
   } catch (err) {
