@@ -1,0 +1,114 @@
+{
+ "app": "aw-improvers",
+ "generated_at": "2026-12-27T08:57:46+00:00",
+ "latest": "2026-12-27",
+ "days": [
+  {
+   "date": "2026-12-27",
+   "meetings": [
+    "Wolverhampton"
+   ],
+   "races": 6,
+   "runners": 63,
+   "flagged": 12
+  },
+  {
+   "date": "2026-12-26",
+   "meetings": [
+    "Lingfield",
+    "Wolverhampton"
+   ],
+   "races": 12,
+   "runners": 86,
+   "flagged": 25
+  },
+  {
+   "date": "2026-12-22",
+   "meetings": [
+    "Wolverhampton"
+   ],
+   "races": 8,
+   "runners": 65,
+   "flagged": 14
+  },
+  {
+   "date": "2026-12-21",
+   "meetings": [
+    "Wolverhampton"
+   ],
+   "races": 7,
+   "runners": 58,
+   "flagged": 14
+  },
+  {
+   "date": "2026-12-20",
+   "meetings": [
+    "Lingfield"
+   ],
+   "races": 7,
+   "runners": 66,
+   "flagged": 13
+  },
+  {
+   "date": "2026-12-19",
+   "meetings": [
+    "Newcastle",
+    "Wolverhampton"
+   ],
+   "races": 15,
+   "runners": 140,
+   "flagged": 20
+  },
+  {
+   "date": "2026-12-18",
+   "meetings": [
+    "Dundalk",
+    "Newcastle",
+    "Southwell"
+   ],
+   "races": 20,
+   "runners": 204,
+   "flagged": 41
+  },
+  {
+   "date": "2026-12-17",
+   "meetings": [
+    "Chelmsford City",
+    "Lingfield"
+   ],
+   "races": 12,
+   "runners": 89,
+   "flagged": 17
+  },
+  {
+   "date": "2026-12-16",
+   "meetings": [
+    "Dundalk",
+    "Kempton",
+    "Southwell"
+   ],
+   "races": 20,
+   "runners": 214,
+   "flagged": 50
+  },
+  {
+   "date": "2026-12-15",
+   "meetings": [
+    "Wolverhampton"
+   ],
+   "races": 7,
+   "runners": 71,
+   "flagged": 13
+  },
+  {
+   "date": "2026-12-14",
+   "meetings": [
+    "Lingfield",
+    "Wolverhampton"
+   ],
+   "races": 14,
+   "runners": 118,
+   "flagged": 27
+  }
+ ]
+}

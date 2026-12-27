@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#07131d">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="AW Improvers">
+<meta name="description" content="AW Improvers — probable improvers in the day's all-weather handicaps, built from last-run in-running notes, distance drops, claiming jockeys and weight changes.">
+<title>AW Improvers — probable improvers in all-weather handicaps</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="icons/icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <img class="logo" src="icons/icon-192.png" alt="AW Improvers icon">
+    <div class="brandtext">
+      <div class="brandname">AW <b>Improvers</b></div>
+      <div class="tagline">all-weather handicaps · last-run notes · trip / claim / weight</div>
+    </div>
+  </div>
+  <div class="top-actions">
+    <button class="ghostbtn" id="installBtn" hidden>Install</button>
+    <button class="iconbtn" id="reloadBtn" title="Reload data" aria-label="Reload data">⟳</button>
+  </div>
+</header>
+
+<div class="banner" id="installBanner" hidden>
+  <b>Add to Home Screen</b> — iPhone: Share ⬆️ → Add to Home Screen · Android Chrome: ⋮ → Add to Home screen
+</div>
+<div class="banner blue" id="offlineBanner" hidden>Offline — showing the last downloaded day.</div>
+
+<main class="wrap">
+  <section class="hero" id="hero">
+    <div class="hero-main">
+      <div class="eyebrow" id="heroEyebrow">ALL-WEATHER IMPROVER RADAR</div>
+      <h1 id="heroTitle">Loading the day’s cards…</h1>
+      <p class="hero-sub" id="heroSub">Reading last-run notes, trip changes and claiming allowances.</p>
+    </div>
+    <div class="hero-kpis" id="heroKpis"></div>
+  </section>
+
+  <div class="topcall" id="topCall" hidden></div>
+
+  <nav class="tabs" role="tablist" aria-label="App sections">
+    <button class="tab on" data-tab="day" role="tab" aria-selected="true">Day</button>
+    <button class="tab" data-tab="radar" role="tab" aria-selected="false">Radar <span class="tabbadge" id="radarCount">0</span></button>
+    <button class="tab" data-tab="rules" role="tab" aria-selected="false">How it works</button>
+  </nav>
+
+  <!-- ============================== DAY ============================== -->
+  <section id="tab-day" class="tabpane">
+    <div class="daybar">
+      <div class="datenav">
+        <button class="navbtn" id="olderBtn" title="Previous day with racing" aria-label="Previous day">‹</button>
+        <select id="dateSelect" class="dateselect" aria-label="Choose a day"></select>
+        <button class="navbtn" id="newerBtn" title="Next day with racing" aria-label="Next day">›</button>
+      </div>
+      <div class="dayline" id="dayLine"></div>
+    </div>
+
+    <div class="summary" id="summary"></div>
+    <div class="racejump" id="raceJump" aria-label="Jump to a race"></div>
+
+    <div class="toolbar">
+      <div class="searchwrap">
+        <span class="searchicon" aria-hidden="true">⌕</span>
+        <input id="search" type="search" autocomplete="off" placeholder="Horse, jockey, trainer or race…" aria-label="Search the card">
+      </div>
+      <button id="onlyFlagged" class="toggle" aria-pressed="false" title="Show only runners with 18+ improver points">
+        <span class="switch"><span class="knob"></span></span>
+        Improvers only
+      </button>
+    </div>
+
+    <div id="races"><div class="empty">Loading…</div></div>
+  </section>
+
+  <!-- ============================= RADAR ============================= -->
+  <section id="tab-radar" class="tabpane" hidden>
+    <div class="sectionhead">
+      <div>
+        <div class="eyebrow">DAY RADAR</div>
+        <h2 id="radarTitle">Probable improvers</h2>
+        <p class="muted" id="radarSub">Runners who cleared the 18-point improver bar, best first.</p>
+      </div>
+      <div class="fchips" id="radarFilters" role="group" aria-label="Filter radar by grade">
+        <button class="fchip on" data-grade="all">All</button>
+        <button class="fchip" data-grade="live">Live+</button>
+        <button class="fchip" data-grade="radar">On the radar</button>
+      </div>
+    </div>
+    <div id="radarList"></div>
+    <p class="footnote">Points rank the strength of the improver case — they are not a win probability. Prices are the racecard forecast odds and did not affect the score.</p>
+  </section>
+
+  <!-- ============================= RULES ============================= -->
+  <section id="tab-rules" class="tabpane" hidden>
+    <div class="sectionhead">
+      <div>
+        <div class="eyebrow">THE MODEL</div>
+        <h2>How a runner becomes a probable improver</h2>
+        <p class="muted">Every point is shown on the runner. No black box, no odds bias, no betting stake.</p>
+      </div>
+    </div>
+
+    <div class="rulegrid">
+      <section class="card stepcard">
+        <div class="rnum">1</div>
+        <h3>Find the day’s all-weather handicaps</h3>
+        <p>Every UK &amp; Ireland all-weather meeting is checked — Wolverhampton, Kempton, Lingfield, Southwell, Chelmsford City, Newcastle and Dundalk — and every flat handicap (including nurseries) on the card is scanned. Turf-only meetings, maidens, novices, sellers and jumps races are ignored.</p>
+      </section>
+      <section class="card stepcard">
+        <div class="rnum">2</div>
+        <h3>Check every declared runner</h3>
+        <p>Non-runners and withdrawals are dropped. Each declared horse is read from the racecard: weight, official rating, draw, form, jockey, trainer and any claiming allowance.</p>
+      </section>
+      <section class="card stepcard">
+        <div class="rnum">3</div>
+        <h3>Pull the previous-run note</h3>
+        <p>The most recent completed run before today gives the in-running comment (the Timeform / Sporting Life ride description), finishing position, field size, trip, class, weight, mark, SP and rider. The old racecard supplies that rider’s claiming allowance.</p>
+      </section>
+      <section class="card stepcard">
+        <div class="rnum">4</div>
+        <h3>Weigh the excuse against today’s changes</h3>
+        <p>A hard-luck story counts for most. Then the model checks what has changed: a shorter trip, a claiming jockey, less weight to carry, a drop in class or mark, and proven course-and-distance form. Everything is added up into one transparent score.</p>
+      </section>
+    </div>
+
+    <section class="card">
+      <div class="cardhead"><span>Points — run notes from the last run</span><span class="tiny">read from the comment + finishing position</span></div>
+      <div class="tablewrap">
+        <table class="ptable">
+          <thead><tr><th>Signal</th><th class="pts">Points</th><th>How it is spotted</th></tr></thead>
+          <tbody>
+            <tr><td>Hard-luck story</td><td class="pts pos">+26</td><td>Strong excuse (“short of room”, “not clear run”, “checked”, “hampered”, “blocked”, “denied”…) <em>and</em> was in contention, closed late, or finished in the top five.</td></tr>
+            <tr><td>Trouble in running</td><td class="pts pos">+16</td><td>Same strong excuse but not clearly in contention and not never-involved. A clear excuse still counts.</td></tr>
+            <tr><td>Won despite trouble</td><td class="pts pos">+12</td><td>Strong excuse and still won — credit, but the horse already got the result.</td></tr>
+            <tr><td>Trouble but never involved</td><td class="pts pos">+8</td><td>Excuse in a run where the horse never reached a challenging position.</td></tr>
+            <tr><td>Slow start, recovered</td><td class="pts pos">+10</td><td>Dwelt / slowly away / awkward start and then showed late headway or got into the race. <b>+4</b> more if it ran on late.</td></tr>
+            <tr><td>Slow start, late headway but never dangerous</td><td class="pts pos">+6</td><td>Recovered some ground but the comment still says never dangerous / never involved.</td></tr>
+            <tr><td>Slow start, no recovery</td><td class="pts pos">+1</td><td>Bad start and weakened or was never involved — only a token note.</td></tr>
+            <tr><td>Late headway / kept on</td><td class="pts pos">+7</td><td>“headway”, “kept on”, “ran on”, “stayed on”, “closed”, “nearest finish”, “finished well” (with no negative or stronger excuse).</td></tr>
+            <tr><td>In contention</td><td class="pts pos">+2</td><td>Led, pressed, challenged, prominent, close up, every chance… (not already covered above).</td></tr>
+            <tr><td>Minor trouble in running</td><td class="pts pos">+4</td><td>“not much room”, “bumped”, “carried right/left” — only if the horse was otherwise in the race.</td></tr>
+            <tr><td>Wide / wayward</td><td class="pts pos">+2</td><td>Ran wide or hung, but still showed late progress or was in contention.</td></tr>
+            <tr><td>Weakened / one pace</td><td class="pts neg">−6</td><td>“weakened”, “no extra”, “outpaced”, “one pace”, “no impression”… with no strong excuse.</td></tr>
+            <tr><td>Never involved</td><td class="pts neg">−12</td><td>“never dangerous”, “never in contention”, “always towards rear”, “tailed off”, “eased”… with no strong excuse.</td></tr>
+            <tr><td>Finishing position</td><td class="pts">+4 / +3 / +2 / +1 / −3</td><td>2nd +4 · won +3 · 3rd +2 · 4th or 5th +1 · 8th or worse −3 (excused when a clear hard-luck or recovered slow-start story applies).</td></tr>
+            <tr><td>Fancied last time + hard-luck</td><td class="pts pos">+4</td><td>Last-run SP was 5/2 or shorter and the horse met a strong excuse — the market expected better.</td></tr>
+            <tr><td>Recency</td><td class="pts">+2 / −4</td><td>Ran within 21 days +2 · off the track 60 days or more −4.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="rulegrid two">
+      <section class="card">
+        <div class="cardhead"><span>Points — what changed today</span><span class="tiny">only when the last run was also flat</span></div>
+        <div class="rulelist">
+          <div class="ruleitem"><span class="rkey trip">Trip</span><div><b>Distance drop</b><small>Today’s trip is shorter than the last run: −1.5f or more <b>+14</b> · −0.75f to −1.49f <b>+11</b> · −0.35f to −0.74f <b>+7</b> · −0.12f to −0.34f <b>+4</b>. Stepping up in trip scores 0 — it is shown on the card but not treated as an improver trigger.</small></div></div>
+          <div class="ruleitem"><span class="rkey claim">Claim</span><div><b>Jockey allowance vs last time</b><small>Today’s rider claims 5 lb+ more than last time <b>+11</b> · +3 to +4 lb <b>+8</b> · +1 to +2 lb <b>+4</b> · keeps a 5 lb+ claim <b>+5</b> · keeps a 3–4 lb claim <b>+3</b>. Losing 1–2 lb of allowance <b>−2</b> · losing 3 lb+ <b>−5</b>.</small></div></div>
+          <div class="ruleitem"><span class="rkey weight">Weight</span><div><b>Weight carried</b><small>Declared handicap weight today vs last run: 5 lb+ lighter <b>+6</b> · 2–4 lb lighter <b>+4</b> · 1 lb lighter <b>+2</b> · 3–4 lb heavier <b>−2</b> · 5 lb+ heavier <b>−4</b>. <em>Not scored when either run is an amateur, Q.R. or jump-jockeys race — those weights are inflated.</em></small></div></div>
+          <div class="ruleitem"><span class="rkey class">Class</span><div><b>Class &amp; handicap mark</b><small>Dropping at least one class <b>+6</b> · rising a class <b>−4</b>. Mark 3 lb+ lower <b>+3</b> · 1–2 lb lower <b>+2</b> · 3–4 lb higher <b>−1</b> · 5 lb+ higher <b>−3</b>. Combined class/mark factor is capped at −6 to +8.</small></div></div>
+          <div class="ruleitem"><span class="rkey course">Track</span><div><b>Proven form</b><small>Already a course-and-distance winner <b>+3</b>; otherwise any course or distance win <b>+1</b>.</small></div></div>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="cardhead"><span>Grades</span><span class="tiny">the same scores every day</span></div>
+        <div class="gradelist">
+          <div class="graderow"><span class="grade strong">Strong improver</span><b>45+</b><small>Multiple strong triggers line up: a real hard-luck story plus a clear drop / allowance / mark edge.</small></div>
+          <div class="graderow"><span class="grade live">Live improver</span><b>30–44</b><small>The headline candidates — like Clarissa Eclipse on Boxing Day at 32 pts.</small></div>
+          <div class="graderow"><span class="grade radar">On the radar</span><b>18–29</b><small>Enough of an improver case to flag and watch.</small></div>
+          <div class="graderow"><span class="grade watch">Watch</span><b>12–17</b><small>One small positive or an each-way case with a flaw.</small></div>
+          <div class="graderow"><span class="grade thin">Thin case</span><b>under 12</b><small>No meaningful improver trigger, or more negatives than positives.</small></div>
+          <div class="graderow"><span class="grade none">No previous run</span><b>—</b><small>No completed run before today, so not scored.</small></div>
+        </div>
+        <div class="callout">
+          <b>Why the scores look modest.</b> A hard-luck story on its own is 26 points. The top of a race often sits in the 20s or 30s; 45+ needs the excuse and the today-changes to stack up. When even the best score is under 18, the app says the race has no flagged improver rather than forcing one.
+        </div>
+      </section>
+    </div>
+
+    <section class="card example">
+      <div class="cardhead"><span>Worked example — the “unlucky” note that paid off</span><span class="tiny">30 Nov 2026 → 26 Dec 2026</span></div>
+      <div class="examplebody">
+        <div>
+          <div class="ex-kicker">Wolverhampton · 30 November · Midnite Built Different Handicap (1m 1f 104y)</div>
+          <h3>Clarissa Eclipse — 7th of 11, 2/1 favourite</h3>
+          <blockquote>“Prominent on inside, <b>short or room over 1f out</b>, soon weakened”</blockquote>
+          <p>The comment is a classic hard-luck story: she was prominent, short of room at the point of the race where the race is won, and weakened as a result. She was also a beaten favourite, so the market expected better. That was enough for <b>26 + 4</b> run-note points and a small class/mark nudge — <b>32 points, Live improver</b>, top of the 17:30 Wolverhampton field on Boxing Day.</p>
+          <p>She won the 17:30 at Wolverhampton on 26 December at <b>12/1</b>, beating Borderline Madness by a neck. Open the 26 December card below to see her full working.</p>
+        </div>
+        <div class="ex-side">
+          <div class="exscore"><b>32</b><span>pts</span><em class="grade live">Live improver</em></div>
+          <div class="exmeta">17:30 Wolverhampton · 26 Dec · 12/1</div>
+          <button class="primarybtn" id="exampleBtn">Open 26 Dec card →</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="cardhead"><span>Limits, data and fair warning</span><span class="tiny">read me</span></div>
+      <ul class="plain">
+        <li><b>Source.</b> Sporting Life racecards via the shared full-racing cache (<code>ult_store</code> + <code>cache/res-DATE-RACE.html</code>). The in-running comment is the card’s <code>ride_description</code>; the claiming allowance is <code>jockey_claim</code>.</li>
+        <li><b>Previous-run matching.</b> The latest run strictly before today is used. If that run was over hurdles or in a chase, the comment is still read for excuses, but trip, claim, weight, class and mark comparisons are skipped because they are not like-for-like.</li>
+        <li><b>Amateur / Q.R. races.</b> Those races use inflated weights and no professional claiming allowances. If either the previous run or today is an amateur, Q.R. or jump-jockeys race, weight carried and claim are shown as n/a and not scored; trip, class and mark still are.</li>
+        <li><b>Language is fuzzy.</b> The run-note score is literal phrase matching on human-written comments. “Not much room” is treated differently from “not clear run”, and a horse that edged left is not credited with being hampered. Read the quoted comment yourself.</li>
+        <li><b>Weight is the declared weight.</b> The card weight already reflects the declared rider and conditions; the claiming allowance is shown separately and scored as the change in allowance against the previous rider.</li>
+        <li><b>Odds are not scored.</b> The price is displayed from the card for context only. A 16/1 shot and a 13/8 favourite with the same evidence get the same score.</li>
+        <li><b>Not a tipping service.</b> Points measure the strength of an improver case, not the chance of winning. No profit is promised or implied. Please gamble responsibly — 18+, GamCare 0808 8020 133 or BeGambleAware.</li>
+      </ul>
+    </section>
+  </section>
+</main>
+
+<footer>
+  <b>AW Improvers</b> · all-weather handicaps · last-run notes · distance drops · claiming allowances · weights<br>
+  Scores are evidence ratings, not tips or probabilities · 18+ · built for personal use, not affiliated with Sporting Life or any bookmaker<br>
+  <span id="stamp"></span>
+</footer>
+
+<script src="app.js?v=3" defer></script>
+</body>
+</html>
