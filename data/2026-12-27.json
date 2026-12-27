@@ -2,14 +2,14 @@
  "app": "aw-improvers",
  "date": "2026-12-27",
  "date_long": "Sunday 27 December 2026",
- "generated_at": "2026-12-27T09:00:59+00:00",
+ "generated_at": "2026-12-27T13:02:12+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Wolverhampton"
  ],
  "counts": {
   "races": 6,
-  "runners": 63,
+  "runners": 61,
   "flagged": 12,
   "live_plus": 1,
   "races_flagged": 5,
@@ -19,7 +19,7 @@
   "by_grade": {
    "live": 1,
    "radar": 11,
-   "thin": 40,
+   "thin": 38,
    "watch": 11
   }
  },
@@ -2626,8 +2626,10 @@
    "going": "Standard",
    "surface": "ALLWEATHER",
    "verdict": "Cases can be made for a few of these but BARON WAGSTAFF looks to be getting his act together of late so Richard Phillips' 3-y-o gets the nod to open his account at the expense of Wellwhatshappenin, who raced too freely in first-time headgear last time so is expected to get back on track. Arlecchino's Rex can edge out Lawmans Blis for minor honours.",
-   "runners_total": 12,
-   "non_runners": [],
+   "runners_total": 11,
+   "non_runners": [
+    "Sweet Love"
+   ],
    "settled": false,
    "top_score": 5,
    "top_horse": "Corduroy",
@@ -3012,130 +3014,6 @@
      "rank": 3
     },
     {
-     "horse": "Sweet Love",
-     "slug": "sweet-love",
-     "cloth": 10,
-     "draw": 4,
-     "age": 3,
-     "form": "7-65680",
-     "days": 62,
-     "status": "RUNNER",
-     "doubtful": false,
-     "weight": "8-13",
-     "weight_lbs": 125,
-     "headgear": [],
-     "headgear_codes": [],
-     "official_rating": 48,
-     "jockey": "Marco Ghiani",
-     "jockey_claim": 0,
-     "trainer": "C Johnston",
-     "odds": "14/1",
-     "odds_dec": 15.0,
-     "timeform_stars": 2,
-     "commentary": "Yet to register a victory and always up against it after fluffing the start on first outing for 5 months at Redcar in October (blindfold removed late). Back up in trip but difficult to enthuse over in truth.",
-     "history": {
-      "course_distance_wins": 0,
-      "course_wins": 0,
-      "distance_wins": 0
-     },
-     "score": -2,
-     "grade": "thin",
-     "grade_label": "Thin case",
-     "flagged": false,
-     "factors": [
-      {
-       "kind": "class",
-       "label": "Class / handicap mark",
-       "points": 2,
-       "detail": "OR 50 → 48 (-2)"
-      },
-      {
-       "kind": "weight",
-       "label": "Weight carried",
-       "points": 2,
-       "detail": "8-13 today vs 9-0 last time (-1lb)"
-      },
-      {
-       "kind": "note",
-       "label": "Slow start, no recovery",
-       "points": 1,
-       "detail": "“blindfold off late”"
-      },
-      {
-       "kind": "form",
-       "label": "Well down the field",
-       "points": -3,
-       "detail": "13th/14 last time"
-      },
-      {
-       "kind": "form",
-       "label": "Long layoff",
-       "points": -4,
-       "detail": "62 days since last run"
-      }
-     ],
-     "changes": {
-      "trip": {
-       "delta_f": 2.23,
-       "drop_f": 0.0,
-       "direction": "up",
-       "label": "Up 2.23f",
-       "today": "1m 4f 51y",
-       "last": "1m 2f 1y"
-      },
-      "claim": {
-       "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "Jason Hart"
-      },
-      "weight": {
-       "today": "8-13",
-       "last": "9-0",
-       "delta_lbs": -1,
-       "label": "1lb lighter"
-      },
-      "class": {
-       "today": "6",
-       "last": "6",
-       "delta": 0,
-       "label": "Same class (Cl6)"
-      },
-      "mark": {
-       "today": 48,
-       "last": 50,
-       "delta": -2,
-       "label": "OR 48 (-2 vs last time)"
-      },
-      "flat_prev": true
-     },
-     "last_run": {
-      "date": "2026-10-26",
-      "days_ago": 62,
-      "course": "Redcar",
-      "distance": "1m 2f 1y",
-      "distance_f": 10.0,
-      "race_name": "Market Cross Jewellers Handicap",
-      "class": "6",
-      "run_type": "FLAT",
-      "going": "Heavy",
-      "position": 13,
-      "runners": 14,
-      "result": "13th",
-      "odds": "20/1",
-      "odds_dec": 21.0,
-      "weight": "9-0",
-      "bha": 50,
-      "jockey": "Jason Hart",
-      "jockey_claim": 0,
-      "comment": "Blindfold off late, always toward rear, tailed off and eased over 2f out"
-     },
-     "today_result": "",
-     "today_pos": 0,
-     "rank": 4
-    },
-    {
      "horse": "Infantry Officer",
      "slug": "infantry-officer",
      "cloth": 4,
@@ -3249,7 +3127,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 5
+     "rank": 4
     },
     {
      "horse": "Forever Perfect",
@@ -3377,7 +3255,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 6
+     "rank": 5
     },
     {
      "horse": "Arlecchino's Rex",
@@ -3493,7 +3371,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 7
+     "rank": 6
     },
     {
      "horse": "Late Claim",
@@ -3611,7 +3489,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 8
+     "rank": 7
     },
     {
      "horse": "Wellwhatshappenin",
@@ -3721,7 +3599,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 9
+     "rank": 8
     },
     {
      "horse": "Belltony",
@@ -3839,7 +3717,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 10
+     "rank": 9
     },
     {
      "horse": "Akrivos",
@@ -3957,7 +3835,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 11
+     "rank": 10
     },
     {
      "horse": "Someone's Wish",
@@ -4091,7 +3969,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 12
+     "rank": 11
     }
    ]
   },
@@ -5278,8 +5156,10 @@
    "going": "Standard",
    "surface": "ALLWEATHER",
    "verdict": "SPENT ALL ME MONEY has made a bright start for Hugo Palmer with a win and a pair of runner-up finishes this month, so he is taken to resume winning ways in a change of headgear. Dual course winner Mythical Isle also arrives in good heart and is feared most, with African Spirit also in the mix.",
-   "runners_total": 13,
-   "non_runners": [],
+   "runners_total": 12,
+   "non_runners": [
+    "Lili Marleen"
+   ],
    "settled": false,
    "top_score": 24,
    "top_horse": "African Spirit",
@@ -6324,122 +6204,6 @@
      "rank": 8
     },
     {
-     "horse": "Lili Marleen",
-     "slug": "lili-marleen",
-     "cloth": 10,
-     "draw": 1,
-     "age": 4,
-     "form": "921807",
-     "days": 13,
-     "status": "RUNNER",
-     "doubtful": false,
-     "weight": "9-6",
-     "weight_lbs": 132,
-     "headgear": [
-      "Blinkers"
-     ],
-     "headgear_codes": [
-      "b"
-     ],
-     "official_rating": 56,
-     "jockey": "L Morris",
-     "jockey_claim": 0,
-     "trainer": "Jack Jones",
-     "odds": "12/1",
-     "odds_dec": 13.0,
-     "timeform_stars": 3,
-     "commentary": "Recorded her first win for present stable at Southwell in October. Hasn't gone on from that effort in 3 starts since, though she wasn't discredited when 2¾ lengths seventh of 11 at Lingfield last time and is now only 1 lb above her last winning mark.",
-     "history": {
-      "course_distance_wins": 0,
-      "course_wins": 0,
-      "distance_wins": 0
-     },
-     "score": -2,
-     "grade": "thin",
-     "grade_label": "Thin case",
-     "flagged": false,
-     "factors": [
-      {
-       "kind": "class",
-       "label": "Class / handicap mark",
-       "points": 2,
-       "detail": "OR 57 → 56 (-1)"
-      },
-      {
-       "kind": "form",
-       "label": "Recent run",
-       "points": 2,
-       "detail": "13 days ago"
-      },
-      {
-       "kind": "note",
-       "label": "Weakened / one pace",
-       "points": -6,
-       "detail": "same pace"
-      }
-     ],
-     "changes": {
-      "trip": {
-       "delta_f": 0.64,
-       "drop_f": 0.0,
-       "direction": "up",
-       "label": "Up 0.64f",
-       "today": "1m 142y",
-       "last": "1m 1y"
-      },
-      "claim": {
-       "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "H Crouch"
-      },
-      "weight": {
-       "today": "9-6",
-       "last": "9-6",
-       "delta_lbs": 0,
-       "label": "Same weight"
-      },
-      "class": {
-       "today": "6",
-       "last": "6",
-       "delta": 0,
-       "label": "Same class (Cl6)"
-      },
-      "mark": {
-       "today": 56,
-       "last": 57,
-       "delta": -1,
-       "label": "OR 56 (-1 vs last time)"
-      },
-      "flat_prev": true
-     },
-     "last_run": {
-      "date": "2026-12-14",
-      "days_ago": 13,
-      "course": "Lingfield",
-      "distance": "1m 1y",
-      "distance_f": 8.0,
-      "race_name": "AWC Season 14 Handicap (Div 2)",
-      "class": "6",
-      "run_type": "FLAT",
-      "going": "Standard",
-      "position": 7,
-      "runners": 11,
-      "result": "7th",
-      "odds": "6/1",
-      "odds_dec": 7.0,
-      "weight": "9-6",
-      "bha": 57,
-      "jockey": "H Crouch",
-      "jockey_claim": 0,
-      "comment": "Early to post, midfield, ridden 2f out, kept on same pace inside final furlong"
-     },
-     "today_result": "",
-     "today_pos": 0,
-     "rank": 9
-    },
-    {
      "horse": "Spent All Me Money",
      "slug": "spent-all-me-money",
      "cloth": 2,
@@ -6559,7 +6323,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 10
+     "rank": 9
     },
     {
      "horse": "Battle Hymn",
@@ -6683,7 +6447,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 11
+     "rank": 10
     },
     {
      "horse": "Mythical Isle",
@@ -6813,7 +6577,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 12
+     "rank": 11
     },
     {
      "horse": "Ballyshannon Lilly",
@@ -6921,7 +6685,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 13
+     "rank": 12
     }
    ]
   },
