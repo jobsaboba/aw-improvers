@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2026-12-27",
  "date_long": "Sunday 27 December 2026",
- "generated_at": "2026-12-27T13:02:12+00:00",
+ "generated_at": "2026-12-27T13:31:59+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Wolverhampton"
@@ -19,8 +19,8 @@
   "by_grade": {
    "live": 1,
    "radar": 11,
-   "thin": 38,
-   "watch": 11
+   "thin": 39,
+   "watch": 10
   }
  },
  "leaders": [
@@ -8734,124 +8734,6 @@
      "rank": 4
     },
     {
-     "horse": "Cool Doc Boy",
-     "slug": "cool-doc-boy",
-     "cloth": 6,
-     "draw": 2,
-     "age": 3,
-     "form": "697457",
-     "days": 24,
-     "status": "RUNNER",
-     "doubtful": false,
-     "weight": "9-4",
-     "weight_lbs": 130,
-     "headgear": [],
-     "headgear_codes": [],
-     "official_rating": 55,
-     "jockey": "Taryn Langley",
-     "jockey_claim": 5,
-     "trainer": "Joey Ramsden",
-     "odds": "12/1",
-     "odds_dec": 13.0,
-     "timeform_stars": 2,
-     "commentary": "Has struggled since a promising debut over a year ago and hasn't been shaping like a winner in waiting despite a sliding mark for new yard in recent months.",
-     "history": {
-      "course_distance_wins": 0,
-      "course_wins": 0,
-      "distance_wins": 0
-     },
-     "score": 12,
-     "grade": "watch",
-     "grade_label": "Watch",
-     "flagged": false,
-     "factors": [
-      {
-       "kind": "claim",
-       "label": "Jockey allowance",
-       "points": 11,
-       "detail": "5lb claim now vs 0lb last time"
-      },
-      {
-       "kind": "weight",
-       "label": "Weight carried",
-       "points": 4,
-       "detail": "9-4 today vs 9-7 last time (-3lb)"
-      },
-      {
-       "kind": "class",
-       "label": "Class / handicap mark",
-       "points": 3,
-       "detail": "OR 58 → 55 (-3)"
-      },
-      {
-       "kind": "note",
-       "label": "Weakened / one pace",
-       "points": -6,
-       "detail": "weakened"
-      }
-     ],
-     "changes": {
-      "trip": {
-       "delta_f": 0.02,
-       "drop_f": 0.0,
-       "direction": "same",
-       "label": "Same trip",
-       "today": "6f 20y",
-       "last": "6f 16y"
-      },
-      "claim": {
-       "today": 5,
-       "last": 0,
-       "delta": 5,
-       "label": "+5lb more allowance",
-       "jockey_last": "George Wood"
-      },
-      "weight": {
-       "today": "9-4",
-       "last": "9-7",
-       "delta_lbs": -3,
-       "label": "3lb lighter"
-      },
-      "class": {
-       "today": "6",
-       "last": "6",
-       "delta": 0,
-       "label": "Same class (Cl6)"
-      },
-      "mark": {
-       "today": 55,
-       "last": 58,
-       "delta": -3,
-       "label": "OR 55 (-3 vs last time)"
-      },
-      "flat_prev": true
-     },
-     "last_run": {
-      "date": "2026-12-03",
-      "days_ago": 24,
-      "course": "Southwell",
-      "distance": "6f 16y",
-      "distance_f": 6.07,
-      "race_name": "Midnite:Built For 2026 Not 2006 Handicap",
-      "class": "6",
-      "run_type": "FLAT",
-      "going": "Standard",
-      "position": 7,
-      "runners": 13,
-      "result": "7th",
-      "odds": "11/1",
-      "odds_dec": 12.0,
-      "weight": "9-7",
-      "bha": 58,
-      "jockey": "George Wood",
-      "jockey_claim": 0,
-      "comment": "Midfield, pushed along over 2f out, weakened inside final furlong"
-     },
-     "today_result": "",
-     "today_pos": 0,
-     "rank": 5
-    },
-    {
      "horse": "A Lott Of Kane",
      "slug": "a-lott-of-kane",
      "cloth": 3,
@@ -8967,7 +8849,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 6
+     "rank": 5
     },
     {
      "horse": "The Caribbean",
@@ -9100,6 +8982,118 @@
       "jockey": "T Eaves",
       "jockey_claim": 0,
       "comment": "Chased leaders, efforts over 1f out, pressed winner briefly inside final furlong, no extra towards finish"
+     },
+     "today_result": "",
+     "today_pos": 0,
+     "rank": 6
+    },
+    {
+     "horse": "Cool Doc Boy",
+     "slug": "cool-doc-boy",
+     "cloth": 6,
+     "draw": 2,
+     "age": 3,
+     "form": "697457",
+     "days": 24,
+     "status": "RUNNER",
+     "doubtful": false,
+     "weight": "9-4",
+     "weight_lbs": 130,
+     "headgear": [],
+     "headgear_codes": [],
+     "official_rating": 55,
+     "jockey": "Cieren Fallon",
+     "jockey_claim": 0,
+     "trainer": "Joey Ramsden",
+     "odds": "12/1",
+     "odds_dec": 13.0,
+     "timeform_stars": 2,
+     "commentary": "Has struggled since a promising debut over a year ago and hasn't been shaping like a winner in waiting despite a sliding mark for new yard in recent months.",
+     "history": {
+      "course_distance_wins": 0,
+      "course_wins": 0,
+      "distance_wins": 0
+     },
+     "score": 1,
+     "grade": "thin",
+     "grade_label": "Thin case",
+     "flagged": false,
+     "factors": [
+      {
+       "kind": "weight",
+       "label": "Weight carried",
+       "points": 4,
+       "detail": "9-4 today vs 9-7 last time (-3lb)"
+      },
+      {
+       "kind": "class",
+       "label": "Class / handicap mark",
+       "points": 3,
+       "detail": "OR 58 → 55 (-3)"
+      },
+      {
+       "kind": "note",
+       "label": "Weakened / one pace",
+       "points": -6,
+       "detail": "weakened"
+      }
+     ],
+     "changes": {
+      "trip": {
+       "delta_f": 0.02,
+       "drop_f": 0.0,
+       "direction": "same",
+       "label": "Same trip",
+       "today": "6f 20y",
+       "last": "6f 16y"
+      },
+      "claim": {
+       "today": 0,
+       "last": 0,
+       "delta": 0,
+       "label": "No claiming allowance",
+       "jockey_last": "George Wood"
+      },
+      "weight": {
+       "today": "9-4",
+       "last": "9-7",
+       "delta_lbs": -3,
+       "label": "3lb lighter"
+      },
+      "class": {
+       "today": "6",
+       "last": "6",
+       "delta": 0,
+       "label": "Same class (Cl6)"
+      },
+      "mark": {
+       "today": 55,
+       "last": 58,
+       "delta": -3,
+       "label": "OR 55 (-3 vs last time)"
+      },
+      "flat_prev": true
+     },
+     "last_run": {
+      "date": "2026-12-03",
+      "days_ago": 24,
+      "course": "Southwell",
+      "distance": "6f 16y",
+      "distance_f": 6.07,
+      "race_name": "Midnite:Built For 2026 Not 2006 Handicap",
+      "class": "6",
+      "run_type": "FLAT",
+      "going": "Standard",
+      "position": 7,
+      "runners": 13,
+      "result": "7th",
+      "odds": "11/1",
+      "odds_dec": 12.0,
+      "weight": "9-7",
+      "bha": 58,
+      "jockey": "George Wood",
+      "jockey_claim": 0,
+      "comment": "Midfield, pushed along over 2f out, weakened inside final furlong"
      },
      "today_result": "",
      "today_pos": 0,
