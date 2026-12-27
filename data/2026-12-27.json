@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2026-12-27",
  "date_long": "Sunday 27 December 2026",
- "generated_at": "2026-12-27T16:32:15+00:00",
+ "generated_at": "2026-12-27T17:02:06+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Wolverhampton"
@@ -268,7 +268,7 @@
    "score": 24,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "10/1",
+   "odds": "16/1",
    "jockey": "Charles Bishop",
    "jockey_claim": 0,
    "trainer": "Ian Williams",
@@ -373,7 +373,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "7th"
   },
   {
    "race_id": 955300,
@@ -5160,7 +5160,7 @@
    "non_runners": [
     "Lili Marleen"
    ],
-   "settled": false,
+   "settled": true,
    "top_score": 24,
    "top_horse": "African Spirit",
    "top_grade": "radar",
@@ -5189,8 +5189,8 @@
      "jockey": "Charles Bishop",
      "jockey_claim": 0,
      "trainer": "Ian Williams",
-     "odds": "10/1",
-     "odds_dec": 11.0,
+     "odds": "16/1",
+     "odds_dec": 17.0,
      "timeform_stars": 4,
      "commentary": "Capitalised on a much reduced mark over this C&D in September and has continued in decent heart since, switched to blinkers when third of 11 at Southwell 9 days ago. Only 1 lb higher than for his success in the autumn so he enters calculations.",
      "history": {
@@ -5303,8 +5303,8 @@
       "jockey_claim": 0,
       "comment": "Midfield, shaken up over 2f out, kept on inside final furlong, took third towards finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "7th",
+     "today_pos": 7,
      "rank": 1
     },
     {
@@ -5329,8 +5329,8 @@
      "jockey": "Lewis Edmunds",
      "jockey_claim": 0,
      "trainer": "Michael Keady",
-     "odds": "5/1",
-     "odds_dec": 6.0,
+     "odds": "13/2",
+     "odds_dec": 7.5,
      "timeform_stars": 3,
      "commentary": "Confirmed promise of previous effort when finally getting off the mark over this C&D 12 days ago, form which has been boosted since. Began life in handicaps off a mark of 70, so she remains with handicapping scope if able to build on her breakthrough success.",
      "history": {
@@ -5431,8 +5431,8 @@
       "jockey_claim": 0,
       "comment": "Chased leaders, challenged over 1f out, led inside final furlong, held on well"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "8th",
+     "today_pos": 8,
      "rank": 2
     },
     {
@@ -5453,8 +5453,8 @@
      "jockey": "Gina Mangan",
      "jockey_claim": 0,
      "trainer": "John Berry",
-     "odds": "20/1",
-     "odds_dec": 21.0,
+     "odds": "66/1",
+     "odds_dec": 67.0,
      "timeform_stars": 2,
      "commentary": "Gained a second success for current yard when getting up late at Newcastle (7f) in October. Has added to her in-and-out profile since, though, running poorly next time before faring better when third here (7f) 26 days ago. Yet to prove herself over this far.",
      "history": {
@@ -5549,8 +5549,8 @@
       "jockey_claim": 0,
       "comment": "Rear of mid-division, some headway over 1f out, kept on inside final furlong, went third towards finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 3
     },
     {
@@ -5571,8 +5571,8 @@
      "jockey": "Myla Coppins",
      "jockey_claim": 5,
      "trainer": "A W Carroll",
-     "odds": "12/1",
-     "odds_dec": 13.0,
+     "odds": "66/1",
+     "odds_dec": 67.0,
      "timeform_stars": 3,
      "commentary": "Won twice for this yard early in the year, over 9.5f here in January and at Bath (1m) in April. No better than mid-division since, though she returns from 6 months off from a lowly mark.",
      "history": {
@@ -5685,8 +5685,8 @@
       "jockey_claim": 0,
       "comment": "Chased leaders, ridden 2f out, kept on one pace from over 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "9th",
+     "today_pos": 9,
      "rank": 4
     },
     {
@@ -5707,8 +5707,8 @@
      "jockey": "C Lee",
      "jockey_claim": 0,
      "trainer": "Joey Ramsden",
-     "odds": "20/1",
-     "odds_dec": 21.0,
+     "odds": "50/1",
+     "odds_dec": 51.0,
      "timeform_stars": 2,
      "commentary": "Won 3 times on turf at around 1½m for Richard Hannon in 2025 and turned in best effort for current yard when runner-up at Doncaster (1¼m) in June. However, she's run poorly last 3 starts so has questions to answer after 3 months off (has had breathing operation).",
      "history": {
@@ -5809,8 +5809,8 @@
       "jockey_claim": 0,
       "comment": "Midfield, pushed along over 3f out, ridden over 2f out, no chance with leaders over 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 5
     },
     {
@@ -5837,8 +5837,8 @@
      "jockey": "Marco Ghiani",
      "jockey_claim": 0,
      "trainer": "Andi Brown",
-     "odds": "10/1",
-     "odds_dec": 11.0,
+     "odds": "16/1",
+     "odds_dec": 17.0,
      "timeform_stars": 3,
      "commentary": "Free-going sort who was suited by a sound gallop when winning at Southwell in March. Unlucky not to add to his tally there in November, meeting trouble, but couldn't build on that effort when 2¾ lengths fifth of 12 to Spent All Me Money at the same course 16 days ago.",
      "history": {
@@ -5933,8 +5933,8 @@
       "jockey_claim": 0,
       "comment": "Mid-division, improved 2f out and pushed along, ridden and no impression 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 6
     },
     {
@@ -5961,8 +5961,8 @@
      "jockey": "Joanna Mason",
      "jockey_claim": 0,
      "trainer": "Mrs R Carr",
-     "odds": "20/1",
-     "odds_dec": 21.0,
+     "odds": "33/1",
+     "odds_dec": 34.0,
      "timeform_stars": 2,
      "commentary": "Successful twice early in the year (including over C&D) but form has been mixed of late, following a couple of better efforts with a lesser one when well held at Southwell (7f) 11 days ago. Did get trapped wide last time, though others still more persuasive.",
      "history": {
@@ -6075,8 +6075,8 @@
       "jockey_claim": 0,
       "comment": "Early to post, raced freely, prominent on outer, ridden over 2f out, weakened 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 7
     },
     {
@@ -6097,8 +6097,8 @@
      "jockey": "Callum Hutchinson",
      "jockey_claim": 0,
      "trainer": "R J Price",
-     "odds": "20/1",
-     "odds_dec": 21.0,
+     "odds": "80/1",
+     "odds_dec": 81.0,
      "timeform_stars": 2,
      "commentary": "Made the frame on first 4 starts in handicaps and, after a couple of poor efforts, took a step back in the right direction when fifth of 8 at Nottingham in July. However, he's been off 6 months since ahead of first run since leaving Richard & Peter Fahey.",
      "history": {
@@ -6199,8 +6199,8 @@
       "jockey_claim": 0,
       "comment": "Towards rear, some headway 1f out, kept on"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "11th",
+     "today_pos": 11,
      "rank": 8
     },
     {
@@ -6225,8 +6225,8 @@
      "jockey": "H Crouch",
      "jockey_claim": 0,
      "trainer": "H Palmer",
-     "odds": "7/2",
-     "odds_dec": 4.5,
+     "odds": "8/11",
+     "odds_dec": 1.727,
      "timeform_stars": 5,
      "commentary": "Irish recruit who has made a positive start for his new trainer, making second start for this yard a winning one at Southwell this month. Again ran well when runner-up at Newcastle 8 days ago and he's a strong contender now switched to a visor.",
      "history": {
@@ -6321,8 +6321,8 @@
       "jockey_claim": 0,
       "comment": "Tracked front pair, pushed along 2f out, ran on over 110yds out, pressed leader closing stages, no telling impression"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 9
     },
     {
@@ -6343,8 +6343,8 @@
      "jockey": "Joey Haynes",
      "jockey_claim": 0,
      "trainer": "D M Simcock",
-     "odds": "33/1",
-     "odds_dec": 34.0,
+     "odds": "80/1",
+     "odds_dec": 81.0,
      "timeform_stars": 2,
      "commentary": "Failed to justify favouritism on debut here (9.5f) in March but hasn't progressed from that effort, well beaten in handicaps on his last 2 starts including over C&D 20 days ago.",
      "history": {
@@ -6445,8 +6445,8 @@
       "jockey_claim": 0,
       "comment": "Always towards rear, never a factor"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "10th",
+     "today_pos": 10,
      "rank": 10
     },
     {
@@ -6467,8 +6467,8 @@
      "jockey": "Billy Loughnane",
      "jockey_claim": 0,
      "trainer": "P Morris",
-     "odds": "3/1",
-     "odds_dec": 4.0,
+     "odds": "9/4",
+     "odds_dec": 3.25,
      "timeform_stars": 4,
      "commentary": "Both wins at this track, gaining reward for his consistency when scoring over C&D in November. Went close under a penalty at Southwell early this month and he's not taken lightly.",
      "history": {
@@ -6575,8 +6575,8 @@
       "jockey_claim": 5,
       "comment": "Towards rear, shaken up over 2f out, soon kept on, headway to lead inside final furlong, soon pressed, headed inside final 110yds, no extra"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 11
     },
     {
@@ -6597,8 +6597,8 @@
      "jockey": "William Carson",
      "jockey_claim": 0,
      "trainer": "A W Carroll",
-     "odds": "14/1",
-     "odds_dec": 15.0,
+     "odds": "66/1",
+     "odds_dec": 67.0,
      "timeform_stars": 2,
      "commentary": "Bit of encouragement in a Cork maiden (10.5f) on debut in spring last year but didn't manage to kick on in 2 subsequent outings. Has 18-month absence to overcome as she makes first run since leaving Mark Fahey.",
      "history": {
@@ -6683,8 +6683,8 @@
       "jockey_claim": null,
       "comment": "Mid-division, under pressure in 5th 1 1/2f out, no extra final furlong, dropped to 6th close home"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "12th",
+     "today_pos": 12,
      "rank": 12
     }
    ]
