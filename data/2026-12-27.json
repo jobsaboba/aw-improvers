@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2026-12-27",
  "date_long": "Sunday 27 December 2026",
- "generated_at": "2026-12-27T17:32:23+00:00",
+ "generated_at": "2026-12-27T18:03:00+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Wolverhampton"
@@ -506,7 +506,7 @@
    "score": 23,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "13/8",
+   "odds": "15/8",
    "jockey": "H Crouch",
    "jockey_claim": 0,
    "trainer": "Jack Jones",
@@ -610,7 +610,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "3rd"
   },
   {
    "race_id": 955296,
@@ -1314,7 +1314,7 @@
    "score": 19,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "12/1",
+   "odds": "17/2",
    "jockey": "Billy Loughnane",
    "jockey_claim": 0,
    "trainer": "A W Carroll",
@@ -1413,7 +1413,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "7th"
   }
  ],
  "races": [
@@ -8193,7 +8193,7 @@
    "verdict": "MEHMAR was rated considerably higher in his younger days and has got himself back on track upon joining his present yard in recent months, landing back-to-back 7f handicaps at the start of the month. Equally effective over this shorter trip, he may be up to overcoming a wide draw and complete the hat-trick. Ahead of Fashion is just the type Tony Carroll excels with and with Billy Loughnane up, he commands close scrutiny. Cosmic Clarets and A Lott of Kane complete the shortlist.",
    "runners_total": 9,
    "non_runners": [],
-   "settled": false,
+   "settled": true,
    "top_score": 23,
    "top_horse": "Mehmar",
    "top_grade": "radar",
@@ -8218,8 +8218,8 @@
      "jockey": "H Crouch",
      "jockey_claim": 0,
      "trainer": "Jack Jones",
-     "odds": "13/8",
-     "odds_dec": 2.625,
+     "odds": "15/8",
+     "odds_dec": 2.875,
      "timeform_stars": 5,
      "commentary": "6-y-o who has made a sound start for his present yard, placed on first 3 starts prior to landing back-to-back 7f handicaps at Southwell at the start of the month. Value for extra given trouble he met latterly and he's of firm interest back at 6f despite widest draw to operate from.",
      "history": {
@@ -8331,8 +8331,8 @@
       "jockey_claim": 0,
       "comment": "Mid-division, pushed along 2f out, improved over 1f out, squeezed through between horses to go third over 110yds, stayed on to press leader closing stages, led post"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 1
     },
     {
@@ -8357,8 +8357,8 @@
      "jockey": "Billy Loughnane",
      "jockey_claim": 0,
      "trainer": "A W Carroll",
-     "odds": "12/1",
-     "odds_dec": 13.0,
+     "odds": "17/2",
+     "odds_dec": 9.5,
      "timeform_stars": 4,
      "commentary": "Long-standing maiden (first past the post in a 2-y-o Kempton novice). Ended time with previous stable out of form but potentially well handicapped and he may well come on for a recent run/stable debut over 7f here 12 days ago. Billy Loughnane an eye-catching booking with blinkers now fitted.",
      "history": {
@@ -8465,8 +8465,8 @@
       "jockey_claim": 0,
       "comment": "A little slow away, always towards rear"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "7th",
+     "today_pos": 7,
      "rank": 2
     },
     {
@@ -8491,8 +8491,8 @@
      "jockey": "K T O'Neill",
      "jockey_claim": 0,
      "trainer": "S Dixon",
-     "odds": "7/2",
-     "odds_dec": 4.5,
+     "odds": "13/2",
+     "odds_dec": 7.5,
      "timeform_stars": 4,
      "commentary": "Steadily eased in the weights this year and he confirmed promise of his penultimate Southwell third when belatedly shedding maiden tag in a C&D handicap 3 weeks ago, by a neck from reopposing A Lott Of Kane. Can be competitive again following a 1 lb rise.",
      "history": {
@@ -8593,8 +8593,8 @@
       "jockey_claim": 0,
       "comment": "Took keen hold, mid-division, headway on inside over 1f out, soon switched right, ran on to challenge towards finish, led close home"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 3
     },
     {
@@ -8615,8 +8615,8 @@
      "jockey": "William Carson",
      "jockey_claim": 0,
      "trainer": "A W Carroll",
-     "odds": "16/1",
-     "odds_dec": 17.0,
+     "odds": "50/1",
+     "odds_dec": 51.0,
      "timeform_stars": 2,
      "commentary": "Successful 3 times during 2025 and following a disappointing start to this year, she got back on track with a trio of runner up efforts on turf/all-weather during the autumn. However, held back by a typically slow start when eighth at Kempton (7f) 18 days ago and she needs everything to drop right.",
      "history": {
@@ -8729,8 +8729,8 @@
       "jockey_claim": 0,
       "comment": "Awkward start, towards rear, ridden 2f out, never in contention"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 4
     },
     {
@@ -8751,8 +8751,8 @@
      "jockey": "Joey Haynes",
      "jockey_claim": 0,
      "trainer": "C Banham",
-     "odds": "4/1",
-     "odds_dec": 5.0,
+     "odds": "6/4",
+     "odds_dec": 2.5,
      "timeform_stars": 4,
      "commentary": "Gained a fourth win of 2026 over C&D in October and holding his form really well in defeat more recently, again going down only narrowly over 5f here 5 days ago. This mark clearly looks within range and he's another likely player from a handy draw.",
      "history": {
@@ -8847,8 +8847,8 @@
       "jockey_claim": 0,
       "comment": "Led, ridden over 1f out, edged left and pressed inside final furlong, headed close home"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 5
     },
     {
@@ -8875,8 +8875,8 @@
      "jockey": "K Shoemark",
      "jockey_claim": 0,
      "trainer": "T Faulkner",
-     "odds": "10/1",
-     "odds_dec": 11.0,
+     "odds": "12/1",
+     "odds_dec": 13.0,
      "timeform_stars": 3,
      "commentary": "Belatedly off the mark here (7f) for Heather Main last December. Record patchy since and following a good second at Lingfield in November, his finishing effort failed to match the way he travelled when fifth over 7f here 4 weeks ago. Tongue strap goes back on but others preferred for win purposes.",
      "history": {
@@ -8983,8 +8983,8 @@
       "jockey_claim": 0,
       "comment": "Chased leaders, efforts over 1f out, pressed winner briefly inside final furlong, no extra towards finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 6
     },
     {
@@ -9005,8 +9005,8 @@
      "jockey": "Cieren Fallon",
      "jockey_claim": 0,
      "trainer": "Joey Ramsden",
-     "odds": "12/1",
-     "odds_dec": 13.0,
+     "odds": "18/1",
+     "odds_dec": 19.0,
      "timeform_stars": 2,
      "commentary": "Has struggled since a promising debut over a year ago and hasn't been shaping like a winner in waiting despite a sliding mark for new yard in recent months.",
      "history": {
@@ -9095,8 +9095,8 @@
       "jockey_claim": 0,
       "comment": "Midfield, pushed along over 2f out, weakened inside final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 7
     },
     {
@@ -9121,8 +9121,8 @@
      "jockey": "C Lee",
      "jockey_claim": 0,
      "trainer": "Steph Hollinshead",
-     "odds": "20/1",
-     "odds_dec": 21.0,
+     "odds": "50/1",
+     "odds_dec": 51.0,
      "timeform_stars": 3,
      "commentary": "Bounced back to form on all-weather debut when second of 13 in a C&D handicap in November. Couldn't replicate that having raced freely when sixth behind Cosmic Clarets back here 3 weeks ago and cheekpieces now enlisted.",
      "history": {
@@ -9217,8 +9217,8 @@
       "jockey_claim": 0,
       "comment": "Chased leaders, switched right over 1f out, soon outpaced, weakened inside final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "9th",
+     "today_pos": 9,
      "rank": 8
     },
     {
@@ -9239,8 +9239,8 @@
      "jockey": "Finley Marsh",
      "jockey_claim": 0,
      "trainer": "A Wintle",
-     "odds": "33/1",
-     "odds_dec": 34.0,
+     "odds": "100/1",
+     "odds_dec": 101.0,
      "timeform_stars": 2,
      "commentary": "Course winner who was successful from 1 lb lower at Bath (1m) in July. Exploits have been up and down since and following a good third over 7f here in October, he wasn't in the same form when well held in a C&D handicap 33 days ago.",
      "history": {
@@ -9347,8 +9347,8 @@
       "jockey_claim": 3,
       "comment": "In rear, ridden and outpaced over 2f out, never pace to challenge"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "8th",
+     "today_pos": 8,
      "rank": 9
     }
    ]
