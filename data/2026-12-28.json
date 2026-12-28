@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2026-12-28",
  "date_long": "Monday 28 December 2026",
- "generated_at": "2026-12-28T14:01:53+00:00",
+ "generated_at": "2026-12-28T14:31:50+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Southwell"
@@ -3575,7 +3575,7 @@
    "verdict": "KYLIAN has dropped a long way in the weights and can finally end his lengthy losing run. Alligator Alley and Toolatetonegotiate appeal as the ones to give the selection most to think about.",
    "runners_total": 7,
    "non_runners": [],
-   "settled": false,
+   "settled": true,
    "top_score": 17,
    "top_horse": "Ay Up Duck",
    "top_grade": "watch",
@@ -3600,8 +3600,8 @@
      "jockey": "David Probert",
      "jockey_claim": 0,
      "trainer": "M Appleby",
-     "odds": "11/2",
-     "odds_dec": 6.5,
+     "odds": "7/2",
+     "odds_dec": 4.5,
      "timeform_stars": 3,
      "commentary": "Dual winner since debut in March. Just respectable efforts since winning at Doncaster in July, latest when left on the back foot at Wolverhampton last week. Hood quickly discarded and can get back on the up granted the rub of the green.",
      "history": {
@@ -3714,8 +3714,8 @@
       "jockey_claim": 0,
       "comment": "Prominent in main group, outpaced and lost ground 2f out, rallied and stayed on again inside final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 1
     },
     {
@@ -3736,8 +3736,8 @@
      "jockey": "Jack Nicholls",
      "jockey_claim": 3,
      "trainer": "Adrian Nicholls",
-     "odds": "6/1",
-     "odds_dec": 7.0,
+     "odds": "11/2",
+     "odds_dec": 6.5,
      "timeform_stars": 2,
      "commentary": "Veteran who's not the force of old but confirmed previous promise when taking advantage of reduced mark in good style over C&D at the beginning of the month. Wasn't in the same form after a 6 lb rise in the weights next time and may prove vulnerable again from the same mark.",
      "history": {
@@ -3844,8 +3844,8 @@
       "jockey_claim": 0,
       "comment": "Raced near side, chased leaders, pushed along under 2f out, weakened final 110yds"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 2
     },
     {
@@ -3870,8 +3870,8 @@
      "jockey": "Callum Shepherd",
      "jockey_claim": 0,
      "trainer": "M Murphy",
-     "odds": "16/1",
-     "odds_dec": 17.0,
+     "odds": "40/1",
+     "odds_dec": 41.0,
      "timeform_stars": 1,
      "commentary": "Progressive at 2 yrs. Hasn't matched that form in a truncated 2026 campaign but ran poorly in a 6f seller here last month on first start having left Clive Cox. Cheekpieces now on but is hard to make a case for.",
      "history": {
@@ -3966,8 +3966,8 @@
       "jockey_claim": 0,
       "comment": "Midfield, ridden over 2f out, weakened inside final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 3
     },
     {
@@ -3992,8 +3992,8 @@
      "jockey": "Millie Wonnacott",
      "jockey_claim": 5,
      "trainer": "Daisy Hitchins",
-     "odds": "7/2",
-     "odds_dec": 4.5,
+     "odds": "9/2",
+     "odds_dec": 5.5,
      "timeform_stars": 4,
      "commentary": "Largely consistent for today's regular claimer and she posted her best effort of the year when edged out late on over C&D at the beginning of last month. Made the frame again over C&D 30 days ago and remains one to be interested in for all she needs things to drop right.",
      "history": {
@@ -4100,8 +4100,8 @@
       "jockey_claim": 5,
       "comment": "In rear, improved 2f out, ridden and pressed front rank 1f out, faded well inside final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 4
     },
     {
@@ -4122,8 +4122,8 @@
      "jockey": "L Morris",
      "jockey_claim": 0,
      "trainer": "Mrs R Carr",
-     "odds": "9/2",
-     "odds_dec": 5.5,
+     "odds": "16/1",
+     "odds_dec": 17.0,
      "timeform_stars": 4,
      "commentary": "Yet to fire this season but not beaten far on last 2 starts. He had a productive time of it last winter and he's no forlorn hope having been eased further in the weights.",
      "history": {
@@ -4230,8 +4230,8 @@
       "jockey_claim": 0,
       "comment": "Mid-division, switched right over 1f out, some headway inside final furlong, never on terms"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 5
     },
     {
@@ -4256,8 +4256,8 @@
      "jockey": "Billy Loughnane",
      "jockey_claim": 0,
      "trainer": "R M H Cowell",
-     "odds": "9/2",
-     "odds_dec": 5.5,
+     "odds": "10/11",
+     "odds_dec": 1.909,
      "timeform_stars": 5,
      "commentary": "Last tasted success in German listed race in June 2025 and is now on a 19 lb lower mark than what he began this year on. Cheekpieces go back on and now looks interesting with Loughnane in the saddle.",
      "history": {
@@ -4364,8 +4364,8 @@
       "jockey_claim": 0,
       "comment": "In touch with leaders, headway to go second 3f out, ridden to challenge over 1f out, weakened towards finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 6
     },
     {
@@ -4386,8 +4386,8 @@
      "jockey": "A Mullen",
      "jockey_claim": 0,
      "trainer": "B Haslam",
-     "odds": "4/1",
-     "odds_dec": 5.0,
+     "odds": "40/1",
+     "odds_dec": 41.0,
      "timeform_stars": 3,
      "commentary": "Made amends for his unlucky third on All-Weather Finals Day when comfortably winning at Bath at the end of April. Ran poorly taking on his elders when last seen at York the following month on final start for George Scott. Sold for 18,000 gns and market may provide more clues.",
      "history": {
@@ -4494,8 +4494,8 @@
       "jockey_claim": 0,
       "comment": "Ponied to start wearing red hood, raced stands side chasing leader, pushed along and weakened 2f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "7th",
+     "today_pos": 7,
      "rank": 7
     }
    ]
