@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2026-12-28",
  "date_long": "Monday 28 December 2026",
- "generated_at": "2026-12-28T17:32:00+00:00",
+ "generated_at": "2026-12-28T18:01:52+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Southwell"
@@ -1077,7 +1077,7 @@
    "score": 23,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "33/1",
+   "odds": "50/1",
    "jockey": "Faye McManoman",
    "jockey_claim": 0,
    "trainer": "D Shaw",
@@ -1170,7 +1170,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "5th"
   },
   {
    "race_id": 955408,
@@ -7823,7 +7823,7 @@
    "verdict": "TRIPLE P improved in this headgear when second over C&D early this month and could be the answer with that form proving strong. The thriving Dashing Donkey is the obvious threat, with Woolridge and Jesse Luc best of the others.",
    "runners_total": 11,
    "non_runners": [],
-   "settled": false,
+   "settled": true,
    "top_score": 23,
    "top_horse": "Cosmic Bond",
    "top_grade": "radar",
@@ -7848,8 +7848,8 @@
      "jockey": "Faye McManoman",
      "jockey_claim": 0,
      "trainer": "D Shaw",
-     "odds": "33/1",
-     "odds_dec": 34.0,
+     "odds": "50/1",
+     "odds_dec": 51.0,
      "timeform_stars": 2,
      "commentary": "Zoustar gelding who was well held in 3 qualifying runs this summer. Friendless in the betting on handicap bow after 4 months off when not getting a clear run at Chelmsford 11 days ago.",
      "history": {
@@ -7950,8 +7950,8 @@
       "jockey_claim": 0,
       "comment": "In rear, hampered on inside over 1f out, no impression"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 1
     },
     {
@@ -7972,8 +7972,8 @@
      "jockey": "Billy Loughnane",
      "jockey_claim": 0,
      "trainer": "W Stone",
-     "odds": "7/4",
-     "odds_dec": 2.75,
+     "odds": "6/4",
+     "odds_dec": 2.5,
      "timeform_stars": 4,
      "commentary": "Got back on the up when winning last 2 starts under this rider, defying a 7 lb rise in good style at Kempton 12 days ago. Remains unexposed as a sprinter so should make a bold bid for the hat-trick.",
      "history": {
@@ -8086,8 +8086,8 @@
       "jockey_claim": 0,
       "comment": "Took keen hold, in touch with leaders, ridden and headway entering final furlong, soon challenged leader and kept on, led inside final 110yds, won going away"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 2
     },
     {
@@ -8114,8 +8114,8 @@
      "jockey": "Callum Shepherd",
      "jockey_claim": 0,
      "trainer": "M Murphy",
-     "odds": "6/1",
-     "odds_dec": 7.0,
+     "odds": "9/2",
+     "odds_dec": 5.5,
      "timeform_stars": 4,
      "commentary": "Three-time winner over C&D and not disgraced from reduced mark here last 3 starts, including when close third early this month.",
      "history": {
@@ -8216,8 +8216,8 @@
       "jockey_claim": 0,
       "comment": "Prominent, led over 2f out, ridden over 1f out, headed inside final furlong, ran on towards finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 3
     },
     {
@@ -8242,8 +8242,8 @@
      "jockey": "D Fentiman",
      "jockey_claim": 0,
      "trainer": "T D Easterby",
-     "odds": "7/1",
-     "odds_dec": 8.0,
+     "odds": "15/2",
+     "odds_dec": 8.5,
      "timeform_stars": 5,
      "commentary": "Struggled in handicaps before responding well to this headgear when second over C&D early this month. Split a pair of subsequent winners that day so must be considered up 3 lb.",
      "history": {
@@ -8344,8 +8344,8 @@
       "jockey_claim": 0,
       "comment": "Keen, prominent, ridden over 2f out, headway to lead inside final furlong, soon headed, ran on but always held towards finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 4
     },
     {
@@ -8370,8 +8370,8 @@
      "jockey": "K T O'Neill",
      "jockey_claim": 0,
      "trainer": "S Dixon",
-     "odds": "10/3",
-     "odds_dec": 4.333,
+     "odds": "5/1",
+     "odds_dec": 6.0,
      "timeform_stars": 4,
      "commentary": "Not the easiest to predict but he's scored twice at Newcastle this autumn/winter and encouraging that he could put together back-to-back good efforts when runner-up there 9 days ago.",
      "history": {
@@ -8472,8 +8472,8 @@
       "jockey_claim": 0,
       "comment": "Close up, pushed along 2f out, kept on and every chance, held 110yds out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 5
     },
     {
@@ -8500,8 +8500,8 @@
      "jockey": "Jack Callan",
      "jockey_claim": 0,
      "trainer": "E Bethell",
-     "odds": "14/1",
-     "odds_dec": 15.0,
+     "odds": "10/1",
+     "odds_dec": 11.0,
      "timeform_stars": 3,
      "commentary": "Quirky sort. Did too much too soon when bidding for a Southwell hat-trick last month and was again too keen for his own good at Wolverhampton since.",
      "history": {
@@ -8620,8 +8620,8 @@
       "jockey_claim": 0,
       "comment": "Chased leader, ridden over 2f out, hung left over 1f out, weakened inside final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "10th",
+     "today_pos": 10,
      "rank": 6
     },
     {
@@ -8648,8 +8648,8 @@
      "jockey": "K Shoemark",
      "jockey_claim": 0,
      "trainer": "Dylan Cunha",
-     "odds": "14/1",
-     "odds_dec": 15.0,
+     "odds": "15/2",
+     "odds_dec": 8.5,
      "timeform_stars": 3,
      "commentary": "Back to form when close second at Newcastle early last month. Excuses next 3 starts but proving difficult to win with.",
      "history": {
@@ -8738,8 +8738,8 @@
       "jockey_claim": 0,
       "comment": "Held up towards rear, headway on outside over 1f out, kept on, went fourth towards finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "9th",
+     "today_pos": 9,
      "rank": 7
     },
     {
@@ -8766,8 +8766,8 @@
      "jockey": "Tyler Heard",
      "jockey_claim": 0,
      "trainer": "S Dixon",
-     "odds": "12/1",
-     "odds_dec": 13.0,
+     "odds": "40/1",
+     "odds_dec": 41.0,
      "timeform_stars": 3,
      "commentary": "Mixed record since winning 6f classified stakes at Yarmouth this summer but latest second at Chelmsford was one of his better efforts.",
      "history": {
@@ -8862,8 +8862,8 @@
       "jockey_claim": 0,
       "comment": "Broke well, cased leaders, ridden over 2f out, went second over 1f out, no impression on winner, kept on"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "11th",
+     "today_pos": 11,
      "rank": 8
     },
     {
@@ -8888,8 +8888,8 @@
      "jockey": "Rhys Elliott",
      "jockey_claim": 3,
      "trainer": "M Walford",
-     "odds": "20/1",
-     "odds_dec": 21.0,
+     "odds": "33/1",
+     "odds_dec": 34.0,
      "timeform_stars": 2,
      "commentary": "Showed first form on just second start for current yard when fourth over C&D last time but more needed again.",
      "history": {
@@ -8978,8 +8978,8 @@
       "jockey_claim": 0,
       "comment": "Keen towards rear, ridden over 2f out, plugged on well inside final furlong, weakened towards finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "7th",
+     "today_pos": 7,
      "rank": 9
     },
     {
@@ -9004,8 +9004,8 @@
      "jockey": "Callum Hutchinson",
      "jockey_claim": 0,
      "trainer": "S Dixon",
-     "odds": "50/1",
-     "odds_dec": 51.0,
+     "odds": "40/1",
+     "odds_dec": 41.0,
      "timeform_stars": 1,
      "commentary": "Has yet to add to his debut success and failed to beat a rival last 3 starts, sold cheaply from Ed Dunlop yard prior to latest run.",
      "history": {
@@ -9112,8 +9112,8 @@
       "jockey_claim": 3,
       "comment": "Held up towards rear, took keen hold, headway to lead over 4f out, ridden over 2f out, weakened inside final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "8th",
+     "today_pos": 8,
      "rank": 10
     },
     {
@@ -9138,8 +9138,8 @@
      "jockey": "Jason Hart",
      "jockey_claim": 0,
      "trainer": "M Herrington",
-     "odds": "14/1",
-     "odds_dec": 15.0,
+     "odds": "25/1",
+     "odds_dec": 26.0,
      "timeform_stars": 3,
      "commentary": "Has won twice at Nottingham this year and shaped as if still in form when last seen early last month. Winless from 16 attempts on all-weather, though.",
      "history": {
@@ -9233,8 +9233,8 @@
       "jockey_claim": 5,
       "comment": "Raced near side in rear, shaken up over 2f out, plugged on and minor headway to pass beaten rivals inside final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 11
     }
    ]
