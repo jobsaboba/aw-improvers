@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2026-12-28",
  "date_long": "Monday 28 December 2026",
- "generated_at": "2026-12-28T14:31:50+00:00",
+ "generated_at": "2026-12-28T15:01:55+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Southwell"
@@ -36,7 +36,7 @@
    "score": 33,
    "grade": "live",
    "grade_label": "Live improver",
-   "odds": "12/1",
+   "odds": "33/1",
    "jockey": "L Morris",
    "jockey_claim": 0,
    "trainer": "M D I Usher",
@@ -135,7 +135,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "4th"
   },
   {
    "race_id": 955408,
@@ -149,7 +149,7 @@
    "score": 30,
    "grade": "live",
    "grade_label": "Live improver",
-   "odds": "7/1",
+   "odds": "11/1",
    "jockey": "Tyler Heard",
    "jockey_claim": 0,
    "trainer": "J & T Gosden",
@@ -248,7 +248,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "8th"
   },
   {
    "race_id": 955408,
@@ -367,7 +367,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "1st"
   },
   {
    "race_id": 955412,
@@ -1277,7 +1277,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "3rd"
   },
   {
    "race_id": 955411,
@@ -1648,7 +1648,7 @@
    "score": 20,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "9/2",
+   "odds": "5/1",
    "jockey": "Aiden Brookes",
    "jockey_claim": 0,
    "trainer": "Micky Hammond",
@@ -1753,7 +1753,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "7th"
   },
   {
    "race_id": 955408,
@@ -1767,7 +1767,7 @@
    "score": 19,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "7/2",
+   "odds": "11/4",
    "jockey": "Cieren Fallon",
    "jockey_claim": 0,
    "trainer": "W J Haggas",
@@ -1854,7 +1854,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "2nd"
   }
  ],
  "races": [
@@ -4515,7 +4515,7 @@
    "verdict": "AFIF shaped as if on an attractive mark when third at Lingfield a fortnight ago and this lightly-raced colt can build on that now fitted with a first-time visor. Happy Love has filled the runner-up spot all 3 starts but showed improved form when closely matched with National Pride last time and that pair could be the biggest dangers.",
    "runners_total": 9,
    "non_runners": [],
-   "settled": false,
+   "settled": true,
    "top_score": 33,
    "top_horse": "Arlecchino's Moon",
    "top_grade": "live",
@@ -4540,8 +4540,8 @@
      "jockey": "L Morris",
      "jockey_claim": 0,
      "trainer": "M D I Usher",
-     "odds": "12/1",
-     "odds_dec": 13.0,
+     "odds": "33/1",
+     "odds_dec": 34.0,
      "timeform_stars": 2,
      "commentary": "Won over C&D in October but then flopped on turf debut. Bounced back on return to all-weather with second of 11 at Kempton 40 days ago. This looks a bit deeper.",
      "history": {
@@ -4648,8 +4648,8 @@
       "jockey_claim": 0,
       "comment": "Slowly into stride towards rear, ridden over 2f out, switched left for clear run inside final furlong, headway towards finish, took second post"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 1
     },
     {
@@ -4674,8 +4674,8 @@
      "jockey": "Tyler Heard",
      "jockey_claim": 0,
      "trainer": "J & T Gosden",
-     "odds": "7/1",
-     "odds_dec": 8.0,
+     "odds": "11/1",
+     "odds_dec": 12.0,
      "timeform_stars": 5,
      "commentary": "Learning gradually as he goes and shaped well when third of 7 in a handicap over this trip at Lingfield 14 days ago, slowly into stride but finishing well. First-time visor now applied and could progress notably if getting away from the stalls better.",
      "history": {
@@ -4782,8 +4782,8 @@
       "jockey_claim": 0,
       "comment": "Slowly into stride and outpaced, in rear, headway over 2f out, stayed on inside final furlong, nearest finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "8th",
+     "today_pos": 8,
      "rank": 2
     },
     {
@@ -4918,8 +4918,8 @@
       "jockey_claim": 5,
       "comment": "Towards rear, pushed along over 2f out, switched left over 1f out and closed, went third over 110yds out, strong burst closing stages and led towards finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 3
     },
     {
@@ -5046,8 +5046,8 @@
       "jockey_claim": 0,
       "comment": "Chased leader, pushed along 2f out, ridden and challenged over 1f out, pressed leader 110yds out, kept on near finish, always held"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 4
     },
     {
@@ -5068,8 +5068,8 @@
      "jockey": "Aiden Brookes",
      "jockey_claim": 0,
      "trainer": "Micky Hammond",
-     "odds": "9/2",
-     "odds_dec": 5.5,
+     "odds": "5/1",
+     "odds_dec": 6.0,
      "timeform_stars": 3,
      "commentary": "Has really found his feet of late, bagging back-to-back handicaps at Southwell over 7f 30 days ago and Newcastle over 1m 10 days ago, coming from last to first latest. Open to further progress over this trip so not ruled out despite a 5 lb rise in the weights.",
      "history": {
@@ -5182,8 +5182,8 @@
       "jockey_claim": 0,
       "comment": "In rear, improved under 2f out, took third approaching 1f out and pushed along, led narrowly over 110yds out, ran on well"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "7th",
+     "today_pos": 7,
      "rank": 5
     },
     {
@@ -5204,8 +5204,8 @@
      "jockey": "Cieren Fallon",
      "jockey_claim": 0,
      "trainer": "W J Haggas",
-     "odds": "7/2",
-     "odds_dec": 4.5,
+     "odds": "11/4",
+     "odds_dec": 3.75,
      "timeform_stars": 3,
      "commentary": "Won nurseries last 2 starts, including beating Happy Love narrowly at Wolverhampton in November when overcoming a 5 lb rise and staying 8.6f well. Can go well in pursuit of the hat-trick only up a further 2 lb here.",
      "history": {
@@ -5300,8 +5300,8 @@
       "jockey_claim": 0,
       "comment": "Raced close up in third, ridden 2f out, challenged 1f out, kept on strongly inside final furlong, led last 110yds, always doing enough near finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 6
     },
     {
@@ -5322,8 +5322,8 @@
      "jockey": "D Fentiman",
      "jockey_claim": 0,
      "trainer": "T D Easterby",
-     "odds": "15/2",
-     "odds_dec": 8.5,
+     "odds": "100/1",
+     "odds_dec": 101.0,
      "timeform_stars": 2,
      "commentary": "Second here over 6f before getting off the mark in a modest maiden at Lingfield over 7f in November. Given the handicapper plenty to go on and needs to progress for a further step up in trip.",
      "history": {
@@ -5412,8 +5412,8 @@
       "jockey_claim": 0,
       "comment": "Midfield, ridden over 2f out, kept on and headway to lead inside final furlong, cosily"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "9th",
+     "today_pos": 9,
      "rank": 7
     },
     {
@@ -5434,8 +5434,8 @@
      "jockey": "H Crouch",
      "jockey_claim": 0,
      "trainer": "J G Portman",
-     "odds": "10/1",
-     "odds_dec": 11.0,
+     "odds": "18/1",
+     "odds_dec": 19.0,
      "timeform_stars": 3,
      "commentary": "Completely transformed from his first 2 outings to get off the mark in 8.6f novice at Wolverhampton (125/1) in November, travelling well and drawing clear readily. Makes his handicap debut open to further progress.",
      "history": {
@@ -5540,8 +5540,8 @@
       "jockey_claim": 5,
       "comment": "Chased leaders, closed on outside final bend, led over 1f out, clear inside final 110 yards, ran on well"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 8
     },
     {
@@ -5562,8 +5562,8 @@
      "jockey": "Billy Loughnane",
      "jockey_claim": 0,
      "trainer": "Harry Eustace",
-     "odds": "16/1",
-     "odds_dec": 17.0,
+     "odds": "11/4",
+     "odds_dec": 3.75,
      "timeform_stars": 2,
      "commentary": "Lightly-raced colt who was third of 7 at Redcar over 7f in September on debut. Failed to progress when fourth of 5 at Newmarket in October when still seeming green. Now makes nursery debut after 68 days off and has Billy Loughnane aboard so needs a look in the betting.",
      "history": {
@@ -5656,8 +5656,8 @@
       "jockey_claim": 0,
       "comment": "Prominent, ridden 3f out, outpaced approaching 1f out, rallied and kept on same pace inside final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 9
     }
    ]
