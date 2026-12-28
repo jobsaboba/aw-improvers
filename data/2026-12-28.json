@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2026-12-28",
  "date_long": "Monday 28 December 2026",
- "generated_at": "2026-12-28T15:01:55+00:00",
+ "generated_at": "2026-12-28T16:32:10+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Southwell"
@@ -732,7 +732,7 @@
    "score": 25,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "9/2",
+   "odds": "4/1",
    "jockey": "K T O'Neill",
    "jockey_claim": 0,
    "trainer": "S Dixon",
@@ -964,7 +964,7 @@
    "score": 24,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "5/1",
+   "odds": "12/1",
    "jockey": "Conor Whiteley",
    "jockey_claim": 5,
    "trainer": "C Wallis",
@@ -1291,7 +1291,7 @@
    "score": 22,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "7/2",
+   "odds": "3/1",
    "jockey": "Billy Loughnane",
    "jockey_claim": 0,
    "trainer": "S Dixon",
@@ -1404,7 +1404,7 @@
    "score": 21,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "100/1",
+   "odds": "12/1",
    "jockey": "Shay Farmer",
    "jockey_claim": 5,
    "trainer": "Adam Kirby",
@@ -5706,8 +5706,8 @@
      "jockey": "K T O'Neill",
      "jockey_claim": 0,
      "trainer": "S Dixon",
-     "odds": "9/2",
-     "odds_dec": 5.5,
+     "odds": "4/1",
+     "odds_dec": 5.0,
      "timeform_stars": 5,
      "commentary": "Back to form when winning over C&D this month and even better form when narrowly denied back here 12 days ago. Should go well again.",
      "history": {
@@ -5842,8 +5842,8 @@
      "jockey": "Conor Whiteley",
      "jockey_claim": 5,
      "trainer": "C Wallis",
-     "odds": "5/1",
-     "odds_dec": 6.0,
+     "odds": "12/1",
+     "odds_dec": 13.0,
      "timeform_stars": 3,
      "commentary": "Needs things to drop right but again wasn't seen to best effect when fourth of 10 in handicap at Wolverhampton (7f) 13 days ago.",
      "history": {
@@ -5976,8 +5976,8 @@
      "jockey": "Billy Loughnane",
      "jockey_claim": 0,
      "trainer": "S Dixon",
-     "odds": "7/2",
-     "odds_dec": 4.5,
+     "odds": "3/1",
+     "odds_dec": 4.0,
      "timeform_stars": 4,
      "commentary": "Had a good spell here this month, winning twice, latterly over this trip 12 days ago. Needs considering with Loughnane taking the reins this time.",
      "history": {
@@ -6106,8 +6106,8 @@
      "jockey": "Shay Farmer",
      "jockey_claim": 5,
      "trainer": "Adam Kirby",
-     "odds": "100/1",
-     "odds_dec": 101.0,
+     "odds": "12/1",
+     "odds_dec": 13.0,
      "timeform_stars": 2,
      "commentary": "Maiden winner in the UAE at the end of 2025. Best effort since returning to Britain for this stable when seventh of 14 in 7f Chelmsford handicap 18 days ago. Needs to build on that now.",
      "history": {
@@ -6242,8 +6242,8 @@
      "jockey": "George Wood",
      "jockey_claim": 0,
      "trainer": "Harry Eustace",
-     "odds": "6/1",
-     "odds_dec": 7.0,
+     "odds": "10/1",
+     "odds_dec": 11.0,
      "timeform_stars": 3,
      "commentary": "Yet to score but posted good placed efforts at Kempton (7f) and Epsom (8.5f) in August. Respectable fifth of 8 in handicap at Wolverhampton (8.6f) 56 days ago.",
      "history": {
@@ -6366,8 +6366,8 @@
      "jockey": "Jason Hart",
      "jockey_claim": 0,
      "trainer": "S Hanlon",
-     "odds": "25/1",
-     "odds_dec": 26.0,
+     "odds": "40/1",
+     "odds_dec": 41.0,
      "timeform_stars": 2,
      "commentary": "18/1 and cheekpieces on first time, first run since leaving Charlie Hills when 9½ lengths ninth of 12 to King of York over C&D 12 days ago. Needs to leave that run behind.",
      "history": {
@@ -6496,8 +6496,8 @@
      "jockey": "Tyler Heard",
      "jockey_claim": 0,
      "trainer": "S Dixon",
-     "odds": "5/1",
-     "odds_dec": 6.0,
+     "odds": "25/1",
+     "odds_dec": 26.0,
      "timeform_stars": 2,
      "commentary": "Latest win at Chepstow in August. Last of 13 in classified event at Doncaster (1m, good to firm). when last seen in September. The stable has stronger contenders elsewhere.",
      "history": {
@@ -6632,8 +6632,8 @@
      "jockey": "H Crouch",
      "jockey_claim": 0,
      "trainer": "J Tate",
-     "odds": "10/1",
-     "odds_dec": 11.0,
+     "odds": "11/4",
+     "odds_dec": 3.75,
      "timeform_stars": 4,
      "commentary": "Four-time C&D winner. 17/2, creditable third of 12 over C&D 30 days ago. Can give a good account.",
      "history": {
@@ -6754,8 +6754,8 @@
      "jockey": "Elle-May Croot",
      "jockey_claim": 5,
      "trainer": "I Furtado",
-     "odds": "12/1",
-     "odds_dec": 13.0,
+     "odds": "9/1",
+     "odds_dec": 10.0,
      "timeform_stars": 4,
      "commentary": "Won back to back over 7f at Newcastle this autumn. Bit below par when third of 14 when bidding for the hat-trick over C&D at the end of October. Freshened up since.",
      "history": {
@@ -6888,8 +6888,8 @@
      "jockey": "A Mullen",
      "jockey_claim": 0,
      "trainer": "P Neville",
-     "odds": "13/2",
-     "odds_dec": 7.5,
+     "odds": "12/1",
+     "odds_dec": 13.0,
      "timeform_stars": 3,
      "commentary": "Fourteen runs since last win in 2025. Ninth of 10 in handicap (3/1) at Wolverhampton (7f) when last seen in July. First run for yard after leaving David O'Meara. Cheekpieces back on. Worth a second look in the betting.",
      "history": {
@@ -7018,8 +7018,8 @@
      "jockey": "Edward Greatrex",
      "jockey_claim": 0,
      "trainer": "P T Midgley",
-     "odds": "150/1",
-     "odds_dec": 151.0,
+     "odds": "100/1",
+     "odds_dec": 101.0,
      "timeform_stars": 1,
      "commentary": "Fair 6f winner at 2 yrs for George Boughey but struggled for Michael Keady earlier this year. Off 6 months ahead of first run for Paul Midgley after a 1,000 gns sale in October.",
      "history": {
@@ -9545,6 +9545,130 @@
      "rank": 2
     },
     {
+     "horse": "Contorno",
+     "slug": "contorno",
+     "cloth": 10,
+     "draw": 9,
+     "age": 3,
+     "form": "598000",
+     "days": 24,
+     "status": "RUNNER",
+     "doubtful": false,
+     "weight": "8-8",
+     "weight_lbs": 120,
+     "headgear": [],
+     "headgear_codes": [],
+     "official_rating": 50,
+     "jockey": "Rhys Elliott",
+     "jockey_claim": 3,
+     "trainer": "T P Tate",
+     "odds": "33/1",
+     "odds_dec": 34.0,
+     "timeform_stars": 1,
+     "commentary": "Two Newcastle wins at the start of 2026 but has struggled badly at that venue in recent outings.",
+     "history": {
+      "course_distance_wins": 0,
+      "course_wins": 0,
+      "distance_wins": 0
+     },
+     "score": 8,
+     "grade": "thin",
+     "grade_label": "Thin case",
+     "flagged": false,
+     "factors": [
+      {
+       "kind": "claim",
+       "label": "Jockey allowance",
+       "points": 8,
+       "detail": "3lb claim now vs 0lb last time"
+      },
+      {
+       "kind": "weight",
+       "label": "Weight carried",
+       "points": 6,
+       "detail": "8-8 today vs 9-2 last time (-8lb)"
+      },
+      {
+       "kind": "class",
+       "label": "Class / handicap mark",
+       "points": 3,
+       "detail": "OR 53 → 50 (-3)"
+      },
+      {
+       "kind": "form",
+       "label": "Well down the field",
+       "points": -3,
+       "detail": "11th/14 last time"
+      },
+      {
+       "kind": "note",
+       "label": "Weakened / one pace",
+       "points": -6,
+       "detail": "weakened"
+      }
+     ],
+     "changes": {
+      "trip": {
+       "delta_f": 1.07,
+       "drop_f": 0.0,
+       "direction": "up",
+       "label": "Up 1.07f",
+       "today": "6f 16y",
+       "last": "5f"
+      },
+      "claim": {
+       "today": 3,
+       "last": 0,
+       "delta": 3,
+       "label": "+3lb more allowance",
+       "jockey_last": "C Lee"
+      },
+      "weight": {
+       "today": "8-8",
+       "last": "9-2",
+       "delta_lbs": -8,
+       "label": "8lb lighter"
+      },
+      "class": {
+       "today": "6",
+       "last": "6",
+       "delta": 0,
+       "label": "Same class (Cl6)"
+      },
+      "mark": {
+       "today": 50,
+       "last": 53,
+       "delta": -3,
+       "label": "OR 50 (-3 vs last time)"
+      },
+      "flat_prev": true
+     },
+     "last_run": {
+      "date": "2026-12-04",
+      "days_ago": 24,
+      "course": "Newcastle",
+      "distance": "5f",
+      "distance_f": 5.0,
+      "race_name": "Midnite A Next Generation Betting App Handicap",
+      "class": "6",
+      "run_type": "FLAT",
+      "going": "Standard",
+      "position": 11,
+      "runners": 14,
+      "result": "11th",
+      "odds": "22/1",
+      "odds_dec": 23.0,
+      "weight": "9-2",
+      "bha": 53,
+      "jockey": "C Lee",
+      "jockey_claim": 0,
+      "comment": "Midfield, ridden over 2f out, weakened over 1f out"
+     },
+     "today_result": "",
+     "today_pos": 0,
+     "rank": 3
+    },
+    {
      "horse": "Blue Deveron",
      "slug": "blue-deveron",
      "cloth": 1,
@@ -9657,124 +9781,6 @@
       "jockey": "Joanna Mason",
       "jockey_claim": 0,
       "comment": "Prominent on outside, effort to lead and edged left 1f out, headed inside final final furlong, held towards finish"
-     },
-     "today_result": "",
-     "today_pos": 0,
-     "rank": 3
-    },
-    {
-     "horse": "Contorno",
-     "slug": "contorno",
-     "cloth": 10,
-     "draw": 9,
-     "age": 3,
-     "form": "598000",
-     "days": 24,
-     "status": "RUNNER",
-     "doubtful": false,
-     "weight": "8-8",
-     "weight_lbs": 120,
-     "headgear": [],
-     "headgear_codes": [],
-     "official_rating": 50,
-     "jockey": "L Morris",
-     "jockey_claim": 0,
-     "trainer": "T P Tate",
-     "odds": "33/1",
-     "odds_dec": 34.0,
-     "timeform_stars": 1,
-     "commentary": "Two Newcastle wins at the start of 2026 but has struggled badly at that venue in recent outings.",
-     "history": {
-      "course_distance_wins": 0,
-      "course_wins": 0,
-      "distance_wins": 0
-     },
-     "score": 0,
-     "grade": "thin",
-     "grade_label": "Thin case",
-     "flagged": false,
-     "factors": [
-      {
-       "kind": "weight",
-       "label": "Weight carried",
-       "points": 6,
-       "detail": "8-8 today vs 9-2 last time (-8lb)"
-      },
-      {
-       "kind": "class",
-       "label": "Class / handicap mark",
-       "points": 3,
-       "detail": "OR 53 → 50 (-3)"
-      },
-      {
-       "kind": "form",
-       "label": "Well down the field",
-       "points": -3,
-       "detail": "11th/14 last time"
-      },
-      {
-       "kind": "note",
-       "label": "Weakened / one pace",
-       "points": -6,
-       "detail": "weakened"
-      }
-     ],
-     "changes": {
-      "trip": {
-       "delta_f": 1.07,
-       "drop_f": 0.0,
-       "direction": "up",
-       "label": "Up 1.07f",
-       "today": "6f 16y",
-       "last": "5f"
-      },
-      "claim": {
-       "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "C Lee"
-      },
-      "weight": {
-       "today": "8-8",
-       "last": "9-2",
-       "delta_lbs": -8,
-       "label": "8lb lighter"
-      },
-      "class": {
-       "today": "6",
-       "last": "6",
-       "delta": 0,
-       "label": "Same class (Cl6)"
-      },
-      "mark": {
-       "today": 50,
-       "last": 53,
-       "delta": -3,
-       "label": "OR 50 (-3 vs last time)"
-      },
-      "flat_prev": true
-     },
-     "last_run": {
-      "date": "2026-12-04",
-      "days_ago": 24,
-      "course": "Newcastle",
-      "distance": "5f",
-      "distance_f": 5.0,
-      "race_name": "Midnite A Next Generation Betting App Handicap",
-      "class": "6",
-      "run_type": "FLAT",
-      "going": "Standard",
-      "position": 11,
-      "runners": 14,
-      "result": "11th",
-      "odds": "22/1",
-      "odds_dec": 23.0,
-      "weight": "9-2",
-      "bha": 53,
-      "jockey": "C Lee",
-      "jockey_claim": 0,
-      "comment": "Midfield, ridden over 2f out, weakened over 1f out"
      },
      "today_result": "",
      "today_pos": 0,
