@@ -2,129 +2,28 @@
  "app": "aw-improvers",
  "date": "2026-12-28",
  "date_long": "Monday 28 December 2026",
- "generated_at": "2026-12-28T07:20:17+00:00",
+ "generated_at": "2026-12-28T13:01:56+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Southwell"
  ],
  "counts": {
   "races": 7,
-  "runners": 67,
-  "flagged": 17,
-  "live_plus": 3,
-  "races_flagged": 6,
+  "runners": 64,
+  "flagged": 16,
+  "live_plus": 2,
+  "races_flagged": 5,
   "by_course": {
    "Southwell": 7
   },
   "by_grade": {
-   "live": 3,
+   "live": 2,
    "radar": 14,
-   "thin": 37,
+   "thin": 35,
    "watch": 13
   }
  },
  "leaders": [
-  {
-   "race_id": 955414,
-   "time": "18:00",
-   "meeting": "Southwell",
-   "race_name": "Midnite A Next Generation Betting App Handicap (Div 2)",
-   "distance": "6f 16y",
-   "class": "6",
-   "horse": "Delagate This Lord",
-   "slug": "delagate-this-lord",
-   "score": 44,
-   "grade": "live",
-   "grade_label": "Live improver",
-   "odds": "5/2",
-   "jockey": "Conor Whiteley",
-   "jockey_claim": 5,
-   "trainer": "S Hanlon",
-   "last_run": {
-    "date": "2026-12-03",
-    "days_ago": 25,
-    "course": "Southwell",
-    "distance": "6f 16y",
-    "distance_f": 6.07,
-    "race_name": "Midnite Its Actually Pretty Good Handicap",
-    "class": "6",
-    "run_type": "FLAT",
-    "going": "Standard",
-    "position": 2,
-    "runners": 8,
-    "result": "2nd",
-    "odds": "14/1",
-    "odds_dec": 15.0,
-    "weight": "9-3",
-    "bha": 58,
-    "jockey": "Billy Garritty",
-    "jockey_claim": 0,
-    "comment": "Wore hood and went early to post, held up in rear, switched right for running room but hampered over 2f out, soon ridden and switched left for clear run, every chance inside final furlong, held by winner close home"
-   },
-   "factors": [
-    {
-     "kind": "note",
-     "label": "Hard-luck story",
-     "points": 26,
-     "detail": "“hampered” and in contention"
-    },
-    {
-     "kind": "claim",
-     "label": "Jockey allowance",
-     "points": 11,
-     "detail": "5lb claim now vs 0lb last time"
-    },
-    {
-     "kind": "form",
-     "label": "Runner-up last time",
-     "points": 4,
-     "detail": "Beaten but close last time"
-    },
-    {
-     "kind": "course",
-     "label": "Proven C&D winner",
-     "points": 3,
-     "detail": "1 course-and-distance win"
-    }
-   ],
-   "changes": {
-    "trip": {
-     "delta_f": -0.0,
-     "drop_f": 0.0,
-     "direction": "same",
-     "label": "Same trip",
-     "today": "6f 16y",
-     "last": "6f 16y"
-    },
-    "claim": {
-     "today": 5,
-     "last": 0,
-     "delta": 5,
-     "label": "+5lb more allowance",
-     "jockey_last": "Billy Garritty"
-    },
-    "weight": {
-     "today": "9-3",
-     "last": "9-3",
-     "delta_lbs": 0,
-     "label": "Same weight"
-    },
-    "class": {
-     "today": "6",
-     "last": "6",
-     "delta": 0,
-     "label": "Same class (Cl6)"
-    },
-    "mark": {
-     "today": 59,
-     "last": 58,
-     "delta": 1,
-     "label": "OR 59 (+1 vs last time)"
-    },
-    "flat_prev": true
-   },
-   "today_result": ""
-  },
   {
    "race_id": 955408,
    "time": "14:50",
@@ -7246,8 +7145,10 @@
    "going": "Standard",
    "surface": "ALLWEATHER",
    "verdict": "A case can be made for several but the way CHARGING THUNDER shaped over shorter last time bodes well in what could be a tactical race. Fleurman and Senor Cortez may prove the biggest dangers.",
-   "runners_total": 6,
-   "non_runners": [],
+   "runners_total": 5,
+   "non_runners": [
+    "Sheradann"
+   ],
    "settled": false,
    "top_score": 27,
    "top_horse": "Fleurman",
@@ -7904,140 +7805,6 @@
      "today_result": "",
      "today_pos": 0,
      "rank": 5
-    },
-    {
-     "horse": "Sheradann",
-     "slug": "sheradann",
-     "cloth": 2,
-     "draw": 5,
-     "age": 6,
-     "form": "0-03490",
-     "days": 19,
-     "status": "RUNNER",
-     "doubtful": false,
-     "weight": "10-2",
-     "weight_lbs": 142,
-     "headgear": [
-      "Tongue strap"
-     ],
-     "headgear_codes": [
-      "t"
-     ],
-     "official_rating": 85,
-     "jockey": "Edward Greatrex",
-     "jockey_claim": 0,
-     "trainer": "Ian Williams",
-     "odds": "7/1",
-     "odds_dec": 8.0,
-     "timeform_stars": 1,
-     "commentary": "Has proved more miss than hit since winning at Kempton last October. Again well held on return there after 8-month absence earlier this month and now has a bit to prove. Hood left off here.",
-     "history": {
-      "course_distance_wins": 1,
-      "course_wins": 0,
-      "distance_wins": 0
-     },
-     "score": -10,
-     "grade": "thin",
-     "grade_label": "Thin case",
-     "flagged": false,
-     "factors": [
-      {
-       "kind": "course",
-       "label": "Proven C&D winner",
-       "points": 3,
-       "detail": "1 course-and-distance win"
-      },
-      {
-       "kind": "form",
-       "label": "Recent run",
-       "points": 2,
-       "detail": "19 days ago"
-      },
-      {
-       "kind": "class",
-       "label": "Class / handicap mark",
-       "points": -2,
-       "detail": "Class rise Cl2 → Cl4; OR 87 → 85 (-2)"
-      },
-      {
-       "kind": "form",
-       "label": "Well down the field",
-       "points": -3,
-       "detail": "10th/13 last time"
-      },
-      {
-       "kind": "weight",
-       "label": "Weight carried",
-       "points": -4,
-       "detail": "10-2 today vs 8-10 last time (+20lb)"
-      },
-      {
-       "kind": "note",
-       "label": "Weakened / one pace",
-       "points": -6,
-       "detail": "weakened"
-      }
-     ],
-     "changes": {
-      "trip": {
-       "delta_f": 0.47,
-       "drop_f": 0.0,
-       "direction": "up",
-       "label": "Up 0.47f",
-       "today": "2m 102y",
-       "last": "1m 7f 218y"
-      },
-      "claim": {
-       "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "Edward Greatrex"
-      },
-      "weight": {
-       "today": "10-2",
-       "last": "8-10",
-       "delta_lbs": 20,
-       "label": "20lb heavier"
-      },
-      "class": {
-       "today": "4",
-       "last": "2",
-       "delta": 2,
-       "label": "Cl4 (up from Cl2)"
-      },
-      "mark": {
-       "today": 85,
-       "last": 87,
-       "delta": -2,
-       "label": "OR 85 (-2 vs last time)"
-      },
-      "flat_prev": true
-     },
-     "last_run": {
-      "date": "2026-12-09",
-      "days_ago": 19,
-      "course": "Kempton",
-      "distance": "1m 7f 218y",
-      "distance_f": 15.99,
-      "race_name": "Unibet London Stayers' Series (Final) Handicap (GBBPlus Race)",
-      "class": "2",
-      "run_type": "FLAT",
-      "going": "Standard / Slow",
-      "position": 10,
-      "runners": 13,
-      "result": "10th",
-      "odds": "66/1",
-      "odds_dec": 67.0,
-      "weight": "8-10",
-      "bha": 87,
-      "jockey": "Edward Greatrex",
-      "jockey_claim": 0,
-      "comment": "Held up behind leaders, strongly ridden over 2f out, weakened over 1f out"
-     },
-     "today_result": "",
-     "today_pos": 0,
-     "rank": 6
     }
    ]
   },
@@ -9485,133 +9252,18 @@
    "going": "Standard",
    "surface": "ALLWEATHER",
    "verdict": "DELAGATE THIS LORD is only days away from his 13th birthday but his latest C&D second shows he's still capable of running to a fair level and he's taken to go one better. Dual C&D scorer Overbudget had an excuse last time and is feared most ahead of Komorkis who should be sharper with a recent outing behind her.",
-   "runners_total": 10,
-   "non_runners": [],
+   "runners_total": 8,
+   "non_runners": [
+    "Son Of Astar",
+    "Delagate This Lord"
+   ],
    "settled": false,
-   "top_score": 44,
-   "top_horse": "Delagate This Lord",
-   "top_grade": "live",
-   "top_grade_label": "Live improver",
-   "flagged_count": 1,
+   "top_score": 15,
+   "top_horse": "Beach Partee",
+   "top_grade": "watch",
+   "top_grade_label": "Watch",
+   "flagged_count": 0,
    "runners": [
-    {
-     "horse": "Delagate This Lord",
-     "slug": "delagate-this-lord",
-     "cloth": 6,
-     "draw": 8,
-     "age": 12,
-     "form": "48-0852",
-     "days": 25,
-     "status": "RUNNER",
-     "doubtful": false,
-     "weight": "9-3",
-     "weight_lbs": 129,
-     "headgear": [],
-     "headgear_codes": [],
-     "official_rating": 59,
-     "jockey": "Conor Whiteley",
-     "jockey_claim": 5,
-     "trainer": "S Hanlon",
-     "odds": "5/2",
-     "odds_dec": 3.5,
-     "timeform_stars": 5,
-     "commentary": "C&D winner. Best effort for current yard when second of 8 over C&D 25 days ago. Has handicapping scope if he can build on that.",
-     "history": {
-      "course_distance_wins": 1,
-      "course_wins": 0,
-      "distance_wins": 0
-     },
-     "score": 44,
-     "grade": "live",
-     "grade_label": "Live improver",
-     "flagged": true,
-     "factors": [
-      {
-       "kind": "note",
-       "label": "Hard-luck story",
-       "points": 26,
-       "detail": "“hampered” and in contention"
-      },
-      {
-       "kind": "claim",
-       "label": "Jockey allowance",
-       "points": 11,
-       "detail": "5lb claim now vs 0lb last time"
-      },
-      {
-       "kind": "form",
-       "label": "Runner-up last time",
-       "points": 4,
-       "detail": "Beaten but close last time"
-      },
-      {
-       "kind": "course",
-       "label": "Proven C&D winner",
-       "points": 3,
-       "detail": "1 course-and-distance win"
-      }
-     ],
-     "changes": {
-      "trip": {
-       "delta_f": -0.0,
-       "drop_f": 0.0,
-       "direction": "same",
-       "label": "Same trip",
-       "today": "6f 16y",
-       "last": "6f 16y"
-      },
-      "claim": {
-       "today": 5,
-       "last": 0,
-       "delta": 5,
-       "label": "+5lb more allowance",
-       "jockey_last": "Billy Garritty"
-      },
-      "weight": {
-       "today": "9-3",
-       "last": "9-3",
-       "delta_lbs": 0,
-       "label": "Same weight"
-      },
-      "class": {
-       "today": "6",
-       "last": "6",
-       "delta": 0,
-       "label": "Same class (Cl6)"
-      },
-      "mark": {
-       "today": 59,
-       "last": 58,
-       "delta": 1,
-       "label": "OR 59 (+1 vs last time)"
-      },
-      "flat_prev": true
-     },
-     "last_run": {
-      "date": "2026-12-03",
-      "days_ago": 25,
-      "course": "Southwell",
-      "distance": "6f 16y",
-      "distance_f": 6.07,
-      "race_name": "Midnite Its Actually Pretty Good Handicap",
-      "class": "6",
-      "run_type": "FLAT",
-      "going": "Standard",
-      "position": 2,
-      "runners": 8,
-      "result": "2nd",
-      "odds": "14/1",
-      "odds_dec": 15.0,
-      "weight": "9-3",
-      "bha": 58,
-      "jockey": "Billy Garritty",
-      "jockey_claim": 0,
-      "comment": "Wore hood and went early to post, held up in rear, switched right for running room but hampered over 2f out, soon ridden and switched left for clear run, every chance inside final furlong, held by winner close home"
-     },
-     "today_result": "",
-     "today_pos": 0,
-     "rank": 1
-    },
     {
      "horse": "Beach Partee",
      "slug": "beach-partee",
@@ -9756,7 +9408,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 2
+     "rank": 1
     },
     {
      "horse": "On Key",
@@ -9890,7 +9542,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 3
+     "rank": 2
     },
     {
      "horse": "Blue Deveron",
@@ -10008,7 +9660,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 4
+     "rank": 3
     },
     {
      "horse": "Contorno",
@@ -10126,7 +9778,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 5
+     "rank": 4
     },
     {
      "horse": "Skewsby",
@@ -10260,7 +9912,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 6
+     "rank": 5
     },
     {
      "horse": "Chasing Gold",
@@ -10394,7 +10046,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 7
+     "rank": 6
     },
     {
      "horse": "Komorkis",
@@ -10512,119 +10164,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 8
-    },
-    {
-     "horse": "Son Of Astar",
-     "slug": "son-of-astar",
-     "cloth": 5,
-     "draw": 3,
-     "age": 4,
-     "form": "071256",
-     "days": 2,
-     "status": "RUNNER",
-     "doubtful": false,
-     "weight": "9-4",
-     "weight_lbs": 130,
-     "headgear": [],
-     "headgear_codes": [],
-     "official_rating": 60,
-     "jockey": "David Probert",
-     "jockey_claim": 0,
-     "trainer": "A W Carroll",
-     "odds": "10/1",
-     "odds_dec": 11.0,
-     "timeform_stars": 3,
-     "commentary": "Latest win at Ffos Las in August. Also went close there in September but last of 6 back on all-weather at Wolverhampton on Boxing Day.",
-     "history": {
-      "course_distance_wins": 0,
-      "course_wins": 0,
-      "distance_wins": 0
-     },
-     "score": -8,
-     "grade": "thin",
-     "grade_label": "Thin case",
-     "flagged": false,
-     "factors": [
-      {
-       "kind": "form",
-       "label": "Recent run",
-       "points": 2,
-       "detail": "2 days ago"
-      },
-      {
-       "kind": "class",
-       "label": "Class / handicap mark",
-       "points": -4,
-       "detail": "Class rise Cl5 → Cl6"
-      },
-      {
-       "kind": "note",
-       "label": "Weakened / one pace",
-       "points": -6,
-       "detail": "outpaced, weakened"
-      }
-     ],
-     "changes": {
-      "trip": {
-       "delta_f": 0.98,
-       "drop_f": 0.0,
-       "direction": "up",
-       "label": "Up 0.98f",
-       "today": "6f 16y",
-       "last": "5f 21y"
-      },
-      "claim": {
-       "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "Cieren Fallon"
-      },
-      "weight": {
-       "today": "9-4",
-       "last": "9-3",
-       "delta_lbs": 1,
-       "label": "1lb heavier"
-      },
-      "class": {
-       "today": "6",
-       "last": "5",
-       "delta": 1,
-       "label": "Cl6 (up from Cl5)"
-      },
-      "mark": {
-       "today": 60,
-       "last": 60,
-       "delta": 0,
-       "label": "Same mark (OR 60)"
-      },
-      "flat_prev": true
-     },
-     "last_run": {
-      "date": "2026-12-26",
-      "days_ago": 2,
-      "course": "Wolverhampton",
-      "distance": "5f 21y",
-      "distance_f": 5.1,
-      "race_name": "Midnite Ain't Your Grandad's Bookie Handicap",
-      "class": "5",
-      "run_type": "FLAT",
-      "going": "Standard",
-      "position": 6,
-      "runners": 6,
-      "result": "6th",
-      "odds": "14/1",
-      "odds_dec": 15.0,
-      "weight": "9-3",
-      "bha": 60,
-      "jockey": "Cieren Fallon",
-      "jockey_claim": 0,
-      "comment": "Reared slightly start, in rear and always outpaced, weakened inside final furlong"
-     },
-     "today_result": "",
-     "today_pos": 0,
-     "rank": 9
+     "rank": 7
     },
     {
      "horse": "Overbudget",
@@ -10758,7 +10298,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 10
+     "rank": 8
     }
    ]
   }
