@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2026-12-28",
  "date_long": "Monday 28 December 2026",
- "generated_at": "2026-12-28T17:01:47+00:00",
+ "generated_at": "2026-12-28T17:32:00+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Southwell"
@@ -486,7 +486,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "4th"
   },
   {
    "race_id": 955860,
@@ -7149,7 +7149,7 @@
    "non_runners": [
     "Sheradann"
    ],
-   "settled": false,
+   "settled": true,
    "top_score": 27,
    "top_horse": "Fleurman",
    "top_grade": "radar",
@@ -7292,8 +7292,8 @@
       "jockey_claim": 0,
       "comment": "Chased leaders, ridden over 2f out, stayed on strongly from over 1f out to lead inside final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 1
     },
     {
@@ -7416,8 +7416,8 @@
       "jockey_claim": 0,
       "comment": "Early to post wearing hood and mounted on course, slowly into stride, towards rear, headway 3f out, ridden 2f out, no further impression 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 2
     },
     {
@@ -7546,8 +7546,8 @@
       "jockey_claim": 0,
       "comment": "Mid-division, ridden 2f out, edged left and hampered rival over 1f out, weakened final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 3
     },
     {
@@ -7674,8 +7674,8 @@
       "jockey_claim": 3,
       "comment": "Held up in rear, headway 3f out, pushed along 2f out, plugged on, went second towards line"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 4
     },
     {
@@ -7802,8 +7802,8 @@
       "jockey_claim": 0,
       "comment": "Held up towards rear, headway and ridden to lead over 2f out, extended advantage by many lengths inside final furlong, eased close home"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 5
     }
    ]
