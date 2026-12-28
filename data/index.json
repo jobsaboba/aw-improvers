@@ -1,8 +1,17 @@
 {
  "app": "aw-improvers",
- "generated_at": "2026-12-27T13:02:13+00:00",
- "latest": "2026-12-27",
+ "generated_at": "2026-12-28T07:20:17+00:00",
+ "latest": "2026-12-28",
  "days": [
+  {
+   "date": "2026-12-28",
+   "meetings": [
+    "Southwell"
+   ],
+   "races": 7,
+   "runners": 67,
+   "flagged": 17
+  },
   {
    "date": "2026-12-27",
    "meetings": [
