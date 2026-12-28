@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2026-12-28",
  "date_long": "Monday 28 December 2026",
- "generated_at": "2026-12-28T18:01:52+00:00",
+ "generated_at": "2026-12-28T18:32:19+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Southwell"
@@ -9257,7 +9257,7 @@
     "Son Of Astar",
     "Delagate This Lord"
    ],
-   "settled": false,
+   "settled": true,
    "top_score": 15,
    "top_horse": "Beach Partee",
    "top_grade": "watch",
@@ -9286,8 +9286,8 @@
      "jockey": "K T O'Neill",
      "jockey_claim": 0,
      "trainer": "S Dixon",
-     "odds": "5/1",
-     "odds_dec": 6.0,
+     "odds": "17/2",
+     "odds_dec": 9.5,
      "timeform_stars": 3,
      "commentary": "14/1, back on form to snap a losing run in 6f handicap at Lingfield 11 days ago, well positioned. Not an obvious one to follow up.",
      "history": {
@@ -9406,8 +9406,8 @@
       "jockey_claim": 3,
       "comment": "Prominent, ridden over 2f out, ran on to lead inside final furlong, always doing enough towards finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 1
     },
     {
@@ -9432,8 +9432,8 @@
      "jockey": "Tyler Heard",
      "jockey_claim": 0,
      "trainer": "S Dixon",
-     "odds": "33/1",
-     "odds_dec": 34.0,
+     "odds": "9/1",
+     "odds_dec": 10.0,
      "timeform_stars": 2,
      "commentary": "Gained a deserved first success over 7f at Wolverhampton in July. Placed a few times since but his recent efforts have been disappointing.",
      "history": {
@@ -9540,8 +9540,8 @@
       "jockey_claim": 0,
       "comment": "Chased leaders, outpaced over 2f out, soon weakened"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "7th",
+     "today_pos": 7,
      "rank": 2
     },
     {
@@ -9562,8 +9562,8 @@
      "jockey": "Rhys Elliott",
      "jockey_claim": 3,
      "trainer": "T P Tate",
-     "odds": "33/1",
-     "odds_dec": 34.0,
+     "odds": "28/1",
+     "odds_dec": 29.0,
      "timeform_stars": 1,
      "commentary": "Two Newcastle wins at the start of 2026 but has struggled badly at that venue in recent outings.",
      "history": {
@@ -9664,8 +9664,8 @@
       "jockey_claim": 0,
       "comment": "Midfield, ridden over 2f out, weakened over 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 3
     },
     {
@@ -9686,8 +9686,8 @@
      "jockey": "Joanna Mason",
      "jockey_claim": 0,
      "trainer": "D Shaw",
-     "odds": "3/1",
-     "odds_dec": 4.0,
+     "odds": "15/2",
+     "odds_dec": 8.5,
      "timeform_stars": 3,
      "commentary": "Fair maiden. 17/2, second of 6 in novice at Wolverhampton (5f) 7 days ago.",
      "history": {
@@ -9782,8 +9782,8 @@
       "jockey_claim": 0,
       "comment": "Prominent on outside, effort to lead and edged left 1f out, headed inside final final furlong, held towards finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 4
     },
     {
@@ -9808,8 +9808,8 @@
      "jockey": "Billy Garritty",
      "jockey_claim": 0,
      "trainer": "M & D Easterby",
-     "odds": "25/1",
-     "odds_dec": 26.0,
+     "odds": "5/2",
+     "odds_dec": 3.5,
      "timeform_stars": 2,
      "commentary": "Runner-up in 7f novice at Redcar in September but has failed to back it up all 4 runs since. A drop to sprinting and new headgear (cheekpieces for visor) needs to have a positive effect.",
      "history": {
@@ -9916,8 +9916,8 @@
       "jockey_claim": 7,
       "comment": "Took keen hold, tracked leaders, went second over 4f out, weakened inside final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 5
     },
     {
@@ -9942,8 +9942,8 @@
      "jockey": "Callum Shepherd",
      "jockey_claim": 0,
      "trainer": "M Murphy",
-     "odds": "14/1",
-     "odds_dec": 15.0,
+     "odds": "17/2",
+     "odds_dec": 9.5,
      "timeform_stars": 3,
      "commentary": "Bit below form when fifth of 12 in handicap at Kempton (6f, 14/1) when last seen in September. First run for yard after leaving Michael Keady. Tongue strap back on.",
      "history": {
@@ -10050,8 +10050,8 @@
       "jockey_claim": 0,
       "comment": "Wore hood to post, raced freely, midfield, ridden and headway 2f out, ran on inside final furlong, never nearer"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 6
     },
     {
@@ -10072,8 +10072,8 @@
      "jockey": "Sean Kirrane",
      "jockey_claim": 0,
      "trainer": "L A Mullaney",
-     "odds": "33/1",
-     "odds_dec": 34.0,
+     "odds": "13/2",
+     "odds_dec": 7.5,
      "timeform_stars": 3,
      "commentary": "Low-mileage 4-y-o who posted her best effort for current connections when creditable second of 7 in handicap at Pontefract (5f, good) in June. Looked rusty back from 6 months off when sixth of 8 over 5f here 3 weeks ago and should be sharper now.",
      "history": {
@@ -10168,8 +10168,8 @@
       "jockey_claim": 0,
       "comment": "Mid-division, pushed along halfway, no response"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "8th",
+     "today_pos": 8,
      "rank": 7
     },
     {
@@ -10194,8 +10194,8 @@
      "jockey": "A Mullen",
      "jockey_claim": 0,
      "trainer": "M Appleby",
-     "odds": "7/2",
-     "odds_dec": 4.5,
+     "odds": "11/4",
+     "odds_dec": 3.75,
      "timeform_stars": 4,
      "commentary": "Two C&D wins this autumn.15/2, seventh of 10 in handicap at Wolverhampton (6f) 28 days ago, doing too much too soon. Treated as if still in form.",
      "history": {
@@ -10302,8 +10302,8 @@
       "jockey_claim": 7,
       "comment": "Prominent on inside, led over 3f out, headed over 1f out, soon hung right, weakened inside final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 8
     }
    ]
