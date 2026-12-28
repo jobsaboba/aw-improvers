@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2026-12-28",
  "date_long": "Monday 28 December 2026",
- "generated_at": "2026-12-28T16:32:10+00:00",
+ "generated_at": "2026-12-28T17:01:47+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Southwell"
@@ -381,7 +381,7 @@
    "score": 27,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "9/2",
+   "odds": "16/1",
    "jockey": "Dylan Hogan",
    "jockey_claim": 0,
    "trainer": "P Morris",
@@ -837,7 +837,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "5th"
   },
   {
    "race_id": 955860,
@@ -1063,7 +1063,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "9th"
   },
   {
    "race_id": 955413,
@@ -1390,7 +1390,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "3rd"
   },
   {
    "race_id": 955411,
@@ -1509,7 +1509,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "6th"
   },
   {
    "race_id": 955860,
@@ -5677,7 +5677,7 @@
    "verdict": "Scott Dixon holds a strong hand, with a narrow vote going to SHAW PARK over Billy Loughnane-ridden stablemate King of York. King of Ithaca is next on the list.",
    "runners_total": 11,
    "non_runners": [],
-   "settled": false,
+   "settled": true,
    "top_score": 25,
    "top_horse": "Shaw Park",
    "top_grade": "radar",
@@ -5820,8 +5820,8 @@
       "jockey_claim": 0,
       "comment": "Led, ridden 2f out, pressed over 1f out, faced sustained duel inside final furlong, headed narrowly 110yds out, kept on gamely near finish, just held"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 1
     },
     {
@@ -5950,8 +5950,8 @@
       "jockey_claim": 0,
       "comment": "Mid-division, headway over 1f out, kept on inside final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "9th",
+     "today_pos": 9,
      "rank": 2
     },
     {
@@ -6084,8 +6084,8 @@
       "jockey_claim": 0,
       "comment": "Midfield, ridden and headway when switched right over 2f out, challenged 1f out, pressed winner inside final furlong, led last 110yds, always doing enough near finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 3
     },
     {
@@ -6220,8 +6220,8 @@
       "jockey_claim": 0,
       "comment": "Mid-division, ridden 2f out, kept on one pace from over 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 4
     },
     {
@@ -6344,8 +6344,8 @@
       "jockey_claim": 0,
       "comment": "Wore red hood to post, chased leaders, pushed along 3f out, plugged on but no impression"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 5
     },
     {
@@ -6474,8 +6474,8 @@
       "jockey_claim": 0,
       "comment": "Raced freely, chased leaders, ridden over 2f out, no extra 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "8th",
+     "today_pos": 8,
      "rank": 6
     },
     {
@@ -6610,8 +6610,8 @@
       "jockey_claim": 0,
       "comment": "Led, headed and ridden over 2f out, soon weakened"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 7
     },
     {
@@ -6728,8 +6728,8 @@
       "jockey_claim": 0,
       "comment": "Wore red hood to post, front mid-division, closed well over 2f out, pushed along in third under 2f out, stayed on one pace"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 8
     },
     {
@@ -6862,8 +6862,8 @@
       "jockey_claim": 5,
       "comment": "Went to post early, raced wide early, led, pushed along over 2f out, headed 1f out, stayed on one pace"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "7th",
+     "today_pos": 7,
      "rank": 9
     },
     {
@@ -6996,8 +6996,8 @@
       "jockey_claim": 0,
       "comment": "Anticipated the start and accelerated the gate, rear of midfield, outpaced 2f out, weakened inside final 110yds"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "10th",
+     "today_pos": 10,
      "rank": 10
     },
     {
@@ -7126,8 +7126,8 @@
       "jockey_claim": 0,
       "comment": "Midfield, ridden over 3f out, no response, eased 2f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "11th",
+     "today_pos": 11,
      "rank": 11
     }
    ]
@@ -7178,8 +7178,8 @@
      "jockey": "Dylan Hogan",
      "jockey_claim": 0,
      "trainer": "P Morris",
-     "odds": "9/2",
-     "odds_dec": 5.5,
+     "odds": "16/1",
+     "odds_dec": 17.0,
      "timeform_stars": 4,
      "commentary": "Scored at Kempton in March and doubled his tally for the year at Wolverhampton 2 weeks ago. Steps into a higher grade and for all he hasn't been the most consistent at times, his yard is in very good nick at present.",
      "history": {
@@ -7320,8 +7320,8 @@
      "jockey": "Billy Loughnane",
      "jockey_claim": 0,
      "trainer": "E Bethell",
-     "odds": "5/1",
-     "odds_dec": 6.0,
+     "odds": "2/1",
+     "odds_dec": 3.0,
      "timeform_stars": 2,
      "commentary": "Successful 3 times between last December and April. Has been let down by his attitude at the start both starts since returning after 6 months off. Cheekpieces go back on with eyeshields now added. Loughnane in the saddle is a positive.",
      "history": {
@@ -7438,8 +7438,8 @@
      "jockey": "David Probert",
      "jockey_claim": 0,
      "trainer": "D Donovan",
-     "odds": "10/1",
-     "odds_dec": 11.0,
+     "odds": "5/2",
+     "odds_dec": 3.5,
      "timeform_stars": 4,
      "commentary": "Completed an all-weather hat-trick this summer for John Butler. Made a positive start for this yard when third at Wolverhampton last month and wasn't discredited in a higher grade at Kempton 19 days ago. Eased in class and can bounce back.",
      "history": {
@@ -7572,8 +7572,8 @@
      "jockey": "Cieren Fallon",
      "jockey_claim": 0,
      "trainer": "James Owen",
-     "odds": "10/3",
-     "odds_dec": 4.333,
+     "odds": "11/4",
+     "odds_dec": 3.75,
      "timeform_stars": 5,
      "commentary": "C&D winner who's largely been in good heart of late, scoring at Chelmsford in November. Did best work late on over shorter at this course 17 days ago and should give another good account stepping back up significantly in trip.",
      "history": {
@@ -7700,8 +7700,8 @@
      "jockey": "Gina Mangan",
      "jockey_claim": 0,
      "trainer": "John Berry",
-     "odds": "2/1",
-     "odds_dec": 3.0,
+     "odds": "11/2",
+     "odds_dec": 6.5,
      "timeform_stars": 3,
      "commentary": "Been kept busy this year but has built up a good strike rate with 5 wins from 16 runs, all under this rider. Proved better than ever when drawing clear of some younger rivals to win by 7 lengths over C&D 10 days ago. A 6-lb higher mark may not be to his detriment in current form.",
      "history": {
