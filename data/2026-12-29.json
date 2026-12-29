@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2026-12-29",
  "date_long": "Tuesday 29 December 2026",
- "generated_at": "2026-12-29T17:01:21+00:00",
+ "generated_at": "2026-12-29T17:31:40+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Wolverhampton"
@@ -242,7 +242,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "7th"
   },
   {
    "race_id": 955493,
@@ -367,7 +367,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "4th"
   },
   {
    "race_id": 955495,
@@ -1015,7 +1015,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "1st"
   },
   {
    "race_id": 955494,
@@ -1136,7 +1136,7 @@
    "score": 20,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "4/1",
+   "odds": "9/2",
    "jockey": "Paddy Bradley",
    "jockey_claim": 0,
    "trainer": "C Fellowes",
@@ -1443,7 +1443,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "6th"
   }
  ],
  "races": [
@@ -1462,7 +1462,7 @@
    "verdict": "TORTURED SOUL looks ready to strike again and is preferred to thriving pair Sycamore Gap and Saxophonic.",
    "runners_total": 7,
    "non_runners": [],
-   "settled": false,
+   "settled": true,
    "top_score": 38,
    "top_horse": "Crackergee",
    "top_grade": "live",
@@ -1599,8 +1599,8 @@
       "jockey_claim": null,
       "comment": "Slowly into stride, pushed along early to race mid-division, headway to chase leaders 2f out, weakened 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "7th",
+     "today_pos": 7,
      "rank": 1
     },
     {
@@ -1741,8 +1741,8 @@
       "jockey_claim": null,
       "comment": "In touch, ridden over 2f out, not much room over 1f out, third and held inside final furlong, kept on"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 2
     },
     {
@@ -1871,8 +1871,8 @@
       "jockey_claim": null,
       "comment": "Midfield, headway over 2f out, ridden to lead over 1f out, kept on but edged right inside final furlong, asserted towards finish, readily"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 3
     },
     {
@@ -1995,8 +1995,8 @@
       "jockey_claim": null,
       "comment": "Held up towards rear, headway to track leaders 2f out, ridden and ran on well from over 1f out, just failed"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 4
     },
     {
@@ -2135,8 +2135,8 @@
       "jockey_claim": null,
       "comment": "Led, headed but remained prominent after 1f, ridden over 2f out, kept on inside final furlong, no extra close home"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 5
     },
     {
@@ -2259,8 +2259,8 @@
       "jockey_claim": null,
       "comment": "Prominent, pushed along under 3f out, ridden and faded 2f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 6
     },
     {
@@ -2365,8 +2365,8 @@
       "jockey_claim": null,
       "comment": "Midfield, slow 3 out, pushed along and dropped to rear 2 out, no impression before last"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 7
     }
    ]
@@ -2535,8 +2535,8 @@
      "jockey": "Paddy Bradley",
      "jockey_claim": 0,
      "trainer": "C Fellowes",
-     "odds": "4/1",
-     "odds_dec": 5.0,
+     "odds": "9/2",
+     "odds_dec": 5.5,
      "timeform_stars": 3,
      "commentary": "Gained a second success of the season at Chelmsford in December. Not disgraced when a close sixth of 8 in handicap here (5f) 10 days ago. Possibilities.",
      "history": {
@@ -2653,8 +2653,8 @@
      "jockey": "Joe Leavy",
      "jockey_claim": 0,
      "trainer": "I Furtado",
-     "odds": "9/4",
-     "odds_dec": 3.25,
+     "odds": "15/8",
+     "odds_dec": 2.875,
      "timeform_stars": 5,
      "commentary": "Not seen out this season until October but landed 9-runner handicap over C&D 22 days ago. Up 4 lb but scored cosily there and another bold showing is on the cards.",
      "history": {
@@ -2787,8 +2787,8 @@
      "jockey": "Cieren Fallon",
      "jockey_claim": 0,
      "trainer": "W J Haggas",
-     "odds": "9/2",
-     "odds_dec": 5.5,
+     "odds": "7/2",
+     "odds_dec": 4.5,
      "timeform_stars": 2,
      "commentary": "Doubled his tally for 2026 at Windsor in July but largely below par since and only sixth of 9 in handicap at Newcastle (5f) 24 days ago. Hood goes on for the first time.",
      "history": {
@@ -2903,8 +2903,8 @@
      "jockey": "H Crouch",
      "jockey_claim": 0,
      "trainer": "C G Cox",
-     "odds": "7/1",
-     "odds_dec": 8.0,
+     "odds": "11/1",
+     "odds_dec": 12.0,
      "timeform_stars": 2,
      "commentary": "Made a highly encouraging start for new yard when placed here and at Nottingham in the spring but disappointed twice after. Has since had a breathing operation and also fitted with a first-time tongue tie.",
      "history": {
@@ -3027,8 +3027,8 @@
      "jockey": "Myla Coppins",
      "jockey_claim": 5,
      "trainer": "A W Carroll",
-     "odds": "16/1",
-     "odds_dec": 17.0,
+     "odds": "28/1",
+     "odds_dec": 29.0,
      "timeform_stars": 2,
      "commentary": "Scored at Chepstow in May but arrives out of sorts, last of 9 in handicap at Southwell (6f) 27 days ago.",
      "history": {
