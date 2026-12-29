@@ -2,15 +2,15 @@
  "app": "aw-improvers",
  "date": "2026-12-29",
  "date_long": "Tuesday 29 December 2026",
- "generated_at": "2026-12-29T07:20:15+00:00",
+ "generated_at": "2026-12-29T13:02:24+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Wolverhampton"
  ],
  "counts": {
   "races": 7,
-  "runners": 55,
-  "flagged": 13,
+  "runners": 53,
+  "flagged": 12,
   "live_plus": 3,
   "races_flagged": 6,
   "by_course": {
@@ -18,9 +18,9 @@
   },
   "by_grade": {
    "live": 2,
-   "radar": 10,
+   "radar": 9,
    "strong": 1,
-   "thin": 35,
+   "thin": 34,
    "watch": 7
   }
  },
@@ -1227,113 +1227,6 @@
      "last": 83,
      "delta": 0,
      "label": "Same mark (OR 83)"
-    },
-    "flat_prev": true
-   },
-   "today_result": ""
-  },
-  {
-   "race_id": 955500,
-   "time": "20:30",
-   "meeting": "Wolverhampton",
-   "race_name": "Midnite: Built For 2026 Not 2006 Handicap",
-   "distance": "1m 1f 104y",
-   "class": "5",
-   "horse": "Lucky Luna",
-   "slug": "lucky-luna",
-   "score": 19,
-   "grade": "radar",
-   "grade_label": "On the radar",
-   "odds": "6/1",
-   "jockey": "S M Levey",
-   "jockey_claim": 0,
-   "trainer": "R Hannon",
-   "last_run": {
-    "date": "2026-12-17",
-    "days_ago": 12,
-    "course": "Chelmsford City",
-    "distance": "1m 2f",
-    "distance_f": 10.0,
-    "race_name": "Midnite It's Actually Pretty Good Handicap",
-    "class": "5",
-    "run_type": "FLAT",
-    "going": "Standard",
-    "position": 3,
-    "runners": 9,
-    "result": "3rd",
-    "odds": "5/1",
-    "odds_dec": 6.0,
-    "weight": "9-10",
-    "bha": 70,
-    "jockey": "S M Levey",
-    "jockey_claim": 0,
-    "comment": "Chased leaders, went second over 6f out until over 5f out, ridden and effort over 1f out, third and held well inside final furlong"
-   },
-   "factors": [
-    {
-     "kind": "trip",
-     "label": "Distance drop",
-     "points": 7,
-     "detail": "-0.53f today (1m 2f → 1m 1f 104y)"
-    },
-    {
-     "kind": "weight",
-     "label": "Weight carried",
-     "points": 6,
-     "detail": "9-4 today vs 9-10 last time (-6lb)"
-    },
-    {
-     "kind": "note",
-     "label": "In contention",
-     "points": 2,
-     "detail": "chased leaders, went second"
-    },
-    {
-     "kind": "form",
-     "label": "Recent run",
-     "points": 2,
-     "detail": "12 days ago"
-    },
-    {
-     "kind": "form",
-     "label": "Third last time",
-     "points": 2,
-     "detail": "Placed last time"
-    }
-   ],
-   "changes": {
-    "trip": {
-     "delta_f": -0.53,
-     "drop_f": 0.53,
-     "direction": "drop",
-     "label": "Drops 0.53f",
-     "today": "1m 1f 104y",
-     "last": "1m 2f"
-    },
-    "claim": {
-     "today": 0,
-     "last": 0,
-     "delta": 0,
-     "label": "No claiming allowance",
-     "jockey_last": "S M Levey"
-    },
-    "weight": {
-     "today": "9-4",
-     "last": "9-10",
-     "delta_lbs": -6,
-     "label": "6lb lighter"
-    },
-    "class": {
-     "today": "5",
-     "last": "5",
-     "delta": 0,
-     "label": "Same class (Cl5)"
-    },
-    "mark": {
-     "today": 70,
-     "last": 70,
-     "delta": 0,
-     "label": "Same mark (OR 70)"
     },
     "flat_prev": true
    },
@@ -3185,8 +3078,10 @@
    "going": "Standard",
    "surface": "ALLWEATHER",
    "verdict": "RASLAN found a chunk of improvement when dropped to the minimum trip, winning with plenty in hand here just 3 days ago, and his smart pedigree suggests he can defy a penalty on handicap debut back up to 6f. Go Go Girl finished well despite trouble at Lingfield 22 days ago and should improve back up in trip with a cleaner run, while True Charm completes the shortlist.",
-   "runners_total": 10,
-   "non_runners": [],
+   "runners_total": 9,
+   "non_runners": [
+    "Iris Olivia"
+   ],
    "settled": false,
    "top_score": 28,
    "top_horse": "Go Go Girl",
@@ -4303,124 +4198,6 @@
      "today_result": "",
      "today_pos": 0,
      "rank": 9
-    },
-    {
-     "horse": "Iris Olivia",
-     "slug": "iris-olivia",
-     "cloth": 3,
-     "draw": 8,
-     "age": 2,
-     "form": "234443",
-     "days": 26,
-     "status": "RUNNER",
-     "doubtful": false,
-     "weight": "9-6",
-     "weight_lbs": 132,
-     "headgear": [],
-     "headgear_codes": [],
-     "official_rating": 72,
-     "jockey": "Rowan Scott",
-     "jockey_claim": 0,
-     "trainer": "Charlie Clover",
-     "odds": "8/1",
-     "odds_dec": 9.0,
-     "timeform_stars": 2,
-     "commentary": "Not at best in visor when making frame both starts since joining this yard. That headgear now removed and progress required making nursery debut back up in trip.",
-     "history": {
-      "course_distance_wins": 0,
-      "course_wins": 0,
-      "distance_wins": 0
-     },
-     "score": -8,
-     "grade": "thin",
-     "grade_label": "Thin case",
-     "flagged": false,
-     "factors": [
-      {
-       "kind": "form",
-       "label": "Third last time",
-       "points": 2,
-       "detail": "Placed last time"
-      },
-      {
-       "kind": "class",
-       "label": "Class / handicap mark",
-       "points": -2,
-       "detail": "Class rise Cl4 → Cl5; OR 74 → 72 (-2)"
-      },
-      {
-       "kind": "weight",
-       "label": "Weight carried",
-       "points": -2,
-       "detail": "9-6 today vs 9-2 last time (+4lb)"
-      },
-      {
-       "kind": "note",
-       "label": "Weakened / one pace",
-       "points": -6,
-       "detail": "plugged on, no extra"
-      }
-     ],
-     "changes": {
-      "trip": {
-       "delta_f": 1.12,
-       "drop_f": 0.0,
-       "direction": "up",
-       "label": "Up 1.12f",
-       "today": "6f 20y",
-       "last": "4f 214y"
-      },
-      "claim": {
-       "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "Rowan Scott"
-      },
-      "weight": {
-       "today": "9-6",
-       "last": "9-2",
-       "delta_lbs": 4,
-       "label": "4lb heavier"
-      },
-      "class": {
-       "today": "5",
-       "last": "4",
-       "delta": 1,
-       "label": "Cl5 (up from Cl4)"
-      },
-      "mark": {
-       "today": 72,
-       "last": 74,
-       "delta": -2,
-       "label": "OR 72 (-2 vs last time)"
-      },
-      "flat_prev": true
-     },
-     "last_run": {
-      "date": "2026-12-03",
-      "days_ago": 26,
-      "course": "Southwell",
-      "distance": "4f 214y",
-      "distance_f": 4.97,
-      "race_name": "All-Weather Championship Is Back Maiden Stakes (GBB Race)",
-      "class": "4",
-      "run_type": "FLAT",
-      "going": "Standard",
-      "position": 3,
-      "runners": 7,
-      "result": "3rd",
-      "odds": "10/3",
-      "odds_dec": 4.333,
-      "weight": "9-2",
-      "bha": 74,
-      "jockey": "Rowan Scott",
-      "jockey_claim": 0,
-      "comment": "Close up tracking winner, shaken up over 1f out, plugged on inside final furlong, soon no extra"
-     },
-     "today_result": "",
-     "today_pos": 0,
-     "rank": 10
     }
    ]
   },
@@ -7461,14 +7238,16 @@
    "going": "Standard",
    "surface": "ALLWEATHER",
    "verdict": "MR NUGGET is a C&D winner from last winter and remains of interest having been better than the result last time and now drops back to last winning mark. Lucky Luna has found her form on all-weather lately, third at Chelmsford 12 days ago backing up an earlier Kempton second and can be a threat, while Serious Look was unlucky not to finish closer here on Sunday.",
-   "runners_total": 8,
-   "non_runners": [],
+   "runners_total": 7,
+   "non_runners": [
+    "Lucky Luna"
+   ],
    "settled": false,
    "top_score": 41,
    "top_horse": "King's Hand",
    "top_grade": "live",
    "top_grade_label": "Live improver",
-   "flagged_count": 3,
+   "flagged_count": 2,
    "runners": [
     {
      "horse": "King's Hand",
@@ -7597,130 +7376,6 @@
      "today_result": "",
      "today_pos": 0,
      "rank": 1
-    },
-    {
-     "horse": "Lucky Luna",
-     "slug": "lucky-luna",
-     "cloth": 8,
-     "draw": 8,
-     "age": 3,
-     "form": "259823",
-     "days": 12,
-     "status": "RUNNER",
-     "doubtful": false,
-     "weight": "9-4",
-     "weight_lbs": 130,
-     "headgear": [],
-     "headgear_codes": [],
-     "official_rating": 70,
-     "jockey": "S M Levey",
-     "jockey_claim": 0,
-     "trainer": "R Hannon",
-     "odds": "6/1",
-     "odds_dec": 7.0,
-     "timeform_stars": 4,
-     "commentary": "Yet to win a handicap but returned to form on all-weather with placed efforts last 2 starts. Could well take a hand once more.",
-     "history": {
-      "course_distance_wins": 0,
-      "course_wins": 0,
-      "distance_wins": 0
-     },
-     "score": 19,
-     "grade": "radar",
-     "grade_label": "On the radar",
-     "flagged": true,
-     "factors": [
-      {
-       "kind": "trip",
-       "label": "Distance drop",
-       "points": 7,
-       "detail": "-0.53f today (1m 2f → 1m 1f 104y)"
-      },
-      {
-       "kind": "weight",
-       "label": "Weight carried",
-       "points": 6,
-       "detail": "9-4 today vs 9-10 last time (-6lb)"
-      },
-      {
-       "kind": "note",
-       "label": "In contention",
-       "points": 2,
-       "detail": "chased leaders, went second"
-      },
-      {
-       "kind": "form",
-       "label": "Recent run",
-       "points": 2,
-       "detail": "12 days ago"
-      },
-      {
-       "kind": "form",
-       "label": "Third last time",
-       "points": 2,
-       "detail": "Placed last time"
-      }
-     ],
-     "changes": {
-      "trip": {
-       "delta_f": -0.53,
-       "drop_f": 0.53,
-       "direction": "drop",
-       "label": "Drops 0.53f",
-       "today": "1m 1f 104y",
-       "last": "1m 2f"
-      },
-      "claim": {
-       "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "S M Levey"
-      },
-      "weight": {
-       "today": "9-4",
-       "last": "9-10",
-       "delta_lbs": -6,
-       "label": "6lb lighter"
-      },
-      "class": {
-       "today": "5",
-       "last": "5",
-       "delta": 0,
-       "label": "Same class (Cl5)"
-      },
-      "mark": {
-       "today": 70,
-       "last": 70,
-       "delta": 0,
-       "label": "Same mark (OR 70)"
-      },
-      "flat_prev": true
-     },
-     "last_run": {
-      "date": "2026-12-17",
-      "days_ago": 12,
-      "course": "Chelmsford City",
-      "distance": "1m 2f",
-      "distance_f": 10.0,
-      "race_name": "Midnite It's Actually Pretty Good Handicap",
-      "class": "5",
-      "run_type": "FLAT",
-      "going": "Standard",
-      "position": 3,
-      "runners": 9,
-      "result": "3rd",
-      "odds": "5/1",
-      "odds_dec": 6.0,
-      "weight": "9-10",
-      "bha": 70,
-      "jockey": "S M Levey",
-      "jockey_claim": 0,
-      "comment": "Chased leaders, went second over 6f out until over 5f out, ridden and effort over 1f out, third and held well inside final furlong"
-     },
-     "today_result": "",
-     "today_pos": 0,
-     "rank": 2
     },
     {
      "horse": "Epictetus",
@@ -7862,7 +7517,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 3
+     "rank": 2
     },
     {
      "horse": "Mr Nugget",
@@ -7998,7 +7653,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 4
+     "rank": 3
     },
     {
      "horse": "Serious Look",
@@ -8122,7 +7777,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 5
+     "rank": 4
     },
     {
      "horse": "Cosmos Raj",
@@ -8258,7 +7913,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 6
+     "rank": 5
     },
     {
      "horse": "Oratorical",
@@ -8382,7 +8037,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 7
+     "rank": 6
     },
     {
      "horse": "Nada Two",
@@ -8510,7 +8165,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 8
+     "rank": 7
     }
    ]
   }
