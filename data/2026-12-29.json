@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2026-12-29",
  "date_long": "Tuesday 29 December 2026",
- "generated_at": "2026-12-29T18:01:22+00:00",
+ "generated_at": "2026-12-29T18:31:57+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Wolverhampton"
@@ -456,7 +456,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "7th"
   },
   {
    "race_id": 955497,
@@ -3146,7 +3146,7 @@
    "non_runners": [
     "Iris Olivia"
    ],
-   "settled": false,
+   "settled": true,
    "top_score": 28,
    "top_horse": "Go Go Girl",
    "top_grade": "radar",
@@ -3255,8 +3255,8 @@
       "jockey_claim": null,
       "comment": "Went to post early, in rear, hampered over 2f out, pushed along well over 1f out, ridden 1f out and stayed on strongly final 110yds, nearest finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "7th",
+     "today_pos": 7,
      "rank": 1
     },
     {
@@ -3373,8 +3373,8 @@
       "jockey_claim": null,
       "comment": "Towards rear, pushed along well over 1f out, kept on over 110yds out, never a danger"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "8th",
+     "today_pos": 8,
      "rank": 2
     },
     {
@@ -3509,8 +3509,8 @@
       "jockey_claim": null,
       "comment": "Held up in touch, outpaced over 2f out, no threat to leaders after, kept on"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "9th",
+     "today_pos": 9,
      "rank": 3
     },
     {
@@ -3639,8 +3639,8 @@
       "jockey_claim": null,
       "comment": "Soon raced in close second, travelled strongly and led 2f out, soon went clear, ran on strongly, ridden out, easily"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 4
     },
     {
@@ -3763,8 +3763,8 @@
       "jockey_claim": null,
       "comment": "Chased leaders, pushed along over 1f out, every chance final furlong, not pace of winner towards finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 5
     },
     {
@@ -3887,8 +3887,8 @@
       "jockey_claim": null,
       "comment": "Carried right start, towards rear, effort and edged left over 1f out, kept on, went second towards finish, no chance with winner"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 6
     },
     {
@@ -4017,8 +4017,8 @@
       "jockey_claim": null,
       "comment": "Prominent, ridden and outpaced over 1f out, no extra inside final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 7
     },
     {
@@ -4147,8 +4147,8 @@
       "jockey_claim": null,
       "comment": "Led, ridden when pressed over 2f out, headed well over 1f, no further impression inside final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 8
     },
     {
@@ -4259,8 +4259,8 @@
       "jockey_claim": null,
       "comment": "Well away, settled tracking leader, ridden 1f out and faded"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 9
     }
    ]
