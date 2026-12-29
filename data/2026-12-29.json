@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2026-12-29",
  "date_long": "Tuesday 29 December 2026",
- "generated_at": "2026-12-29T13:02:24+00:00",
+ "generated_at": "2026-12-29T16:02:24+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Wolverhampton"
@@ -10,140 +10,20 @@
  "counts": {
   "races": 7,
   "runners": 53,
-  "flagged": 12,
+  "flagged": 13,
   "live_plus": 3,
   "races_flagged": 6,
   "by_course": {
    "Wolverhampton": 7
   },
   "by_grade": {
-   "live": 2,
-   "radar": 9,
-   "strong": 1,
+   "live": 3,
+   "radar": 10,
    "thin": 34,
-   "watch": 7
+   "watch": 6
   }
  },
  "leaders": [
-  {
-   "race_id": 955493,
-   "time": "17:00",
-   "meeting": "Wolverhampton",
-   "race_name": "Midnite, A Next Generation Betting App Apprentice Handicap",
-   "distance": "1m 5f 219y",
-   "class": "5",
-   "horse": "Crackergee",
-   "slug": "crackergee",
-   "score": 49,
-   "grade": "strong",
-   "grade_label": "Strong improver",
-   "odds": "13/2",
-   "jockey": "Oliver Hoodless",
-   "jockey_claim": 7,
-   "trainer": "James Owen",
-   "last_run": {
-    "date": "2026-12-14",
-    "days_ago": 15,
-    "course": "Wolverhampton",
-    "distance": "2m 120y",
-    "distance_f": 16.55,
-    "race_name": "Make The Move To Midnite Handicap",
-    "class": "5",
-    "run_type": "FLAT",
-    "going": "Standard",
-    "position": 7,
-    "runners": 9,
-    "result": "7th",
-    "odds": "10/3",
-    "odds_dec": 4.333,
-    "weight": "10-0",
-    "bha": 67,
-    "jockey": "George Wood",
-    "jockey_claim": 0,
-    "comment": "Slowly into stride, pushed along early to race mid-division, headway to chase leaders 2f out, weakened 1f out"
-   },
-   "factors": [
-    {
-     "kind": "trip",
-     "label": "Distance drop",
-     "points": 14,
-     "detail": "-2.55f today (2m 120y → 1m 5f 219y)"
-    },
-    {
-     "kind": "claim",
-     "label": "Jockey allowance",
-     "points": 11,
-     "detail": "7lb claim now vs 0lb last time"
-    },
-    {
-     "kind": "note",
-     "label": "Slow start, recovered",
-     "points": 10,
-     "detail": "“slowly into stride”"
-    },
-    {
-     "kind": "weight",
-     "label": "Weight carried",
-     "points": 6,
-     "detail": "9-9 today vs 10-0 last time (-5lb)"
-    },
-    {
-     "kind": "note",
-     "label": "Ran on after slow start",
-     "points": 4,
-     "detail": "headway"
-    },
-    {
-     "kind": "class",
-     "label": "Class / handicap mark",
-     "points": 2,
-     "detail": "OR 67 → 66 (-1)"
-    },
-    {
-     "kind": "form",
-     "label": "Recent run",
-     "points": 2,
-     "detail": "15 days ago"
-    }
-   ],
-   "changes": {
-    "trip": {
-     "delta_f": -2.55,
-     "drop_f": 2.55,
-     "direction": "drop",
-     "label": "Drops 2.55f",
-     "today": "1m 5f 219y",
-     "last": "2m 120y"
-    },
-    "claim": {
-     "today": 7,
-     "last": 0,
-     "delta": 7,
-     "label": "+7lb more allowance",
-     "jockey_last": "George Wood"
-    },
-    "weight": {
-     "today": "9-9",
-     "last": "10-0",
-     "delta_lbs": -5,
-     "label": "5lb lighter"
-    },
-    "class": {
-     "today": "5",
-     "last": "5",
-     "delta": 0,
-     "label": "Same class (Cl5)"
-    },
-    "mark": {
-     "today": 66,
-     "last": 67,
-     "delta": -1,
-     "label": "OR 66 (-1 vs last time)"
-    },
-    "flat_prev": true
-   },
-   "today_result": ""
-  },
   {
    "race_id": 955500,
    "time": "20:30",
@@ -177,8 +57,8 @@
     "odds_dec": 9.0,
     "weight": "9-12",
     "bha": 75,
-    "jockey": "Jack Callan",
-    "jockey_claim": 0,
+    "jockey": "",
+    "jockey_claim": null,
     "comment": "Slowly away, took keen hold, held up in rear, ridden 2f out, some headway when not clear run entering final furlong, kept on same pace"
    },
    "factors": [
@@ -223,11 +103,11 @@
      "last": "1m 2f"
     },
     "claim": {
+     "unavailable": true,
+     "label": "Last jockey's allowance unavailable",
      "today": 0,
-     "last": 0,
-     "delta": 0,
-     "label": "No claiming allowance",
-     "jockey_last": "Jack Callan"
+     "last": null,
+     "delta": null
     },
     "weight": {
      "today": "9-10",
@@ -246,6 +126,119 @@
      "last": 75,
      "delta": -1,
      "label": "OR 74 (-1 vs last time)"
+    },
+    "flat_prev": true
+   },
+   "today_result": ""
+  },
+  {
+   "race_id": 955493,
+   "time": "17:00",
+   "meeting": "Wolverhampton",
+   "race_name": "Midnite, A Next Generation Betting App Apprentice Handicap",
+   "distance": "1m 5f 219y",
+   "class": "5",
+   "horse": "Crackergee",
+   "slug": "crackergee",
+   "score": 38,
+   "grade": "live",
+   "grade_label": "Live improver",
+   "odds": "13/2",
+   "jockey": "Oliver Hoodless",
+   "jockey_claim": 7,
+   "trainer": "James Owen",
+   "last_run": {
+    "date": "2026-12-14",
+    "days_ago": 15,
+    "course": "Wolverhampton",
+    "distance": "2m 120y",
+    "distance_f": 16.55,
+    "race_name": "Make The Move To Midnite Handicap",
+    "class": "5",
+    "run_type": "FLAT",
+    "going": "Standard",
+    "position": 7,
+    "runners": 9,
+    "result": "7th",
+    "odds": "10/3",
+    "odds_dec": 4.333,
+    "weight": "10-0",
+    "bha": 67,
+    "jockey": "",
+    "jockey_claim": null,
+    "comment": "Slowly into stride, pushed along early to race mid-division, headway to chase leaders 2f out, weakened 1f out"
+   },
+   "factors": [
+    {
+     "kind": "trip",
+     "label": "Distance drop",
+     "points": 14,
+     "detail": "-2.55f today (2m 120y → 1m 5f 219y)"
+    },
+    {
+     "kind": "note",
+     "label": "Slow start, recovered",
+     "points": 10,
+     "detail": "“slowly into stride”"
+    },
+    {
+     "kind": "weight",
+     "label": "Weight carried",
+     "points": 6,
+     "detail": "9-9 today vs 10-0 last time (-5lb)"
+    },
+    {
+     "kind": "note",
+     "label": "Ran on after slow start",
+     "points": 4,
+     "detail": "headway"
+    },
+    {
+     "kind": "class",
+     "label": "Class / handicap mark",
+     "points": 2,
+     "detail": "OR 67 → 66 (-1)"
+    },
+    {
+     "kind": "form",
+     "label": "Recent run",
+     "points": 2,
+     "detail": "15 days ago"
+    }
+   ],
+   "changes": {
+    "trip": {
+     "delta_f": -2.55,
+     "drop_f": 2.55,
+     "direction": "drop",
+     "label": "Drops 2.55f",
+     "today": "1m 5f 219y",
+     "last": "2m 120y"
+    },
+    "claim": {
+     "unavailable": true,
+     "label": "Last jockey's allowance unavailable",
+     "today": 7,
+     "last": null,
+     "delta": null
+    },
+    "weight": {
+     "today": "9-9",
+     "last": "10-0",
+     "delta_lbs": -5,
+     "label": "5lb lighter"
+    },
+    "class": {
+     "today": "5",
+     "last": "5",
+     "delta": 0,
+     "label": "Same class (Cl5)"
+    },
+    "mark": {
+     "today": 66,
+     "last": 67,
+     "delta": -1,
+     "label": "OR 66 (-1 vs last time)"
     },
     "flat_prev": true
    },
@@ -284,8 +277,8 @@
     "odds_dec": 8.0,
     "weight": "9-6",
     "bha": 61,
-    "jockey": "Rowan Scott",
-    "jockey_claim": 0,
+    "jockey": "",
+    "jockey_claim": null,
     "comment": "In touch, ridden over 2f out, not much room over 1f out, third and held inside final furlong, kept on"
    },
    "factors": [
@@ -348,11 +341,11 @@
      "last": "1m 4f 51y"
     },
     "claim": {
+     "unavailable": true,
+     "label": "Last jockey's allowance unavailable",
      "today": 0,
-     "last": 0,
-     "delta": 0,
-     "label": "No claiming allowance",
-     "jockey_last": "Rowan Scott"
+     "last": null,
+     "delta": null
     },
     "weight": {
      "today": "9-0",
@@ -409,8 +402,8 @@
     "odds_dec": 5.5,
     "weight": "9-5",
     "bha": 71,
-    "jockey": "Harry Davies",
-    "jockey_claim": 0,
+    "jockey": "",
+    "jockey_claim": null,
     "comment": "Went to post early, in rear, hampered over 2f out, pushed along well over 1f out, ridden 1f out and stayed on strongly final 110yds, nearest finish"
    },
    "factors": [
@@ -437,11 +430,11 @@
      "last": "5f 6y"
     },
     "claim": {
+     "unavailable": true,
+     "label": "Last jockey's allowance unavailable",
      "today": 0,
-     "last": 0,
-     "delta": 0,
-     "label": "No claiming allowance",
-     "jockey_last": "Harry Davies"
+     "last": null,
+     "delta": null
     },
     "weight": {
      "today": "9-5",
@@ -498,8 +491,8 @@
     "odds_dec": 34.0,
     "weight": "8-3",
     "bha": 45,
-    "jockey": "Connor Planas",
-    "jockey_claim": 0,
+    "jockey": "",
+    "jockey_claim": null,
     "comment": "Prominent, pushed along and led 2f out, ridden when headed approaching final furlong, kept on but always held by winner towards finish"
    },
    "factors": [
@@ -544,11 +537,11 @@
      "last": "1m 1f 104y"
     },
     "claim": {
+     "unavailable": true,
+     "label": "Last jockey's allowance unavailable",
      "today": 0,
-     "last": 0,
-     "delta": 0,
-     "label": "No claiming allowance",
-     "jockey_last": "Connor Planas"
+     "last": null,
+     "delta": null
     },
     "weight": {
      "today": "8-4",
@@ -573,60 +566,54 @@
    "today_result": ""
   },
   {
-   "race_id": 955493,
-   "time": "17:00",
+   "race_id": 955500,
+   "time": "20:30",
    "meeting": "Wolverhampton",
-   "race_name": "Midnite, A Next Generation Betting App Apprentice Handicap",
-   "distance": "1m 5f 219y",
+   "race_name": "Midnite: Built For 2026 Not 2006 Handicap",
+   "distance": "1m 1f 104y",
    "class": "5",
-   "horse": "Tortured Soul",
-   "slug": "tortured-soul",
-   "score": 22,
+   "horse": "Epictetus",
+   "slug": "epictetus",
+   "score": 23,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "3/1",
-   "jockey": "Darragh O'Sullivan",
-   "jockey_claim": 5,
-   "trainer": "A W Carroll",
+   "odds": "4/1",
+   "jockey": "William Carver",
+   "jockey_claim": 0,
+   "trainer": "J A Osborne",
    "last_run": {
     "date": "2026-12-09",
     "days_ago": 20,
-    "course": "Kempton",
-    "distance": "1m 3f 219y",
-    "distance_f": 12.0,
-    "race_name": "Try Unibet's New Smartview Racecards Apprentice Handicap",
+    "course": "Lingfield",
+    "distance": "1m 2f",
+    "distance_f": 10.0,
+    "race_name": "Midnite: Built For 2026 Not 2006 Handicap",
     "class": "5",
     "run_type": "FLAT",
-    "going": "Standard / Slow",
-    "position": 2,
-    "runners": 8,
-    "result": "2nd",
-    "odds": "2/1",
-    "odds_dec": 3.0,
+    "going": "Standard",
+    "position": 4,
+    "runners": 12,
+    "result": "4th",
+    "odds": "6/1",
+    "odds_dec": 7.0,
     "weight": "9-12",
-    "bha": 65,
-    "jockey": "Darragh O'Sullivan",
-    "jockey_claim": 3,
-    "comment": "Held up towards rear, headway to track leaders 2f out, ridden and ran on well from over 1f out, just failed"
+    "bha": 75,
+    "jockey": "",
+    "jockey_claim": null,
+    "comment": "Held up in midfield, ridden over 2f out, kept on final furlong, nearest finish"
    },
    "factors": [
+    {
+     "kind": "trip",
+     "label": "Distance drop",
+     "points": 7,
+     "detail": "-0.53f today (1m 2f → 1m 1f 104y)"
+    },
     {
      "kind": "note",
      "label": "Late headway / kept on",
      "points": 7,
-     "detail": "ran on well, headway"
-    },
-    {
-     "kind": "claim",
-     "label": "Jockey allowance",
-     "points": 4,
-     "detail": "5lb claim now vs 3lb last time"
-    },
-    {
-     "kind": "form",
-     "label": "Runner-up last time",
-     "points": 4,
-     "detail": "Beaten but close last time"
+     "detail": "nearest finish, kept on"
     },
     {
      "kind": "weight",
@@ -635,33 +622,39 @@
      "detail": "9-10 today vs 9-12 last time (-2lb)"
     },
     {
+     "kind": "class",
+     "label": "Class / handicap mark",
+     "points": 2,
+     "detail": "OR 75 → 74 (-1)"
+    },
+    {
      "kind": "form",
      "label": "Recent run",
      "points": 2,
      "detail": "20 days ago"
     },
     {
-     "kind": "course",
-     "label": "Proven at course/distance",
+     "kind": "form",
+     "label": "Top-five last time",
      "points": 1,
-     "detail": "2 course wins"
+     "detail": "Finished 4th"
     }
    ],
    "changes": {
     "trip": {
-     "delta_f": 2.0,
-     "drop_f": 0.0,
-     "direction": "up",
-     "label": "Up 2f",
-     "today": "1m 5f 219y",
-     "last": "1m 3f 219y"
+     "delta_f": -0.53,
+     "drop_f": 0.53,
+     "direction": "drop",
+     "label": "Drops 0.53f",
+     "today": "1m 1f 104y",
+     "last": "1m 2f"
     },
     "claim": {
-     "today": 5,
-     "last": 3,
-     "delta": 2,
-     "label": "+2lb more allowance",
-     "jockey_last": "Darragh O'Sullivan"
+     "unavailable": true,
+     "label": "Last jockey's allowance unavailable",
+     "today": 0,
+     "last": null,
+     "delta": null
     },
     "weight": {
      "today": "9-10",
@@ -676,10 +669,10 @@
      "label": "Same class (Cl5)"
     },
     "mark": {
-     "today": 67,
-     "last": 65,
-     "delta": 2,
-     "label": "OR 67 (+2 vs last time)"
+     "today": 74,
+     "last": 75,
+     "delta": -1,
+     "label": "OR 74 (-1 vs last time)"
     },
     "flat_prev": true
    },
@@ -718,8 +711,8 @@
     "odds_dec": 4.0,
     "weight": "9-6",
     "bha": 52,
-    "jockey": "Billy Loughnane",
-    "jockey_claim": 0,
+    "jockey": "",
+    "jockey_claim": null,
     "comment": "Took keen hold, disputed lead, ridden and led over 1f out, kept on well inside final furlong, headed near finish"
    },
    "factors": [
@@ -770,11 +763,11 @@
      "last": "5f 6y"
     },
     "claim": {
+     "unavailable": true,
+     "label": "Last jockey's allowance unavailable",
      "today": 0,
-     "last": 0,
-     "delta": 0,
-     "label": "No claiming allowance",
-     "jockey_last": "Billy Loughnane"
+     "last": null,
+     "delta": null
     },
     "weight": {
      "today": "8-11",
@@ -831,8 +824,8 @@
     "odds_dec": 13.0,
     "weight": "9-0",
     "bha": 51,
-    "jockey": "Joanna Mason",
-    "jockey_claim": 0,
+    "jockey": "",
+    "jockey_claim": null,
     "comment": "Held up rear of mid-division, headway and switched left over 1f out, soon went third, kept on, no threat to front pair"
    },
    "factors": [
@@ -883,11 +876,11 @@
      "last": "5f 21y"
     },
     "claim": {
+     "unavailable": true,
+     "label": "Last jockey's allowance unavailable",
      "today": 0,
-     "last": 0,
-     "delta": 0,
-     "label": "No claiming allowance",
-     "jockey_last": "Joanna Mason"
+     "last": null,
+     "delta": null
     },
     "weight": {
      "today": "8-9",
@@ -944,8 +937,8 @@
     "odds_dec": 3.0,
     "weight": "9-0",
     "bha": 64,
-    "jockey": "Oliver Stammers",
-    "jockey_claim": 0,
+    "jockey": "",
+    "jockey_claim": null,
     "comment": "Midfield, headway over 2f out, ridden to lead over 1f out, kept on but edged right inside final furlong, asserted towards finish, readily"
    },
    "factors": [
@@ -996,11 +989,11 @@
      "last": "2m 56y"
     },
     "claim": {
+     "unavailable": true,
+     "label": "Last jockey's allowance unavailable",
      "today": 0,
-     "last": 0,
-     "delta": 0,
-     "label": "No claiming allowance",
-     "jockey_last": "Oliver Stammers"
+     "last": null,
+     "delta": null
     },
     "weight": {
      "today": "9-10",
@@ -1057,8 +1050,8 @@
     "odds_dec": 6.0,
     "weight": "9-7",
     "bha": 82,
-    "jockey": "Billy Loughnane",
-    "jockey_claim": 0,
+    "jockey": "",
+    "jockey_claim": null,
     "comment": "Midfield, shaken up over 1f out, led inside final furlong, headed inside final 110yds, held post"
    },
    "factors": [
@@ -1103,11 +1096,11 @@
      "last": "6f 1y"
     },
     "claim": {
+     "unavailable": true,
+     "label": "Last jockey's allowance unavailable",
      "today": 0,
-     "last": 0,
-     "delta": 0,
-     "label": "No claiming allowance",
-     "jockey_last": "Billy Loughnane"
+     "last": null,
+     "delta": null
     },
     "weight": {
      "today": "9-2",
@@ -1164,8 +1157,8 @@
     "odds_dec": 5.5,
     "weight": "8-4",
     "bha": 83,
-    "jockey": "L Morris",
-    "jockey_claim": 0,
+    "jockey": "",
+    "jockey_claim": null,
     "comment": "In touch with leaders, ridden inside final furlong, repeatedly short of room inside final 110yds, kept on"
    },
    "factors": [
@@ -1204,11 +1197,11 @@
      "last": "5f 21y"
     },
     "claim": {
+     "unavailable": true,
+     "label": "Last jockey's allowance unavailable",
      "today": 0,
-     "last": 0,
-     "delta": 0,
-     "label": "No claiming allowance",
-     "jockey_last": "L Morris"
+     "last": null,
+     "delta": null
     },
     "weight": {
      "today": "9-2",
@@ -1239,48 +1232,161 @@
    "race_name": "Midnite: Built For 2026 Not 2006 Handicap",
    "distance": "1m 1f 104y",
    "class": "5",
-   "horse": "Epictetus",
-   "slug": "epictetus",
-   "score": 18,
+   "horse": "Mr Nugget",
+   "slug": "mr-nugget",
+   "score": 20,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "4/1",
-   "jockey": "William Carver",
+   "odds": "9/2",
+   "jockey": "Rowan Scott",
    "jockey_claim": 0,
-   "trainer": "J A Osborne",
+   "trainer": "D M Simcock",
    "last_run": {
-    "date": "2026-12-09",
-    "days_ago": 20,
-    "course": "Lingfield",
-    "distance": "1m 2f",
-    "distance_f": 10.0,
-    "race_name": "Midnite: Built For 2026 Not 2006 Handicap",
+    "date": "2026-12-15",
+    "days_ago": 14,
+    "course": "Wolverhampton",
+    "distance": "1m 142y",
+    "distance_f": 8.65,
+    "race_name": "AWC Apprentice Handicap",
     "class": "5",
     "run_type": "FLAT",
     "going": "Standard",
     "position": 4,
-    "runners": 12,
+    "runners": 7,
     "result": "4th",
-    "odds": "6/1",
-    "odds_dec": 7.0,
-    "weight": "9-12",
-    "bha": 75,
-    "jockey": "Ashley Lewis",
-    "jockey_claim": 3,
-    "comment": "Held up in midfield, ridden over 2f out, kept on final furlong, nearest finish"
+    "odds": "4/1",
+    "odds_dec": 5.0,
+    "weight": "9-11",
+    "bha": 72,
+    "jockey": "",
+    "jockey_claim": null,
+    "comment": "Slowly away, held up in rear, kept on final 110 yards, went fourth final strides, never on terms"
    },
    "factors": [
     {
-     "kind": "trip",
-     "label": "Distance drop",
-     "points": 7,
-     "detail": "-0.53f today (1m 2f → 1m 1f 104y)"
+     "kind": "note",
+     "label": "Slow start, late headway but never dangerous",
+     "points": 6,
+     "detail": "“slowly away” + “never on terms”"
     },
+    {
+     "kind": "weight",
+     "label": "Weight carried",
+     "points": 6,
+     "detail": "9-6 today vs 9-11 last time (-5lb)"
+    },
+    {
+     "kind": "course",
+     "label": "Proven C&D winner",
+     "points": 3,
+     "detail": "3 course-and-distance wins"
+    },
+    {
+     "kind": "class",
+     "label": "Class / handicap mark",
+     "points": 2,
+     "detail": "OR 72 → 70 (-2)"
+    },
+    {
+     "kind": "form",
+     "label": "Recent run",
+     "points": 2,
+     "detail": "14 days ago"
+    },
+    {
+     "kind": "form",
+     "label": "Top-five last time",
+     "points": 1,
+     "detail": "Finished 4th"
+    }
+   ],
+   "changes": {
+    "trip": {
+     "delta_f": 0.83,
+     "drop_f": 0.0,
+     "direction": "up",
+     "label": "Up 0.83f",
+     "today": "1m 1f 104y",
+     "last": "1m 142y"
+    },
+    "claim": {
+     "unavailable": true,
+     "label": "Last jockey's allowance unavailable",
+     "today": 0,
+     "last": null,
+     "delta": null
+    },
+    "weight": {
+     "today": "9-6",
+     "last": "9-11",
+     "delta_lbs": -5,
+     "label": "5lb lighter"
+    },
+    "class": {
+     "today": "5",
+     "last": "5",
+     "delta": 0,
+     "label": "Same class (Cl5)"
+    },
+    "mark": {
+     "today": 70,
+     "last": 72,
+     "delta": -2,
+     "label": "OR 70 (-2 vs last time)"
+    },
+    "flat_prev": true
+   },
+   "today_result": ""
+  },
+  {
+   "race_id": 955493,
+   "time": "17:00",
+   "meeting": "Wolverhampton",
+   "race_name": "Midnite, A Next Generation Betting App Apprentice Handicap",
+   "distance": "1m 5f 219y",
+   "class": "5",
+   "horse": "Tortured Soul",
+   "slug": "tortured-soul",
+   "score": 18,
+   "grade": "radar",
+   "grade_label": "On the radar",
+   "odds": "3/1",
+   "jockey": "Darragh O'Sullivan",
+   "jockey_claim": 5,
+   "trainer": "A W Carroll",
+   "last_run": {
+    "date": "2026-12-09",
+    "days_ago": 20,
+    "course": "Kempton",
+    "distance": "1m 3f 219y",
+    "distance_f": 12.0,
+    "race_name": "Try Unibet's New Smartview Racecards Apprentice Handicap",
+    "class": "5",
+    "run_type": "FLAT",
+    "going": "Standard / Slow",
+    "position": 2,
+    "runners": 8,
+    "result": "2nd",
+    "odds": "2/1",
+    "odds_dec": 3.0,
+    "weight": "9-12",
+    "bha": 65,
+    "jockey": "",
+    "jockey_claim": null,
+    "comment": "Held up towards rear, headway to track leaders 2f out, ridden and ran on well from over 1f out, just failed"
+   },
+   "factors": [
     {
      "kind": "note",
      "label": "Late headway / kept on",
      "points": 7,
-     "detail": "nearest finish, kept on"
+     "detail": "ran on well, headway"
+    },
+    {
+     "kind": "form",
+     "label": "Runner-up last time",
+     "points": 4,
+     "detail": "Beaten but close last time"
     },
     {
      "kind": "weight",
@@ -1289,45 +1395,33 @@
      "detail": "9-10 today vs 9-12 last time (-2lb)"
     },
     {
-     "kind": "class",
-     "label": "Class / handicap mark",
-     "points": 2,
-     "detail": "OR 75 → 74 (-1)"
-    },
-    {
      "kind": "form",
      "label": "Recent run",
      "points": 2,
      "detail": "20 days ago"
     },
     {
-     "kind": "form",
-     "label": "Top-five last time",
+     "kind": "course",
+     "label": "Proven at course/distance",
      "points": 1,
-     "detail": "Finished 4th"
-    },
-    {
-     "kind": "claim",
-     "label": "Allowance lost",
-     "points": -5,
-     "detail": "0lb claim now vs 3lb last time"
+     "detail": "2 course wins"
     }
    ],
    "changes": {
     "trip": {
-     "delta_f": -0.53,
-     "drop_f": 0.53,
-     "direction": "drop",
-     "label": "Drops 0.53f",
-     "today": "1m 1f 104y",
-     "last": "1m 2f"
+     "delta_f": 2.0,
+     "drop_f": 0.0,
+     "direction": "up",
+     "label": "Up 2f",
+     "today": "1m 5f 219y",
+     "last": "1m 3f 219y"
     },
     "claim": {
-     "today": 0,
-     "last": 3,
-     "delta": -3,
-     "label": "-3lb less allowance",
-     "jockey_last": "Ashley Lewis"
+     "unavailable": true,
+     "label": "Last jockey's allowance unavailable",
+     "today": 5,
+     "last": null,
+     "delta": null
     },
     "weight": {
      "today": "9-10",
@@ -1342,10 +1436,10 @@
      "label": "Same class (Cl5)"
     },
     "mark": {
-     "today": 74,
-     "last": 75,
-     "delta": -1,
-     "label": "OR 74 (-1 vs last time)"
+     "today": 67,
+     "last": 65,
+     "delta": 2,
+     "label": "OR 67 (+2 vs last time)"
     },
     "flat_prev": true
    },
@@ -1369,10 +1463,10 @@
    "runners_total": 7,
    "non_runners": [],
    "settled": false,
-   "top_score": 49,
+   "top_score": 38,
    "top_horse": "Crackergee",
-   "top_grade": "strong",
-   "top_grade_label": "Strong improver",
+   "top_grade": "live",
+   "top_grade_label": "Live improver",
    "flagged_count": 4,
    "runners": [
     {
@@ -1406,9 +1500,9 @@
       "course_wins": 0,
       "distance_wins": 0
      },
-     "score": 49,
-     "grade": "strong",
-     "grade_label": "Strong improver",
+     "score": 38,
+     "grade": "live",
+     "grade_label": "Live improver",
      "flagged": true,
      "factors": [
       {
@@ -1416,12 +1510,6 @@
        "label": "Distance drop",
        "points": 14,
        "detail": "-2.55f today (2m 120y → 1m 5f 219y)"
-      },
-      {
-       "kind": "claim",
-       "label": "Jockey allowance",
-       "points": 11,
-       "detail": "7lb claim now vs 0lb last time"
       },
       {
        "kind": "note",
@@ -1464,11 +1552,11 @@
        "last": "2m 120y"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 7,
-       "last": 0,
-       "delta": 7,
-       "label": "+7lb more allowance",
-       "jockey_last": "George Wood"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "9-9",
@@ -1507,8 +1595,8 @@
       "odds_dec": 4.333,
       "weight": "10-0",
       "bha": 67,
-      "jockey": "George Wood",
-      "jockey_claim": 0,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "Slowly into stride, pushed along early to race mid-division, headway to chase leaders 2f out, weakened 1f out"
      },
      "today_result": "",
@@ -1606,11 +1694,11 @@
        "last": "1m 4f 51y"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "Rowan Scott"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "9-0",
@@ -1649,143 +1737,13 @@
       "odds_dec": 8.0,
       "weight": "9-6",
       "bha": 61,
-      "jockey": "Rowan Scott",
-      "jockey_claim": 0,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "In touch, ridden over 2f out, not much room over 1f out, third and held inside final furlong, kept on"
      },
      "today_result": "",
      "today_pos": 0,
      "rank": 2
-    },
-    {
-     "horse": "Tortured Soul",
-     "slug": "tortured-soul",
-     "cloth": 3,
-     "draw": 5,
-     "age": 6,
-     "form": "979432",
-     "days": 20,
-     "status": "RUNNER",
-     "doubtful": false,
-     "weight": "9-10",
-     "weight_lbs": 136,
-     "headgear": [],
-     "headgear_codes": [],
-     "official_rating": 67,
-     "jockey": "Darragh O'Sullivan",
-     "jockey_claim": 5,
-     "trainer": "A W Carroll",
-     "odds": "3/1",
-     "odds_dec": 4.0,
-     "timeform_stars": 5,
-     "commentary": "Course winner who served notice that he's ready to add to his tally when narrowly denied at Kempton (1½m) 20 days ago. Leading claims.",
-     "history": {
-      "course_distance_wins": 0,
-      "course_wins": 2,
-      "distance_wins": 0
-     },
-     "score": 22,
-     "grade": "radar",
-     "grade_label": "On the radar",
-     "flagged": true,
-     "factors": [
-      {
-       "kind": "note",
-       "label": "Late headway / kept on",
-       "points": 7,
-       "detail": "ran on well, headway"
-      },
-      {
-       "kind": "claim",
-       "label": "Jockey allowance",
-       "points": 4,
-       "detail": "5lb claim now vs 3lb last time"
-      },
-      {
-       "kind": "form",
-       "label": "Runner-up last time",
-       "points": 4,
-       "detail": "Beaten but close last time"
-      },
-      {
-       "kind": "weight",
-       "label": "Weight carried",
-       "points": 4,
-       "detail": "9-10 today vs 9-12 last time (-2lb)"
-      },
-      {
-       "kind": "form",
-       "label": "Recent run",
-       "points": 2,
-       "detail": "20 days ago"
-      },
-      {
-       "kind": "course",
-       "label": "Proven at course/distance",
-       "points": 1,
-       "detail": "2 course wins"
-      }
-     ],
-     "changes": {
-      "trip": {
-       "delta_f": 2.0,
-       "drop_f": 0.0,
-       "direction": "up",
-       "label": "Up 2f",
-       "today": "1m 5f 219y",
-       "last": "1m 3f 219y"
-      },
-      "claim": {
-       "today": 5,
-       "last": 3,
-       "delta": 2,
-       "label": "+2lb more allowance",
-       "jockey_last": "Darragh O'Sullivan"
-      },
-      "weight": {
-       "today": "9-10",
-       "last": "9-12",
-       "delta_lbs": -2,
-       "label": "2lb lighter"
-      },
-      "class": {
-       "today": "5",
-       "last": "5",
-       "delta": 0,
-       "label": "Same class (Cl5)"
-      },
-      "mark": {
-       "today": 67,
-       "last": 65,
-       "delta": 2,
-       "label": "OR 67 (+2 vs last time)"
-      },
-      "flat_prev": true
-     },
-     "last_run": {
-      "date": "2026-12-09",
-      "days_ago": 20,
-      "course": "Kempton",
-      "distance": "1m 3f 219y",
-      "distance_f": 12.0,
-      "race_name": "Try Unibet's New Smartview Racecards Apprentice Handicap",
-      "class": "5",
-      "run_type": "FLAT",
-      "going": "Standard / Slow",
-      "position": 2,
-      "runners": 8,
-      "result": "2nd",
-      "odds": "2/1",
-      "odds_dec": 3.0,
-      "weight": "9-12",
-      "bha": 65,
-      "jockey": "Darragh O'Sullivan",
-      "jockey_claim": 3,
-      "comment": "Held up towards rear, headway to track leaders 2f out, ridden and ran on well from over 1f out, just failed"
-     },
-     "today_result": "",
-     "today_pos": 0,
-     "rank": 3
     },
     {
      "horse": "Sycamore Gap",
@@ -1866,11 +1824,11 @@
        "last": "2m 56y"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "Oliver Stammers"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "9-10",
@@ -1909,9 +1867,133 @@
       "odds_dec": 3.0,
       "weight": "9-0",
       "bha": 64,
-      "jockey": "Oliver Stammers",
-      "jockey_claim": 0,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "Midfield, headway over 2f out, ridden to lead over 1f out, kept on but edged right inside final furlong, asserted towards finish, readily"
+     },
+     "today_result": "",
+     "today_pos": 0,
+     "rank": 3
+    },
+    {
+     "horse": "Tortured Soul",
+     "slug": "tortured-soul",
+     "cloth": 3,
+     "draw": 5,
+     "age": 6,
+     "form": "979432",
+     "days": 20,
+     "status": "RUNNER",
+     "doubtful": false,
+     "weight": "9-10",
+     "weight_lbs": 136,
+     "headgear": [],
+     "headgear_codes": [],
+     "official_rating": 67,
+     "jockey": "Darragh O'Sullivan",
+     "jockey_claim": 5,
+     "trainer": "A W Carroll",
+     "odds": "3/1",
+     "odds_dec": 4.0,
+     "timeform_stars": 5,
+     "commentary": "Course winner who served notice that he's ready to add to his tally when narrowly denied at Kempton (1½m) 20 days ago. Leading claims.",
+     "history": {
+      "course_distance_wins": 0,
+      "course_wins": 2,
+      "distance_wins": 0
+     },
+     "score": 18,
+     "grade": "radar",
+     "grade_label": "On the radar",
+     "flagged": true,
+     "factors": [
+      {
+       "kind": "note",
+       "label": "Late headway / kept on",
+       "points": 7,
+       "detail": "ran on well, headway"
+      },
+      {
+       "kind": "form",
+       "label": "Runner-up last time",
+       "points": 4,
+       "detail": "Beaten but close last time"
+      },
+      {
+       "kind": "weight",
+       "label": "Weight carried",
+       "points": 4,
+       "detail": "9-10 today vs 9-12 last time (-2lb)"
+      },
+      {
+       "kind": "form",
+       "label": "Recent run",
+       "points": 2,
+       "detail": "20 days ago"
+      },
+      {
+       "kind": "course",
+       "label": "Proven at course/distance",
+       "points": 1,
+       "detail": "2 course wins"
+      }
+     ],
+     "changes": {
+      "trip": {
+       "delta_f": 2.0,
+       "drop_f": 0.0,
+       "direction": "up",
+       "label": "Up 2f",
+       "today": "1m 5f 219y",
+       "last": "1m 3f 219y"
+      },
+      "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
+       "today": 5,
+       "last": null,
+       "delta": null
+      },
+      "weight": {
+       "today": "9-10",
+       "last": "9-12",
+       "delta_lbs": -2,
+       "label": "2lb lighter"
+      },
+      "class": {
+       "today": "5",
+       "last": "5",
+       "delta": 0,
+       "label": "Same class (Cl5)"
+      },
+      "mark": {
+       "today": 67,
+       "last": 65,
+       "delta": 2,
+       "label": "OR 67 (+2 vs last time)"
+      },
+      "flat_prev": true
+     },
+     "last_run": {
+      "date": "2026-12-09",
+      "days_ago": 20,
+      "course": "Kempton",
+      "distance": "1m 3f 219y",
+      "distance_f": 12.0,
+      "race_name": "Try Unibet's New Smartview Racecards Apprentice Handicap",
+      "class": "5",
+      "run_type": "FLAT",
+      "going": "Standard / Slow",
+      "position": 2,
+      "runners": 8,
+      "result": "2nd",
+      "odds": "2/1",
+      "odds_dec": 3.0,
+      "weight": "9-12",
+      "bha": 65,
+      "jockey": "",
+      "jockey_claim": null,
+      "comment": "Held up towards rear, headway to track leaders 2f out, ridden and ran on well from over 1f out, just failed"
      },
      "today_result": "",
      "today_pos": 0,
@@ -2006,11 +2088,11 @@
        "last": "1m 7f 169y"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "Callum Shepherd"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "9-12",
@@ -2049,8 +2131,8 @@
       "odds_dec": 17.0,
       "weight": "9-4",
       "bha": 74,
-      "jockey": "Callum Shepherd",
-      "jockey_claim": 0,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "Led, headed but remained prominent after 1f, ridden over 2f out, kept on inside final furlong, no extra close home"
      },
      "today_result": "",
@@ -2084,7 +2166,7 @@
       "course_wins": 1,
       "distance_wins": 1
      },
-     "score": -3,
+     "score": 2,
      "grade": "thin",
      "grade_label": "Thin case",
      "flagged": false,
@@ -2114,12 +2196,6 @@
        "detail": "Finished 5th"
       },
       {
-       "kind": "claim",
-       "label": "Allowance lost",
-       "points": -5,
-       "detail": "0lb claim now vs 5lb last time"
-      },
-      {
        "kind": "note",
        "label": "Weakened / one pace",
        "points": -6,
@@ -2136,11 +2212,11 @@
        "last": "1m 6f 21y"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 0,
-       "last": 5,
-       "delta": -5,
-       "label": "-5lb less allowance",
-       "jockey_last": "Millie Wonnacott"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "9-6",
@@ -2179,8 +2255,8 @@
       "odds_dec": 12.0,
       "weight": "9-8",
       "bha": 64,
-      "jockey": "Millie Wonnacott",
-      "jockey_claim": 5,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "Prominent, pushed along under 3f out, ridden and faded 2f out"
      },
      "today_result": "",
@@ -2285,8 +2361,8 @@
       "odds_dec": 15.0,
       "weight": "11-2",
       "bha": 86,
-      "jockey": "Tabitha Worsley",
-      "jockey_claim": 0,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "Midfield, slow 3 out, pushed along and dropped to rear 2 out, no impression before last"
      },
      "today_result": "",
@@ -2390,11 +2466,11 @@
        "last": "6f 1y"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "Billy Loughnane"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "9-2",
@@ -2433,8 +2509,8 @@
       "odds_dec": 6.0,
       "weight": "9-7",
       "bha": 82,
-      "jockey": "Billy Loughnane",
-      "jockey_claim": 0,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "Midfield, shaken up over 1f out, led inside final furlong, headed inside final 110yds, held post"
      },
      "today_result": "",
@@ -2508,11 +2584,11 @@
        "last": "5f 21y"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "L Morris"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "9-2",
@@ -2551,8 +2627,8 @@
       "odds_dec": 5.5,
       "weight": "8-4",
       "bha": 83,
-      "jockey": "L Morris",
-      "jockey_claim": 0,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "In touch with leaders, ridden inside final furlong, repeatedly short of room inside final 110yds, kept on"
      },
      "today_result": "",
@@ -2638,11 +2714,11 @@
        "last": "6f 20y"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "Joe Leavy"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "9-10",
@@ -2681,137 +2757,13 @@
       "odds_dec": 4.5,
       "weight": "9-5",
       "bha": 87,
-      "jockey": "Joe Leavy",
-      "jockey_claim": 0,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "Midfield, ridden over 1f out, headway between horses inside final furlong, led inside final 110yds, won going away"
      },
      "today_result": "",
      "today_pos": 0,
      "rank": 3
-    },
-    {
-     "horse": "Betsen",
-     "slug": "betsen",
-     "cloth": 6,
-     "draw": 1,
-     "age": 5,
-     "form": "398049",
-     "days": 27,
-     "status": "RUNNER",
-     "doubtful": false,
-     "weight": "8-10",
-     "weight_lbs": 122,
-     "headgear": [],
-     "headgear_codes": [],
-     "official_rating": 77,
-     "jockey": "Myla Coppins",
-     "jockey_claim": 5,
-     "trainer": "A W Carroll",
-     "odds": "16/1",
-     "odds_dec": 17.0,
-     "timeform_stars": 2,
-     "commentary": "Scored at Chepstow in May but arrives out of sorts, last of 9 in handicap at Southwell (6f) 27 days ago.",
-     "history": {
-      "course_distance_wins": 0,
-      "course_wins": 0,
-      "distance_wins": 1
-     },
-     "score": 2,
-     "grade": "thin",
-     "grade_label": "Thin case",
-     "flagged": false,
-     "factors": [
-      {
-       "kind": "claim",
-       "label": "Jockey allowance",
-       "points": 11,
-       "detail": "5lb claim now vs 0lb last time"
-      },
-      {
-       "kind": "course",
-       "label": "Proven at course/distance",
-       "points": 1,
-       "detail": "1 distance win"
-      },
-      {
-       "kind": "class",
-       "label": "Class / handicap mark",
-       "points": -1,
-       "detail": "Class rise Cl2 → Cl3; OR 80 → 77 (-3)"
-      },
-      {
-       "kind": "form",
-       "label": "Well down the field",
-       "points": -3,
-       "detail": "9th/9 last time"
-      },
-      {
-       "kind": "note",
-       "label": "Weakened / one pace",
-       "points": -6,
-       "detail": "no response"
-      }
-     ],
-     "changes": {
-      "trip": {
-       "delta_f": 0.02,
-       "drop_f": 0.0,
-       "direction": "same",
-       "label": "Same trip",
-       "today": "6f 20y",
-       "last": "6f 16y"
-      },
-      "claim": {
-       "today": 5,
-       "last": 0,
-       "delta": 5,
-       "label": "+5lb more allowance",
-       "jockey_last": "Jack Doughty"
-      },
-      "weight": {
-       "today": "8-10",
-       "last": "8-8",
-       "delta_lbs": 2,
-       "label": "2lb heavier"
-      },
-      "class": {
-       "today": "3",
-       "last": "2",
-       "delta": 1,
-       "label": "Cl3 (up from Cl2)"
-      },
-      "mark": {
-       "today": 77,
-       "last": 80,
-       "delta": -3,
-       "label": "OR 77 (-3 vs last time)"
-      },
-      "flat_prev": true
-     },
-     "last_run": {
-      "date": "2026-12-02",
-      "days_ago": 27,
-      "course": "Southwell",
-      "distance": "6f 16y",
-      "distance_f": 6.07,
-      "race_name": "Midnite A Next Generation Betting App Handicap",
-      "class": "2",
-      "run_type": "FLAT",
-      "going": "Standard",
-      "position": 9,
-      "runners": 9,
-      "result": "9th",
-      "odds": "28/1",
-      "odds_dec": 29.0,
-      "weight": "8-8",
-      "bha": 80,
-      "jockey": "Jack Doughty",
-      "jockey_claim": 0,
-      "comment": "Towards rear, pushed along 2f out, no response"
-     },
-     "today_result": "",
-     "today_pos": 0,
-     "rank": 4
     },
     {
      "horse": "Another Abbot",
@@ -2878,11 +2830,11 @@
        "last": "5f"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "Cieren Fallon"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "9-5",
@@ -2921,13 +2873,13 @@
       "odds_dec": 9.5,
       "weight": "9-5",
       "bha": 88,
-      "jockey": "Cieren Fallon",
-      "jockey_claim": 0,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "Went to post early, mid-division, pushed along over 2f out, no progress"
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 5
+     "rank": 4
     },
     {
      "horse": "Nad Alshiba Green",
@@ -2960,7 +2912,7 @@
       "course_wins": 0,
       "distance_wins": 0
      },
-     "score": -9,
+     "score": -4,
      "grade": "thin",
      "grade_label": "Thin case",
      "flagged": false,
@@ -2990,12 +2942,6 @@
        "detail": "155 days since last run"
       },
       {
-       "kind": "claim",
-       "label": "Allowance lost",
-       "points": -5,
-       "detail": "0lb claim now vs 3lb last time"
-      },
-      {
        "kind": "note",
        "label": "Weakened / one pace",
        "points": -6,
@@ -3012,11 +2958,11 @@
        "last": "6f 12y"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 0,
-       "last": 3,
-       "delta": -3,
-       "label": "-3lb less allowance",
-       "jockey_last": "Jack Nicholls"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "9-2",
@@ -3055,9 +3001,127 @@
       "odds_dec": 29.0,
       "weight": "9-10",
       "bha": 86,
-      "jockey": "Jack Nicholls",
-      "jockey_claim": 3,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "Midfield, ridden and outpaced over 2f out, no response, weakened inside final furlong"
+     },
+     "today_result": "",
+     "today_pos": 0,
+     "rank": 5
+    },
+    {
+     "horse": "Betsen",
+     "slug": "betsen",
+     "cloth": 6,
+     "draw": 1,
+     "age": 5,
+     "form": "398049",
+     "days": 27,
+     "status": "RUNNER",
+     "doubtful": false,
+     "weight": "8-10",
+     "weight_lbs": 122,
+     "headgear": [],
+     "headgear_codes": [],
+     "official_rating": 77,
+     "jockey": "Myla Coppins",
+     "jockey_claim": 5,
+     "trainer": "A W Carroll",
+     "odds": "16/1",
+     "odds_dec": 17.0,
+     "timeform_stars": 2,
+     "commentary": "Scored at Chepstow in May but arrives out of sorts, last of 9 in handicap at Southwell (6f) 27 days ago.",
+     "history": {
+      "course_distance_wins": 0,
+      "course_wins": 0,
+      "distance_wins": 1
+     },
+     "score": -9,
+     "grade": "thin",
+     "grade_label": "Thin case",
+     "flagged": false,
+     "factors": [
+      {
+       "kind": "course",
+       "label": "Proven at course/distance",
+       "points": 1,
+       "detail": "1 distance win"
+      },
+      {
+       "kind": "class",
+       "label": "Class / handicap mark",
+       "points": -1,
+       "detail": "Class rise Cl2 → Cl3; OR 80 → 77 (-3)"
+      },
+      {
+       "kind": "form",
+       "label": "Well down the field",
+       "points": -3,
+       "detail": "9th/9 last time"
+      },
+      {
+       "kind": "note",
+       "label": "Weakened / one pace",
+       "points": -6,
+       "detail": "no response"
+      }
+     ],
+     "changes": {
+      "trip": {
+       "delta_f": 0.02,
+       "drop_f": 0.0,
+       "direction": "same",
+       "label": "Same trip",
+       "today": "6f 20y",
+       "last": "6f 16y"
+      },
+      "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
+       "today": 5,
+       "last": null,
+       "delta": null
+      },
+      "weight": {
+       "today": "8-10",
+       "last": "8-8",
+       "delta_lbs": 2,
+       "label": "2lb heavier"
+      },
+      "class": {
+       "today": "3",
+       "last": "2",
+       "delta": 1,
+       "label": "Cl3 (up from Cl2)"
+      },
+      "mark": {
+       "today": 77,
+       "last": 80,
+       "delta": -3,
+       "label": "OR 77 (-3 vs last time)"
+      },
+      "flat_prev": true
+     },
+     "last_run": {
+      "date": "2026-12-02",
+      "days_ago": 27,
+      "course": "Southwell",
+      "distance": "6f 16y",
+      "distance_f": 6.07,
+      "race_name": "Midnite A Next Generation Betting App Handicap",
+      "class": "2",
+      "run_type": "FLAT",
+      "going": "Standard",
+      "position": 9,
+      "runners": 9,
+      "result": "9th",
+      "odds": "28/1",
+      "odds_dec": 29.0,
+      "weight": "8-8",
+      "bha": 80,
+      "jockey": "",
+      "jockey_claim": null,
+      "comment": "Towards rear, pushed along 2f out, no response"
      },
      "today_result": "",
      "today_pos": 0,
@@ -3144,11 +3208,11 @@
        "last": "5f 6y"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "Harry Davies"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "9-5",
@@ -3187,8 +3251,8 @@
       "odds_dec": 5.5,
       "weight": "9-5",
       "bha": 71,
-      "jockey": "Harry Davies",
-      "jockey_claim": 0,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "Went to post early, in rear, hampered over 2f out, pushed along well over 1f out, ridden 1f out and stayed on strongly final 110yds, nearest finish"
      },
      "today_result": "",
@@ -3262,11 +3326,11 @@
        "last": "5f 6y"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "Daniel Muscutt"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "8-12",
@@ -3305,8 +3369,8 @@
       "odds_dec": 12.0,
       "weight": "9-1",
       "bha": 67,
-      "jockey": "Daniel Muscutt",
-      "jockey_claim": 0,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "Towards rear, pushed along well over 1f out, kept on over 110yds out, never a danger"
      },
      "today_result": "",
@@ -3398,11 +3462,11 @@
        "last": "7f 36y"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "K T O'Neill"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "9-6",
@@ -3441,8 +3505,8 @@
       "odds_dec": 34.0,
       "weight": "9-9",
       "bha": 73,
-      "jockey": "K T O'Neill",
-      "jockey_claim": 0,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "Held up in touch, outpaced over 2f out, no threat to leaders after, kept on"
      },
      "today_result": "",
@@ -3528,11 +3592,11 @@
        "last": "5f 21y"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "Billy Loughnane"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "9-7",
@@ -3571,8 +3635,8 @@
       "odds_dec": 2.0,
       "weight": "9-7",
       "bha": 67,
-      "jockey": "Billy Loughnane",
-      "jockey_claim": 0,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "Soon raced in close second, travelled strongly and led 2f out, soon went clear, ran on strongly, ridden out, easily"
      },
      "today_result": "",
@@ -3652,11 +3716,11 @@
        "last": "6f 16y"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "S M Levey"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "9-5",
@@ -3695,8 +3759,8 @@
       "odds_dec": 4.0,
       "weight": "9-4",
       "bha": 70,
-      "jockey": "S M Levey",
-      "jockey_claim": 0,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "Chased leaders, pushed along over 1f out, every chance final furlong, not pace of winner towards finish"
      },
      "today_result": "",
@@ -3776,11 +3840,11 @@
        "last": "5f 21y"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "K T O'Neill"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "8-10",
@@ -3819,8 +3883,8 @@
       "odds_dec": 5.0,
       "weight": "9-6",
       "bha": 62,
-      "jockey": "K T O'Neill",
-      "jockey_claim": 0,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "Carried right start, towards rear, effort and edged left over 1f out, kept on, went second towards finish, no chance with winner"
      },
      "today_result": "",
@@ -3906,11 +3970,11 @@
        "last": "5f"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "C Lee"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "9-2",
@@ -3949,8 +4013,8 @@
       "odds_dec": 5.5,
       "weight": "9-4",
       "bha": 70,
-      "jockey": "C Lee",
-      "jockey_claim": 0,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "Prominent, ridden and outpaced over 1f out, no extra inside final furlong"
      },
      "today_result": "",
@@ -4036,11 +4100,11 @@
        "last": "6f 1y"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "S M Levey"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "9-9",
@@ -4079,8 +4143,8 @@
       "odds_dec": 4.5,
       "weight": "9-2",
       "bha": 76,
-      "jockey": "S M Levey",
-      "jockey_claim": 0,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "Led, ridden when pressed over 2f out, headed well over 1f, no further impression inside final furlong"
      },
      "today_result": "",
@@ -4148,11 +4212,11 @@
        "last": "5f 6y"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "George Bass"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "9-1",
@@ -4191,8 +4255,8 @@
       "odds_dec": 6.5,
       "weight": "9-3",
       "bha": 69,
-      "jockey": "George Bass",
-      "jockey_claim": 0,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "Well away, settled tracking leader, ridden 1f out and faded"
      },
      "today_result": "",
@@ -4296,11 +4360,11 @@
        "last": "1m 1f 104y"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "Connor Planas"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "8-4",
@@ -4339,8 +4403,8 @@
       "odds_dec": 34.0,
       "weight": "8-3",
       "bha": 45,
-      "jockey": "Connor Planas",
-      "jockey_claim": 0,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "Prominent, pushed along and led 2f out, ridden when headed approaching final furlong, kept on but always held by winner towards finish"
      },
      "today_result": "",
@@ -4414,11 +4478,11 @@
        "last": "1m"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "J F Egan"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "9-1",
@@ -4457,127 +4521,13 @@
       "odds_dec": 17.0,
       "weight": "9-4",
       "bha": 56,
-      "jockey": "J F Egan",
-      "jockey_claim": 0,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "Chased leaders, ridden and switched right 2f out, kept on well inside final furlong, always held near finish"
      },
      "today_result": "",
      "today_pos": 0,
      "rank": 2
-    },
-    {
-     "horse": "Talora",
-     "slug": "talora",
-     "cloth": 10,
-     "draw": 11,
-     "age": 2,
-     "form": "077",
-     "days": 55,
-     "status": "RUNNER",
-     "doubtful": false,
-     "weight": "8-9",
-     "weight_lbs": 121,
-     "headgear": [
-      "Cheek pieces"
-     ],
-     "headgear_codes": [
-      "p"
-     ],
-     "official_rating": 51,
-     "jockey": "Warren Fentiman",
-     "jockey_claim": 3,
-     "trainer": "I Furtado",
-     "odds": "16/1",
-     "odds_dec": 17.0,
-     "timeform_stars": 1,
-     "commentary": "Shown little to date and now makes nursery debut in first-time cheekpieces from a poor draw.",
-     "history": {
-      "course_distance_wins": 0,
-      "course_wins": 0,
-      "distance_wins": 0
-     },
-     "score": 8,
-     "grade": "thin",
-     "grade_label": "Thin case",
-     "flagged": false,
-     "factors": [
-      {
-       "kind": "claim",
-       "label": "Jockey allowance",
-       "points": 8,
-       "detail": "3lb claim now vs 0lb last time"
-      },
-      {
-       "kind": "weight",
-       "label": "Weight carried",
-       "points": 4,
-       "detail": "8-9 today vs 8-13 last time (-4lb)"
-      },
-      {
-       "kind": "class",
-       "label": "Class / handicap mark",
-       "points": -4,
-       "detail": "Class rise Cl2 → Cl6"
-      }
-     ],
-     "changes": {
-      "trip": {
-       "delta_f": 1.58,
-       "drop_f": 0.0,
-       "direction": "up",
-       "label": "Up 1.58f",
-       "today": "1m 142y",
-       "last": "7f 15y"
-      },
-      "claim": {
-       "today": 3,
-       "last": 0,
-       "delta": 3,
-       "label": "+3lb more allowance",
-       "jockey_last": "T Eaves"
-      },
-      "weight": {
-       "today": "8-9",
-       "last": "8-13",
-       "delta_lbs": -4,
-       "label": "4lb lighter"
-      },
-      "class": {
-       "today": "6",
-       "last": "2",
-       "delta": 4,
-       "label": "Cl6 (up from Cl2)"
-      },
-      "mark": {
-       "unavailable": true,
-       "label": "Mark unavailable"
-      },
-      "flat_prev": true
-     },
-     "last_run": {
-      "date": "2026-11-04",
-      "days_ago": 55,
-      "course": "Musselburgh",
-      "distance": "7f 15y",
-      "distance_f": 7.07,
-      "race_name": "British Stallion Studs EBF Restricted Maiden Stakes (GBB Race)",
-      "class": "2",
-      "run_type": "FLAT",
-      "going": "Good to Soft (Soft in places)",
-      "position": 7,
-      "runners": 8,
-      "result": "7th",
-      "odds": "150/1",
-      "odds_dec": 151.0,
-      "weight": "8-13",
-      "bha": null,
-      "jockey": "T Eaves",
-      "jockey_claim": 0,
-      "comment": "Towards rear, ridden 2f out and lost touch"
-     },
-     "today_result": "",
-     "today_pos": 0,
-     "rank": 3
     },
     {
      "horse": "Ten Of Clubs",
@@ -4610,7 +4560,7 @@
       "course_wins": 0,
       "distance_wins": 0
      },
-     "score": 4,
+     "score": 9,
      "grade": "thin",
      "grade_label": "Thin case",
      "flagged": false,
@@ -4644,12 +4594,6 @@
        "label": "Well down the field",
        "points": -3,
        "detail": "14th/14 last time"
-      },
-      {
-       "kind": "claim",
-       "label": "Allowance lost",
-       "points": -5,
-       "detail": "0lb claim now vs 3lb last time"
       }
      ],
      "changes": {
@@ -4662,11 +4606,11 @@
        "last": "7f 14y"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 0,
-       "last": 3,
-       "delta": -3,
-       "label": "-3lb less allowance",
-       "jockey_last": "Christian Howarth"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "8-10",
@@ -4705,13 +4649,13 @@
       "odds_dec": 26.0,
       "weight": "8-12",
       "bha": 54,
-      "jockey": "Christian Howarth",
-      "jockey_claim": 3,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "Slowly into stride, soon detached in rear"
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 4
+     "rank": 3
     },
     {
      "horse": "Orfilia",
@@ -4780,11 +4724,11 @@
        "last": "7f 14y"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "Callum Rodriguez"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "9-5",
@@ -4823,13 +4767,239 @@
       "odds_dec": 7.5,
       "weight": "9-6",
       "bha": 62,
-      "jockey": "Callum Rodriguez",
-      "jockey_claim": 0,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "Raced in rear of mid-division throughout"
      },
      "today_result": "",
      "today_pos": 0,
+     "rank": 4
+    },
+    {
+     "horse": "Talora",
+     "slug": "talora",
+     "cloth": 10,
+     "draw": 11,
+     "age": 2,
+     "form": "077",
+     "days": 55,
+     "status": "RUNNER",
+     "doubtful": false,
+     "weight": "8-9",
+     "weight_lbs": 121,
+     "headgear": [
+      "Cheek pieces"
+     ],
+     "headgear_codes": [
+      "p"
+     ],
+     "official_rating": 51,
+     "jockey": "Warren Fentiman",
+     "jockey_claim": 3,
+     "trainer": "I Furtado",
+     "odds": "16/1",
+     "odds_dec": 17.0,
+     "timeform_stars": 1,
+     "commentary": "Shown little to date and now makes nursery debut in first-time cheekpieces from a poor draw.",
+     "history": {
+      "course_distance_wins": 0,
+      "course_wins": 0,
+      "distance_wins": 0
+     },
+     "score": 0,
+     "grade": "thin",
+     "grade_label": "Thin case",
+     "flagged": false,
+     "factors": [
+      {
+       "kind": "weight",
+       "label": "Weight carried",
+       "points": 4,
+       "detail": "8-9 today vs 8-13 last time (-4lb)"
+      },
+      {
+       "kind": "class",
+       "label": "Class / handicap mark",
+       "points": -4,
+       "detail": "Class rise Cl2 → Cl6"
+      }
+     ],
+     "changes": {
+      "trip": {
+       "delta_f": 1.58,
+       "drop_f": 0.0,
+       "direction": "up",
+       "label": "Up 1.58f",
+       "today": "1m 142y",
+       "last": "7f 15y"
+      },
+      "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
+       "today": 3,
+       "last": null,
+       "delta": null
+      },
+      "weight": {
+       "today": "8-9",
+       "last": "8-13",
+       "delta_lbs": -4,
+       "label": "4lb lighter"
+      },
+      "class": {
+       "today": "6",
+       "last": "2",
+       "delta": 4,
+       "label": "Cl6 (up from Cl2)"
+      },
+      "mark": {
+       "unavailable": true,
+       "label": "Mark unavailable"
+      },
+      "flat_prev": true
+     },
+     "last_run": {
+      "date": "2026-11-04",
+      "days_ago": 55,
+      "course": "Musselburgh",
+      "distance": "7f 15y",
+      "distance_f": 7.07,
+      "race_name": "British Stallion Studs EBF Restricted Maiden Stakes (GBB Race)",
+      "class": "2",
+      "run_type": "FLAT",
+      "going": "Good to Soft (Soft in places)",
+      "position": 7,
+      "runners": 8,
+      "result": "7th",
+      "odds": "150/1",
+      "odds_dec": 151.0,
+      "weight": "8-13",
+      "bha": null,
+      "jockey": "",
+      "jockey_claim": null,
+      "comment": "Towards rear, ridden 2f out and lost touch"
+     },
+     "today_result": "",
+     "today_pos": 0,
      "rank": 5
+    },
+    {
+     "horse": "Percy Shaw",
+     "slug": "percy-shaw",
+     "cloth": 6,
+     "draw": 2,
+     "age": 2,
+     "form": "8490",
+     "days": 35,
+     "status": "RUNNER",
+     "doubtful": false,
+     "weight": "9-2",
+     "weight_lbs": 128,
+     "headgear": [],
+     "headgear_codes": [],
+     "official_rating": 58,
+     "jockey": "Jason Watson",
+     "jockey_claim": 0,
+     "trainer": "C Hills",
+     "odds": "16/1",
+     "odds_dec": 17.0,
+     "timeform_stars": 2,
+     "commentary": "Offered little on return from 4 months off having been gelded when last of 11 at Lingfield over 6f on nursery debut in November. Now steps up in trip.",
+     "history": {
+      "course_distance_wins": 0,
+      "course_wins": 0,
+      "distance_wins": 0
+     },
+     "score": -2,
+     "grade": "thin",
+     "grade_label": "Thin case",
+     "flagged": false,
+     "factors": [
+      {
+       "kind": "weight",
+       "label": "Weight carried",
+       "points": 4,
+       "detail": "9-2 today vs 9-6 last time (-4lb)"
+      },
+      {
+       "kind": "class",
+       "label": "Class / handicap mark",
+       "points": 3,
+       "detail": "OR 62 → 58 (-4)"
+      },
+      {
+       "kind": "form",
+       "label": "Well down the field",
+       "points": -3,
+       "detail": "11th/11 last time"
+      },
+      {
+       "kind": "note",
+       "label": "Weakened / one pace",
+       "points": -6,
+       "detail": "outpaced"
+      }
+     ],
+     "changes": {
+      "trip": {
+       "delta_f": 2.64,
+       "drop_f": 0.0,
+       "direction": "up",
+       "label": "Up 2.64f",
+       "today": "1m 142y",
+       "last": "6f 1y"
+      },
+      "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
+       "today": 0,
+       "last": null,
+       "delta": null
+      },
+      "weight": {
+       "today": "9-2",
+       "last": "9-6",
+       "delta_lbs": -4,
+       "label": "4lb lighter"
+      },
+      "class": {
+       "today": "6",
+       "last": "6",
+       "delta": 0,
+       "label": "Same class (Cl6)"
+      },
+      "mark": {
+       "today": 58,
+       "last": 62,
+       "delta": -4,
+       "label": "OR 58 (-4 vs last time)"
+      },
+      "flat_prev": true
+     },
+     "last_run": {
+      "date": "2026-11-24",
+      "days_ago": 35,
+      "course": "Lingfield",
+      "distance": "6f 1y",
+      "distance_f": 6.0,
+      "race_name": "AWC Season 14 Has Begun Nursery",
+      "class": "6",
+      "run_type": "FLAT",
+      "going": "Standard",
+      "position": 11,
+      "runners": 11,
+      "result": "11th",
+      "odds": "11/1",
+      "odds_dec": 12.0,
+      "weight": "9-6",
+      "bha": 62,
+      "jockey": "",
+      "jockey_claim": null,
+      "comment": "Mid-division, outpaced and in rear after 2 furlongs, lost touch"
+     },
+     "today_result": "",
+     "today_pos": 0,
+     "rank": 6
     },
     {
      "horse": "Hello You Ten",
@@ -4908,11 +5078,11 @@
        "last": "7f 14y"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "K T O'Neill"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "9-2",
@@ -4951,13 +5121,13 @@
       "odds_dec": 10.0,
       "weight": "9-3",
       "bha": 59,
-      "jockey": "K T O'Neill",
-      "jockey_claim": 0,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "Led, shaken up over 2f out, headed over 1f out, kept on well inside final furlong, no chance with front pair"
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 6
+     "rank": 7
     },
     {
      "horse": "Just Zain",
@@ -5020,11 +5190,11 @@
        "last": "6f 16y"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "Harry Davies"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "9-1",
@@ -5061,133 +5231,9 @@
       "odds_dec": 51.0,
       "weight": "9-4",
       "bha": null,
-      "jockey": "Harry Davies",
-      "jockey_claim": 0,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "Midfield, ridden over 2f out, plugged on same pace inside final furlong"
-     },
-     "today_result": "",
-     "today_pos": 0,
-     "rank": 7
-    },
-    {
-     "horse": "Percy Shaw",
-     "slug": "percy-shaw",
-     "cloth": 6,
-     "draw": 2,
-     "age": 2,
-     "form": "8490",
-     "days": 35,
-     "status": "RUNNER",
-     "doubtful": false,
-     "weight": "9-2",
-     "weight_lbs": 128,
-     "headgear": [],
-     "headgear_codes": [],
-     "official_rating": 58,
-     "jockey": "Jason Watson",
-     "jockey_claim": 0,
-     "trainer": "C Hills",
-     "odds": "16/1",
-     "odds_dec": 17.0,
-     "timeform_stars": 2,
-     "commentary": "Offered little on return from 4 months off having been gelded when last of 11 at Lingfield over 6f on nursery debut in November. Now steps up in trip.",
-     "history": {
-      "course_distance_wins": 0,
-      "course_wins": 0,
-      "distance_wins": 0
-     },
-     "score": -7,
-     "grade": "thin",
-     "grade_label": "Thin case",
-     "flagged": false,
-     "factors": [
-      {
-       "kind": "weight",
-       "label": "Weight carried",
-       "points": 4,
-       "detail": "9-2 today vs 9-6 last time (-4lb)"
-      },
-      {
-       "kind": "class",
-       "label": "Class / handicap mark",
-       "points": 3,
-       "detail": "OR 62 → 58 (-4)"
-      },
-      {
-       "kind": "form",
-       "label": "Well down the field",
-       "points": -3,
-       "detail": "11th/11 last time"
-      },
-      {
-       "kind": "claim",
-       "label": "Allowance lost",
-       "points": -5,
-       "detail": "0lb claim now vs 5lb last time"
-      },
-      {
-       "kind": "note",
-       "label": "Weakened / one pace",
-       "points": -6,
-       "detail": "outpaced"
-      }
-     ],
-     "changes": {
-      "trip": {
-       "delta_f": 2.64,
-       "drop_f": 0.0,
-       "direction": "up",
-       "label": "Up 2.64f",
-       "today": "1m 142y",
-       "last": "6f 1y"
-      },
-      "claim": {
-       "today": 0,
-       "last": 5,
-       "delta": -5,
-       "label": "-5lb less allowance",
-       "jockey_last": "Jack Dace"
-      },
-      "weight": {
-       "today": "9-2",
-       "last": "9-6",
-       "delta_lbs": -4,
-       "label": "4lb lighter"
-      },
-      "class": {
-       "today": "6",
-       "last": "6",
-       "delta": 0,
-       "label": "Same class (Cl6)"
-      },
-      "mark": {
-       "today": 58,
-       "last": 62,
-       "delta": -4,
-       "label": "OR 58 (-4 vs last time)"
-      },
-      "flat_prev": true
-     },
-     "last_run": {
-      "date": "2026-11-24",
-      "days_ago": 35,
-      "course": "Lingfield",
-      "distance": "6f 1y",
-      "distance_f": 6.0,
-      "race_name": "AWC Season 14 Has Begun Nursery",
-      "class": "6",
-      "run_type": "FLAT",
-      "going": "Standard",
-      "position": 11,
-      "runners": 11,
-      "result": "11th",
-      "odds": "11/1",
-      "odds_dec": 12.0,
-      "weight": "9-6",
-      "bha": 62,
-      "jockey": "Jack Dace",
-      "jockey_claim": 5,
-      "comment": "Mid-division, outpaced and in rear after 2 furlongs, lost touch"
      },
      "today_result": "",
      "today_pos": 0,
@@ -5270,11 +5316,11 @@
        "last": "1m"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "Charles Bishop"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "9-9",
@@ -5311,8 +5357,8 @@
       "odds_dec": 34.0,
       "weight": "9-4",
       "bha": null,
-      "jockey": "Charles Bishop",
-      "jockey_claim": 0,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "Raced wide early and handy, hung left throughout, pushed along 3f out, stopped quickly over 2f out"
      },
      "today_result": "",
@@ -5390,11 +5436,11 @@
        "last": "6f 16y"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "Grace McEntee"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "9-9",
@@ -5433,8 +5479,8 @@
       "odds_dec": 26.0,
       "weight": "9-3",
       "bha": 69,
-      "jockey": "Grace McEntee",
-      "jockey_claim": 0,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "Close up, pushed along and led under 2f out, headed over 1f out and weakened"
      },
      "today_result": "",
@@ -5512,11 +5558,11 @@
        "last": "6f 213y"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "Tom Marquand"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "9-7",
@@ -5553,8 +5599,8 @@
       "odds_dec": 51.0,
       "weight": "9-7",
       "bha": null,
-      "jockey": "Tom Marquand",
-      "jockey_claim": 0,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "Prominent early, chased leaders, lost place over 1f out"
      },
      "today_result": "",
@@ -5664,11 +5710,11 @@
        "last": "5f 6y"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "Billy Loughnane"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "8-11",
@@ -5707,8 +5753,8 @@
       "odds_dec": 4.0,
       "weight": "9-6",
       "bha": 52,
-      "jockey": "Billy Loughnane",
-      "jockey_claim": 0,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "Took keen hold, disputed lead, ridden and led over 1f out, kept on well inside final furlong, headed near finish"
      },
      "today_result": "",
@@ -5794,11 +5840,11 @@
        "last": "5f 21y"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "Joanna Mason"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "8-9",
@@ -5837,8 +5883,8 @@
       "odds_dec": 13.0,
       "weight": "9-0",
       "bha": 51,
-      "jockey": "Joanna Mason",
-      "jockey_claim": 0,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "Held up rear of mid-division, headway and switched left over 1f out, soon went third, kept on, no threat to front pair"
      },
      "today_result": "",
@@ -5918,11 +5964,11 @@
        "last": "6f 20y"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "K T O'Neill"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "9-8",
@@ -5961,8 +6007,8 @@
       "odds_dec": 5.0,
       "weight": "9-8",
       "bha": 64,
-      "jockey": "K T O'Neill",
-      "jockey_claim": 0,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "Chased leaders on outside, ridden 2f out, kept on inside final furlong, no impression on winner"
      },
      "today_result": "",
@@ -6042,11 +6088,11 @@
        "last": "5f"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "D Egan"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "9-9",
@@ -6085,8 +6131,8 @@
       "odds_dec": 2.75,
       "weight": "9-8",
       "bha": 64,
-      "jockey": "D Egan",
-      "jockey_claim": 0,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "Chased leaders on inside, switched right over 1f out, strong challenge inside final furlong, just held"
      },
      "today_result": "",
@@ -6182,11 +6228,11 @@
        "last": "6f"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "D Egan"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "9-8",
@@ -6225,8 +6271,8 @@
       "odds_dec": 19.0,
       "weight": "9-5",
       "bha": 65,
-      "jockey": "D Egan",
-      "jockey_claim": 0,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "Broke well, chased leaders, not much room over 1f out, kept on inside final furlong, no chance with winner"
      },
      "today_result": "",
@@ -6306,11 +6352,11 @@
        "last": "5f 21y"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "S De Sousa"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "8-9",
@@ -6349,8 +6395,8 @@
       "odds_dec": 4.5,
       "weight": "9-8",
       "bha": 52,
-      "jockey": "S De Sousa",
-      "jockey_claim": 0,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "Taken down early, prominent, pushed along over 1f out, outpaced inside final furlong, weakened inside final 110yds"
      },
      "today_result": "",
@@ -6436,11 +6482,11 @@
        "last": "5f"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "Faye McManoman"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "8-10",
@@ -6479,8 +6525,8 @@
       "odds_dec": 29.0,
       "weight": "8-12",
       "bha": 54,
-      "jockey": "Faye McManoman",
-      "jockey_claim": 0,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "In touch, lost place on outside over 2f out, well beaten over 1f out"
      },
      "today_result": "",
@@ -6584,11 +6630,11 @@
        "last": "7f 219y"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "Jason Hart"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "9-12",
@@ -6627,8 +6673,8 @@
       "odds_dec": 5.5,
       "weight": "8-9",
       "bha": 75,
-      "jockey": "Jason Hart",
-      "jockey_claim": 0,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "Mid-division, headway 2f out, hampered inside final furlong, no extra"
      },
      "today_result": "",
@@ -6706,11 +6752,11 @@
        "last": "1m 3f 23y"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "Callum Rodriguez"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "9-11",
@@ -6749,8 +6795,8 @@
       "odds_dec": 7.0,
       "weight": "9-9",
       "bha": 75,
-      "jockey": "Callum Rodriguez",
-      "jockey_claim": 0,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "Midfield, ridden over 2f out, weakened over 1f out"
      },
      "today_result": "",
@@ -6822,11 +6868,11 @@
        "last": "1m 142y"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "Billy Loughnane"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "9-8",
@@ -6865,8 +6911,8 @@
       "odds_dec": 4.5,
       "weight": "9-8",
       "bha": 70,
-      "jockey": "Billy Loughnane",
-      "jockey_claim": 0,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "Prominent, keen early, led over 1f out, edged right and headed well inside final furlong, held close home"
      },
      "today_result": "",
@@ -6934,11 +6980,11 @@
        "last": "1m"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "D Egan"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "9-9",
@@ -6977,8 +7023,8 @@
       "odds_dec": 7.5,
       "weight": "9-7",
       "bha": 71,
-      "jockey": "D Egan",
-      "jockey_claim": 0,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "Held up in midfield, headway 2f out, kept on one pace final furlong"
      },
      "today_result": "",
@@ -7052,11 +7098,11 @@
        "last": "1m"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "Tom Marquand"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "9-9",
@@ -7095,8 +7141,8 @@
       "odds_dec": 9.5,
       "weight": "9-4",
       "bha": 73,
-      "jockey": "Tom Marquand",
-      "jockey_claim": 0,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "Midfield, ridden over 3f out, no further impression over 1f out"
      },
      "today_result": "",
@@ -7174,11 +7220,11 @@
        "last": "6f 212y"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "George Downing"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "9-4",
@@ -7215,8 +7261,8 @@
       "odds_dec": 5.5,
       "weight": "9-2",
       "bha": null,
-      "jockey": "George Downing",
-      "jockey_claim": 0,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "In touch with leaders, ridden and lost position 3f out, weakened 2f out"
      },
      "today_result": "",
@@ -7247,7 +7293,7 @@
    "top_horse": "King's Hand",
    "top_grade": "live",
    "top_grade_label": "Live improver",
-   "flagged_count": 2,
+   "flagged_count": 3,
    "runners": [
     {
      "horse": "King's Hand",
@@ -7326,11 +7372,11 @@
        "last": "1m 2f"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "Jack Callan"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "9-10",
@@ -7369,8 +7415,8 @@
       "odds_dec": 9.0,
       "weight": "9-12",
       "bha": 75,
-      "jockey": "Jack Callan",
-      "jockey_claim": 0,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "Slowly away, took keen hold, held up in rear, ridden 2f out, some headway when not clear run entering final furlong, kept on same pace"
      },
      "today_result": "",
@@ -7410,7 +7456,7 @@
       "course_wins": 0,
       "distance_wins": 0
      },
-     "score": 18,
+     "score": 23,
      "grade": "radar",
      "grade_label": "On the radar",
      "flagged": true,
@@ -7450,12 +7496,6 @@
        "label": "Top-five last time",
        "points": 1,
        "detail": "Finished 4th"
-      },
-      {
-       "kind": "claim",
-       "label": "Allowance lost",
-       "points": -5,
-       "detail": "0lb claim now vs 3lb last time"
       }
      ],
      "changes": {
@@ -7468,11 +7508,11 @@
        "last": "1m 2f"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 0,
-       "last": 3,
-       "delta": -3,
-       "label": "-3lb less allowance",
-       "jockey_last": "Ashley Lewis"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "9-10",
@@ -7511,8 +7551,8 @@
       "odds_dec": 7.0,
       "weight": "9-12",
       "bha": 75,
-      "jockey": "Ashley Lewis",
-      "jockey_claim": 3,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "Held up in midfield, ridden over 2f out, kept on final furlong, nearest finish"
      },
      "today_result": "",
@@ -7546,10 +7586,10 @@
       "course_wins": 0,
       "distance_wins": 0
      },
-     "score": 15,
-     "grade": "watch",
-     "grade_label": "Watch",
-     "flagged": false,
+     "score": 20,
+     "grade": "radar",
+     "grade_label": "On the radar",
+     "flagged": true,
      "factors": [
       {
        "kind": "note",
@@ -7586,12 +7626,6 @@
        "label": "Top-five last time",
        "points": 1,
        "detail": "Finished 4th"
-      },
-      {
-       "kind": "claim",
-       "label": "Allowance lost",
-       "points": -5,
-       "detail": "0lb claim now vs 3lb last time"
       }
      ],
      "changes": {
@@ -7604,11 +7638,11 @@
        "last": "1m 142y"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 0,
-       "last": 3,
-       "delta": -3,
-       "label": "-3lb less allowance",
-       "jockey_last": "Joe Bradnam"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "9-6",
@@ -7647,13 +7681,131 @@
       "odds_dec": 5.0,
       "weight": "9-11",
       "bha": 72,
-      "jockey": "Joe Bradnam",
-      "jockey_claim": 3,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "Slowly away, held up in rear, kept on final 110 yards, went fourth final strides, never on terms"
      },
      "today_result": "",
      "today_pos": 0,
      "rank": 3
+    },
+    {
+     "horse": "Oratorical",
+     "slug": "oratorical",
+     "cloth": 7,
+     "draw": 2,
+     "age": 3,
+     "form": "860897",
+     "days": 14,
+     "status": "RUNNER",
+     "doubtful": false,
+     "weight": "9-4",
+     "weight_lbs": 130,
+     "headgear": [],
+     "headgear_codes": [],
+     "official_rating": 70,
+     "jockey": "Billy Loughnane",
+     "jockey_claim": 0,
+     "trainer": "D Loughnane",
+     "odds": "8/1",
+     "odds_dec": 9.0,
+     "timeform_stars": 1,
+     "commentary": "Came last of 7 in a handicap at Wolverhampton 14 days ago, continuing to fall in the weights without taking advantage. Dropped 5 lb and Billy Loughnane takes over but still needs a leap of faith to support.",
+     "history": {
+      "course_distance_wins": 0,
+      "course_wins": 0,
+      "distance_wins": 0
+     },
+     "score": 5,
+     "grade": "thin",
+     "grade_label": "Thin case",
+     "flagged": false,
+     "factors": [
+      {
+       "kind": "weight",
+       "label": "Weight carried",
+       "points": 6,
+       "detail": "9-4 today vs 9-12 last time (-8lb)"
+      },
+      {
+       "kind": "class",
+       "label": "Class / handicap mark",
+       "points": 3,
+       "detail": "OR 75 → 70 (-5)"
+      },
+      {
+       "kind": "form",
+       "label": "Recent run",
+       "points": 2,
+       "detail": "14 days ago"
+      },
+      {
+       "kind": "note",
+       "label": "Weakened / one pace",
+       "points": -6,
+       "detail": "no impression"
+      }
+     ],
+     "changes": {
+      "trip": {
+       "delta_f": 0.83,
+       "drop_f": 0.0,
+       "direction": "up",
+       "label": "Up 0.83f",
+       "today": "1m 1f 104y",
+       "last": "1m 142y"
+      },
+      "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
+       "today": 0,
+       "last": null,
+       "delta": null
+      },
+      "weight": {
+       "today": "9-4",
+       "last": "9-12",
+       "delta_lbs": -8,
+       "label": "8lb lighter"
+      },
+      "class": {
+       "today": "5",
+       "last": "5",
+       "delta": 0,
+       "label": "Same class (Cl5)"
+      },
+      "mark": {
+       "today": 70,
+       "last": 75,
+       "delta": -5,
+       "label": "OR 70 (-5 vs last time)"
+      },
+      "flat_prev": true
+     },
+     "last_run": {
+      "date": "2026-12-15",
+      "days_ago": 14,
+      "course": "Wolverhampton",
+      "distance": "1m 142y",
+      "distance_f": 8.65,
+      "race_name": "AWC Apprentice Handicap",
+      "class": "5",
+      "run_type": "FLAT",
+      "going": "Standard",
+      "position": 7,
+      "runners": 7,
+      "result": "7th",
+      "odds": "7/1",
+      "odds_dec": 8.0,
+      "weight": "9-12",
+      "bha": 75,
+      "jockey": "",
+      "jockey_claim": null,
+      "comment": "Mid-division, switched right over 1f out, no impression, well held inside final furlong"
+     },
+     "today_result": "",
+     "today_pos": 0,
+     "rank": 4
     },
     {
      "horse": "Serious Look",
@@ -7682,17 +7834,11 @@
       "course_wins": 0,
       "distance_wins": 0
      },
-     "score": 10,
+     "score": -1,
      "grade": "thin",
      "grade_label": "Thin case",
      "flagged": false,
      "factors": [
-      {
-       "kind": "claim",
-       "label": "Jockey allowance",
-       "points": 11,
-       "detail": "7lb claim now vs 0lb last time"
-      },
       {
        "kind": "weight",
        "label": "Weight carried",
@@ -7728,11 +7874,11 @@
        "last": "1m 1f 104y"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 7,
-       "last": 0,
-       "delta": 7,
-       "label": "+7lb more allowance",
-       "jockey_last": "R Havlin"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "9-6",
@@ -7771,13 +7917,13 @@
       "odds_dec": 12.0,
       "weight": "9-13",
       "bha": 70,
-      "jockey": "R Havlin",
-      "jockey_claim": 0,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "Midfield, ridden over 2f, kept on well inside final furlong, never on terms to challenge"
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 4
+     "rank": 5
     },
     {
      "horse": "Cosmos Raj",
@@ -7806,17 +7952,11 @@
       "course_wins": 0,
       "distance_wins": 0
      },
-     "score": 9,
+     "score": -2,
      "grade": "thin",
      "grade_label": "Thin case",
      "flagged": false,
      "factors": [
-      {
-       "kind": "claim",
-       "label": "Jockey allowance",
-       "points": 11,
-       "detail": "5lb claim now vs 0lb last time"
-      },
       {
        "kind": "weight",
        "label": "Weight carried",
@@ -7864,11 +8004,11 @@
        "last": "1m 142y"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 5,
-       "last": 0,
-       "delta": 5,
-       "label": "+5lb more allowance",
-       "jockey_last": "Mark Winn"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "9-8",
@@ -7907,133 +8047,9 @@
       "odds_dec": 29.0,
       "weight": "10-0",
       "bha": 74,
-      "jockey": "Mark Winn",
-      "jockey_claim": 0,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "Mid-division, outpaced and lost place over 2f out, well beaten over 1f out"
-     },
-     "today_result": "",
-     "today_pos": 0,
-     "rank": 5
-    },
-    {
-     "horse": "Oratorical",
-     "slug": "oratorical",
-     "cloth": 7,
-     "draw": 2,
-     "age": 3,
-     "form": "860897",
-     "days": 14,
-     "status": "RUNNER",
-     "doubtful": false,
-     "weight": "9-4",
-     "weight_lbs": 130,
-     "headgear": [],
-     "headgear_codes": [],
-     "official_rating": 70,
-     "jockey": "Billy Loughnane",
-     "jockey_claim": 0,
-     "trainer": "D Loughnane",
-     "odds": "8/1",
-     "odds_dec": 9.0,
-     "timeform_stars": 1,
-     "commentary": "Came last of 7 in a handicap at Wolverhampton 14 days ago, continuing to fall in the weights without taking advantage. Dropped 5 lb and Billy Loughnane takes over but still needs a leap of faith to support.",
-     "history": {
-      "course_distance_wins": 0,
-      "course_wins": 0,
-      "distance_wins": 0
-     },
-     "score": 0,
-     "grade": "thin",
-     "grade_label": "Thin case",
-     "flagged": false,
-     "factors": [
-      {
-       "kind": "weight",
-       "label": "Weight carried",
-       "points": 6,
-       "detail": "9-4 today vs 9-12 last time (-8lb)"
-      },
-      {
-       "kind": "class",
-       "label": "Class / handicap mark",
-       "points": 3,
-       "detail": "OR 75 → 70 (-5)"
-      },
-      {
-       "kind": "form",
-       "label": "Recent run",
-       "points": 2,
-       "detail": "14 days ago"
-      },
-      {
-       "kind": "claim",
-       "label": "Allowance lost",
-       "points": -5,
-       "detail": "0lb claim now vs 5lb last time"
-      },
-      {
-       "kind": "note",
-       "label": "Weakened / one pace",
-       "points": -6,
-       "detail": "no impression"
-      }
-     ],
-     "changes": {
-      "trip": {
-       "delta_f": 0.83,
-       "drop_f": 0.0,
-       "direction": "up",
-       "label": "Up 0.83f",
-       "today": "1m 1f 104y",
-       "last": "1m 142y"
-      },
-      "claim": {
-       "today": 0,
-       "last": 5,
-       "delta": -5,
-       "label": "-5lb less allowance",
-       "jockey_last": "Jude Maher"
-      },
-      "weight": {
-       "today": "9-4",
-       "last": "9-12",
-       "delta_lbs": -8,
-       "label": "8lb lighter"
-      },
-      "class": {
-       "today": "5",
-       "last": "5",
-       "delta": 0,
-       "label": "Same class (Cl5)"
-      },
-      "mark": {
-       "today": 70,
-       "last": 75,
-       "delta": -5,
-       "label": "OR 70 (-5 vs last time)"
-      },
-      "flat_prev": true
-     },
-     "last_run": {
-      "date": "2026-12-15",
-      "days_ago": 14,
-      "course": "Wolverhampton",
-      "distance": "1m 142y",
-      "distance_f": 8.65,
-      "race_name": "AWC Apprentice Handicap",
-      "class": "5",
-      "run_type": "FLAT",
-      "going": "Standard",
-      "position": 7,
-      "runners": 7,
-      "result": "7th",
-      "odds": "7/1",
-      "odds_dec": 8.0,
-      "weight": "9-12",
-      "bha": 75,
-      "jockey": "Jude Maher",
-      "jockey_claim": 5,
-      "comment": "Mid-division, switched right over 1f out, no impression, well held inside final furlong"
      },
      "today_result": "",
      "today_pos": 0,
@@ -8116,11 +8132,11 @@
        "last": "7f 162y"
       },
       "claim": {
+       "unavailable": true,
+       "label": "Last jockey's allowance unavailable",
        "today": 0,
-       "last": 0,
-       "delta": 0,
-       "label": "No claiming allowance",
-       "jockey_last": "C Lee"
+       "last": null,
+       "delta": null
       },
       "weight": {
        "today": "9-6",
@@ -8159,8 +8175,8 @@
       "odds_dec": 5.5,
       "weight": "9-2",
       "bha": 77,
-      "jockey": "C Lee",
-      "jockey_claim": 0,
+      "jockey": "",
+      "jockey_claim": null,
       "comment": "Prominent, took keen hold, steadied to chase leaders, ridden to chase winner 2f out, no extra final furlong"
      },
      "today_result": "",
