@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2026-12-29",
  "date_long": "Tuesday 29 December 2026",
- "generated_at": "2026-12-29T20:01:32+00:00",
+ "generated_at": "2026-12-29T20:32:20+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Wolverhampton"
@@ -36,7 +36,7 @@
    "score": 41,
    "grade": "live",
    "grade_label": "Live improver",
-   "odds": "6/1",
+   "odds": "7/1",
    "jockey": "L Morris",
    "jockey_claim": 0,
    "trainer": "J Parr",
@@ -577,7 +577,7 @@
    "score": 23,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "4/1",
+   "odds": "9/2",
    "jockey": "William Carver",
    "jockey_claim": 0,
    "trainer": "J A Osborne",
@@ -1237,7 +1237,7 @@
    "score": 20,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "9/2",
+   "odds": "11/2",
    "jockey": "Rowan Scott",
    "jockey_claim": 0,
    "trainer": "D M Simcock",
@@ -6550,7 +6550,7 @@
    "verdict": "A case can be made for a few of these but it could pay to side with MOONLIT SURF who should strip sharper for her recent Southwell sixth after an absence and can race off a 2 lb lower mark here. Wild Dahlia is next on the list starting out for Ralph Beckett, while Hasita and Protectrix also need factoring in.",
    "runners_total": 6,
    "non_runners": [],
-   "settled": false,
+   "settled": true,
    "top_score": 17,
    "top_horse": "Wild Dahlia",
    "top_grade": "watch",
@@ -6677,8 +6677,8 @@
       "jockey_claim": null,
       "comment": "Mid-division, headway 2f out, hampered inside final furlong, no extra"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 1
     },
     {
@@ -6799,8 +6799,8 @@
       "jockey_claim": null,
       "comment": "Midfield, ridden over 2f out, weakened over 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 2
     },
     {
@@ -6915,8 +6915,8 @@
       "jockey_claim": null,
       "comment": "Prominent, keen early, led over 1f out, edged right and headed well inside final furlong, held close home"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 3
     },
     {
@@ -7027,8 +7027,8 @@
       "jockey_claim": null,
       "comment": "Held up in midfield, headway 2f out, kept on one pace final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 4
     },
     {
@@ -7145,8 +7145,8 @@
       "jockey_claim": null,
       "comment": "Midfield, ridden over 3f out, no further impression over 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 5
     },
     {
@@ -7265,8 +7265,8 @@
       "jockey_claim": null,
       "comment": "In touch with leaders, ridden and lost position 3f out, weakened 2f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 6
     }
    ]
@@ -7317,8 +7317,8 @@
      "jockey": "L Morris",
      "jockey_claim": 0,
      "trainer": "J Parr",
-     "odds": "6/1",
-     "odds_dec": 7.0,
+     "odds": "7/1",
+     "odds_dec": 8.0,
      "timeform_stars": 3,
      "commentary": "Won at Lingfield (turf) in May then second under penalty 10 days later, but then off 6 months and not seen to best effect on all-weather since. Could fare better granted more luck.",
      "history": {
@@ -7447,8 +7447,8 @@
      "jockey": "William Carver",
      "jockey_claim": 0,
      "trainer": "J A Osborne",
-     "odds": "4/1",
-     "odds_dec": 5.0,
+     "odds": "9/2",
+     "odds_dec": 5.5,
      "timeform_stars": 2,
      "commentary": "Last won at Sandown in August but shaped quite well down at this level when fourth of 12 at Lingfield 20 days ago. Cheekpieces back on so remains to be seen if backing that effort up.",
      "history": {
@@ -7577,8 +7577,8 @@
      "jockey": "Rowan Scott",
      "jockey_claim": 0,
      "trainer": "D M Simcock",
-     "odds": "9/2",
-     "odds_dec": 5.5,
+     "odds": "11/2",
+     "odds_dec": 6.5,
      "timeform_stars": 5,
      "commentary": "Won twice over C&D last winter and showed form when placed twice in November. Things didn't suit so well when fourth of 7 here 14 days ago and he's now back down to last winning mark so needs respect.",
      "history": {
@@ -7707,8 +7707,8 @@
      "jockey": "Billy Loughnane",
      "jockey_claim": 0,
      "trainer": "D Loughnane",
-     "odds": "8/1",
-     "odds_dec": 9.0,
+     "odds": "5/1",
+     "odds_dec": 6.0,
      "timeform_stars": 1,
      "commentary": "Came last of 7 in a handicap at Wolverhampton 14 days ago, continuing to fall in the weights without taking advantage. Dropped 5 lb and Billy Loughnane takes over but still needs a leap of faith to support.",
      "history": {
@@ -7825,8 +7825,8 @@
      "jockey": "Zoe Lewis",
      "jockey_claim": 7,
      "trainer": "T Faulkner",
-     "odds": "14/1",
-     "odds_dec": 15.0,
+     "odds": "10/3",
+     "odds_dec": 4.333,
      "timeform_stars": 3,
      "commentary": "Three-time winner over C&D and was second of 9 here in November, leaving the impression he had more to give. Failed to stay upped in trip when fourth of 6 here at the start of this month and shaped as though back in good form over C&D on Sunday, denied a clear run.",
      "history": {
@@ -7943,8 +7943,8 @@
      "jockey": "Conor Whiteley",
      "jockey_claim": 5,
      "trainer": "D O'Meara",
-     "odds": "12/1",
-     "odds_dec": 13.0,
+     "odds": "14/1",
+     "odds_dec": 15.0,
      "timeform_stars": 3,
      "commentary": "Second twice in October but last of 12 in a handicap here 21 days ago when wasn't seen to best effect (refitted with cheekpieces and raced wide). Cheekpieces removed and claimer back on board so could fare better.",
      "history": {
@@ -8077,8 +8077,8 @@
      "jockey": "H Crouch",
      "jockey_claim": 0,
      "trainer": "J Tate",
-     "odds": "3/1",
-     "odds_dec": 4.0,
+     "odds": "4/1",
+     "odds_dec": 5.0,
      "timeform_stars": 2,
      "commentary": "Fair juvenile for Karl Burke but disappointing both starts since joining this yard and now makes handicap debut with a fair bit to prove. Now tried in first-time hood and has raced freely so that could help.",
      "history": {
