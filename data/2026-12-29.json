@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2026-12-29",
  "date_long": "Tuesday 29 December 2026",
- "generated_at": "2026-12-29T20:32:20+00:00",
+ "generated_at": "2026-12-29T21:01:47+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Wolverhampton"
@@ -129,7 +129,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "4th"
   },
   {
    "race_id": 955493,
@@ -676,7 +676,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "5th"
   },
   {
    "race_id": 955498,
@@ -1336,7 +1336,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "3rd"
   },
   {
    "race_id": 955493,
@@ -7288,7 +7288,7 @@
    "non_runners": [
     "Lucky Luna"
    ],
-   "settled": false,
+   "settled": true,
    "top_score": 41,
    "top_horse": "King's Hand",
    "top_grade": "live",
@@ -7419,8 +7419,8 @@
       "jockey_claim": null,
       "comment": "Slowly away, took keen hold, held up in rear, ridden 2f out, some headway when not clear run entering final furlong, kept on same pace"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 1
     },
     {
@@ -7555,8 +7555,8 @@
       "jockey_claim": null,
       "comment": "Held up in midfield, ridden over 2f out, kept on final furlong, nearest finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 2
     },
     {
@@ -7685,8 +7685,8 @@
       "jockey_claim": null,
       "comment": "Slowly away, held up in rear, kept on final 110 yards, went fourth final strides, never on terms"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 3
     },
     {
@@ -7803,8 +7803,8 @@
       "jockey_claim": null,
       "comment": "Mid-division, switched right over 1f out, no impression, well held inside final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "7th",
+     "today_pos": 7,
      "rank": 4
     },
     {
@@ -7921,8 +7921,8 @@
       "jockey_claim": null,
       "comment": "Midfield, ridden over 2f, kept on well inside final furlong, never on terms to challenge"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 5
     },
     {
@@ -8051,8 +8051,8 @@
       "jockey_claim": null,
       "comment": "Mid-division, outpaced and lost place over 2f out, well beaten over 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 6
     },
     {
@@ -8179,8 +8179,8 @@
       "jockey_claim": null,
       "comment": "Prominent, took keen hold, steadied to chase leaders, ridden to chase winner 2f out, no extra final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 7
     }
    ]
