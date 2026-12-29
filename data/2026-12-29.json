@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2026-12-29",
  "date_long": "Tuesday 29 December 2026",
- "generated_at": "2026-12-29T17:31:40+00:00",
+ "generated_at": "2026-12-29T18:01:22+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Wolverhampton"
@@ -381,7 +381,7 @@
    "score": 28,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "9/2",
+   "odds": "9/1",
    "jockey": "H Crouch",
    "jockey_claim": 0,
    "trainer": "C G Cox",
@@ -1122,7 +1122,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "1st"
   },
   {
    "race_id": 955494,
@@ -1223,7 +1223,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "6th"
   },
   {
    "race_id": 955500,
@@ -2386,7 +2386,7 @@
    "verdict": "ALFA KELLENIC comes here much fresher than most after a light 2026 and can defy a 4 lb weights rise for a recent cosy C&D success. Atticum rates a big threat though on the back of a very good Lingfield second, while Tan Rapido appeals as the pick of the rest for minor honours.",
    "runners_total": 6,
    "non_runners": [],
-   "settled": false,
+   "settled": true,
    "top_score": 20,
    "top_horse": "Atticum",
    "top_grade": "radar",
@@ -2513,8 +2513,8 @@
       "jockey_claim": null,
       "comment": "Midfield, shaken up over 1f out, led inside final furlong, headed inside final 110yds, held post"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 1
     },
     {
@@ -2631,8 +2631,8 @@
       "jockey_claim": null,
       "comment": "In touch with leaders, ridden inside final furlong, repeatedly short of room inside final 110yds, kept on"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 2
     },
     {
@@ -2761,8 +2761,8 @@
       "jockey_claim": null,
       "comment": "Midfield, ridden over 1f out, headway between horses inside final furlong, led inside final 110yds, won going away"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 3
     },
     {
@@ -2877,8 +2877,8 @@
       "jockey_claim": null,
       "comment": "Went to post early, mid-division, pushed along over 2f out, no progress"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 4
     },
     {
@@ -3005,8 +3005,8 @@
       "jockey_claim": null,
       "comment": "Midfield, ridden and outpaced over 2f out, no response, weakened inside final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 5
     },
     {
@@ -3123,8 +3123,8 @@
       "jockey_claim": null,
       "comment": "Towards rear, pushed along 2f out, no response"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 6
     }
    ]
@@ -3171,8 +3171,8 @@
      "jockey": "H Crouch",
      "jockey_claim": 0,
      "trainer": "C G Cox",
-     "odds": "9/2",
-     "odds_dec": 5.5,
+     "odds": "9/1",
+     "odds_dec": 10.0,
      "timeform_stars": 4,
      "commentary": "Shaped well when third of 7 on nursery debut over 5f at Lingfield 22 days ago, slowly into stride and short of room 2f out but finished well. Can improve back up in trip with a cleaner run.",
      "history": {
@@ -3277,8 +3277,8 @@
      "jockey": "Marco Ghiani",
      "jockey_claim": 0,
      "trainer": "Jane Chapple-Hyam",
-     "odds": "14/1",
-     "odds_dec": 15.0,
+     "odds": "28/1",
+     "odds_dec": 29.0,
      "timeform_stars": 2,
      "commentary": "Showed promise when fourth at Nottingham in June but hasn't built on that, most recently fifth of 7 in a nursery at Lingfield over 5f 22 days ago. Back up in trip here but needs a lot more.",
      "history": {
@@ -3395,8 +3395,8 @@
      "jockey": "Finley Marsh",
      "jockey_claim": 0,
      "trainer": "G Harris",
-     "odds": "20/1",
-     "odds_dec": 21.0,
+     "odds": "50/1",
+     "odds_dec": 51.0,
      "timeform_stars": 2,
      "commentary": "Won at Lingfield in August and was consistent after for Harry Charlton. Not so good on debut for this yard when fourth of 12 in a handicap at Wolverhampton last time, but that came over 7f and now drops back to 6f, though draw isn't helpful.",
      "history": {
@@ -3531,8 +3531,8 @@
      "jockey": "Billy Loughnane",
      "jockey_claim": 0,
      "trainer": "G Boughey",
-     "odds": "9/4",
-     "odds_dec": 3.25,
+     "odds": "4/11",
+     "odds_dec": 1.364,
      "timeform_stars": 5,
      "commentary": "Stamina questioned over 7f at Kempton but found improvement when dropped to minimum trip on second start for current yard, winning a novice by 5 lengths here 3 days ago. Now makes nursery debut back up to 6f under a penalty but has the pedigree to go on improving.",
      "history": {
@@ -3667,8 +3667,8 @@
      "jockey": "Lewis Edmunds",
      "jockey_claim": 0,
      "trainer": "Lemos Souza",
-     "odds": "6/1",
-     "odds_dec": 7.0,
+     "odds": "5/1",
+     "odds_dec": 6.0,
      "timeform_stars": 3,
      "commentary": "Off the mark in a 6f handicap at Lingfield 35 days ago when dropped in grade and backed it up with second of 8 at Southwell this month, just bumping into an improver. Can be competitive again off this mark.",
      "history": {
@@ -3785,8 +3785,8 @@
      "jockey": "K T O'Neill",
      "jockey_claim": 0,
      "trainer": "S Dixon",
-     "odds": "10/1",
-     "odds_dec": 11.0,
+     "odds": "33/1",
+     "odds_dec": 34.0,
      "timeform_stars": 3,
      "commentary": "Second of 7 in a handicap at Wolverhampton 8 days ago over 5f, shaping as if needing further. Back up to 6f today, which should suit better and could unlock some progress.",
      "history": {
@@ -3909,8 +3909,8 @@
      "jockey": "S M Levey",
      "jockey_claim": 0,
      "trainer": "R Hannon",
-     "odds": "12/1",
-     "odds_dec": 13.0,
+     "odds": "66/1",
+     "odds_dec": 67.0,
      "timeform_stars": 1,
      "commentary": "Won ordinary nursery at Chepstow over 6f in July but was then off for 5 months before finishing last of 4 over 5f at Chelmsford 12 days ago. Possibly needed that run and is now back up to 6f but progress required.",
      "history": {
@@ -4039,8 +4039,8 @@
      "jockey": "L Morris",
      "jockey_claim": 0,
      "trainer": "Dylan Cunha",
-     "odds": "8/1",
-     "odds_dec": 9.0,
+     "odds": "17/2",
+     "odds_dec": 9.5,
      "timeform_stars": 2,
      "commentary": "Ran his best race when second of 9 over C&D in November but not so good when third of 6 at Lingfield 15 days ago. Place claims back at this venue and eased back slightly in grade.",
      "history": {
@@ -4169,8 +4169,8 @@
      "jockey": "George Bass",
      "jockey_claim": 0,
      "trainer": "J Channon",
-     "odds": "14/1",
-     "odds_dec": 15.0,
+     "odds": "40/1",
+     "odds_dec": 41.0,
      "timeform_stars": 2,
      "commentary": "Third of 9 over C&D in November but followed that with a poor effort over 5f and others are preferred.",
      "history": {
