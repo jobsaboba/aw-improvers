@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2026-12-30",
  "date_long": "Wednesday 30 December 2026",
- "generated_at": "2026-12-30T18:31:27+00:00",
+ "generated_at": "2026-12-30T19:01:21+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Newcastle"
@@ -36,7 +36,7 @@
    "score": 38,
    "grade": "live",
    "grade_label": "Live improver",
-   "odds": "20/1",
+   "odds": "28/1",
    "jockey": "Jason Hart",
    "jockey_claim": 0,
    "trainer": "Mrs R Carr",
@@ -149,7 +149,7 @@
    "score": 35,
    "grade": "live",
    "grade_label": "Live improver",
-   "odds": "11/2",
+   "odds": "5/1",
    "jockey": "Tom Kiely-Marshall",
    "jockey_claim": 3,
    "trainer": "Miss J A Camacho",
@@ -236,7 +236,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "2nd"
   },
   {
    "race_id": 955531,
@@ -1380,7 +1380,7 @@
    "score": 21,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "13/2",
+   "odds": "11/8",
    "jockey": "Billy Loughnane",
    "jockey_claim": 0,
    "trainer": "R Spencer",
@@ -1707,7 +1707,7 @@
    "score": 20,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "33/1",
+   "odds": "50/1",
    "jockey": "Kaiya Fraser",
    "jockey_claim": 0,
    "trainer": "Miss L A Perratt",
@@ -2034,7 +2034,7 @@
    "score": 18,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "4/1",
+   "odds": "12/1",
    "jockey": "William Pyle",
    "jockey_claim": 0,
    "trainer": "Miss L A Perratt",
@@ -8319,7 +8319,7 @@
    "verdict": "KEOGIE stepped up on his recent stable debut switched to a handicap when finding one too good over C&D in the month and with further progress on the cards, Geoffrey Harker's charge gets the nod to open his account. The obvious threat is Paroda Diva, who scraped home over C&D 4 weeks ago and is only 2 lb higher here. You Sexy Thing looks best of the rest.",
    "runners_total": 7,
    "non_runners": [],
-   "settled": false,
+   "settled": true,
    "top_score": 28,
    "top_horse": "Ephron",
    "top_grade": "radar",
@@ -8806,8 +8806,8 @@
       "jockey_claim": null,
       "comment": "Raced in rear, ridden over 2f out, kept on well inside final furlong, never nearer"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 4
     },
     {
@@ -8928,8 +8928,8 @@
       "jockey_claim": null,
       "comment": "Towards rear of midfield, outpaced over 3f out, ridden over 2f out, weakened over 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 5
     },
     {
@@ -9170,8 +9170,8 @@
       "jockey_claim": null,
       "comment": "Chased leaders, raced keenly, ridden 3f out, weakened and eased over 2f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "7th",
+     "today_pos": 7,
      "rank": 7
     }
    ]
@@ -9216,8 +9216,8 @@
      "jockey": "Jason Hart",
      "jockey_claim": 0,
      "trainer": "Mrs R Carr",
-     "odds": "20/1",
-     "odds_dec": 21.0,
+     "odds": "28/1",
+     "odds_dec": 29.0,
      "timeform_stars": 4,
      "commentary": "Secured a trio of sprint wins in 2025 for Ian McInnes, the latest over 5f here in October. Stepped forward from his recent stable debut when fifth of 7 at Southwell 2 weeks ago, despite meeting trouble, and he's now back below his last winning mark. Interesting back up in trip.",
      "history": {
@@ -9350,8 +9350,8 @@
      "jockey": "Tom Kiely-Marshall",
      "jockey_claim": 3,
      "trainer": "Miss J A Camacho",
-     "odds": "11/2",
-     "odds_dec": 6.5,
+     "odds": "5/1",
+     "odds_dec": 6.0,
      "timeform_stars": 3,
      "commentary": "Has returned to form over this C&D on his last 3 outings, overcoming a slow start to get back to winning ways on his first run this month. Ran at least as well when head second of 7 to Generous Rascal 12 days ago, clear of the rest.",
      "history": {
@@ -9446,8 +9446,8 @@
       "jockey_claim": null,
       "comment": "Mounted in chute, went to post early, tracked leaders, pushed along 2f out, went second 1f out, pressed leader inside final furlong, stayed on and just denied towards finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 2
     },
     {
@@ -9468,8 +9468,8 @@
      "jockey": "Billy Loughnane",
      "jockey_claim": 0,
      "trainer": "R Spencer",
-     "odds": "13/2",
-     "odds_dec": 7.5,
+     "odds": "11/8",
+     "odds_dec": 2.375,
      "timeform_stars": 5,
      "commentary": "With the cheekpieces left off, ran his best race when only just edged out in 10-runner contest at Kempton (7f) early this month. Major player with the Champion Jockey now on board for the first time.",
      "history": {
@@ -9586,8 +9586,8 @@
      "jockey": "Kaiya Fraser",
      "jockey_claim": 0,
      "trainer": "Miss L A Perratt",
-     "odds": "33/1",
-     "odds_dec": 34.0,
+     "odds": "50/1",
+     "odds_dec": 51.0,
      "timeform_stars": 2,
      "commentary": "Not the easiest to catch right, following success at Southwell in March with a lesser run over this C&D 2 days later. Failed to come on for his recent run when well held here early this month, not for the first time having been very slowly away.",
      "history": {
@@ -9720,8 +9720,8 @@
      "jockey": "William Pyle",
      "jockey_claim": 0,
      "trainer": "Miss L A Perratt",
-     "odds": "4/1",
-     "odds_dec": 5.0,
+     "odds": "12/1",
+     "odds_dec": 13.0,
      "timeform_stars": 3,
      "commentary": "Is thriving at present, completing a hat-trick over 5f here when getting up late in 9-runner contest 18 days ago. Has a tendency to start slowly but he's not dismissed lightly in his current mood.",
      "history": {
@@ -9856,8 +9856,8 @@
      "jockey": "L Morris",
      "jockey_claim": 0,
      "trainer": "Dylan Cunha",
-     "odds": "3/1",
-     "odds_dec": 4.0,
+     "odds": "5/1",
+     "odds_dec": 6.0,
      "timeform_stars": 4,
      "commentary": "Without the headgear, justified support when capitalising on a falling mark at Kempton in November. Showed a good attitude when following up in 7-runner event over this C&D 12 days ago, scoring by a head from Mythical Phoenix, and he's respected in his hat-trick bid.",
      "history": {
@@ -9996,8 +9996,8 @@
      "jockey": "J P Sullivan",
      "jockey_claim": 0,
      "trainer": "Mrs R Carr",
-     "odds": "8/1",
-     "odds_dec": 9.0,
+     "odds": "12/1",
+     "odds_dec": 13.0,
      "timeform_stars": 3,
      "commentary": "Three-time C&D winner who tasted success 5 times in 2025. Hasn't added to his tally so far this year but was in good heart when last seen, beaten only a length when fourth of 11 back here in October. Visor back on.",
      "history": {
@@ -10124,8 +10124,8 @@
      "jockey": "C Horgan",
      "jockey_claim": 5,
      "trainer": "L Bailey",
-     "odds": "20/1",
-     "odds_dec": 21.0,
+     "odds": "50/1",
+     "odds_dec": 51.0,
      "timeform_stars": 2,
      "commentary": "Both wins over this C&D, suited by the drop back in trip when gaining a first success for present stable in October. He hasn't kicked on from that effort in 3 subsequent outings, though, running poorly at Southwell 19 days ago.",
      "history": {
@@ -10232,8 +10232,8 @@
       "jockey_claim": null,
       "comment": "Prominent, pushed along 2f out, soon dropped away"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 8
     },
     {
@@ -10258,8 +10258,8 @@
      "jockey": "Dylan Hogan",
      "jockey_claim": 0,
      "trainer": "Andi Brown",
-     "odds": "12/1",
-     "odds_dec": 13.0,
+     "odds": "8/1",
+     "odds_dec": 9.0,
      "timeform_stars": 3,
      "commentary": "Regular hold-up performer who made it 2 from 2 over this C&D when keeping on well for success in November. Lost his unbeaten record here when 2 lengths fifth of 9 to Mythical Phoenix 25 days ago, though wasn't suited by the muddling pace.",
      "history": {
@@ -10376,8 +10376,8 @@
      "jockey": "Joanna Mason",
      "jockey_claim": 0,
      "trainer": "L Bailey",
-     "odds": "14/1",
-     "odds_dec": 15.0,
+     "odds": "33/1",
+     "odds_dec": 34.0,
      "timeform_stars": 2,
      "commentary": "Having dropped below his last winning mark, ran of this year's better races when third at Wolverhampton in August. However, he failed to repeat that effort at Southwell and he's been off 4 months since (has tended to need the run after similar absences previously).",
      "history": {
@@ -10500,8 +10500,8 @@
      "jockey": "T Eaves",
      "jockey_claim": 0,
      "trainer": "I Furtado",
-     "odds": "20/1",
-     "odds_dec": 21.0,
+     "odds": "28/1",
+     "odds_dec": 29.0,
      "timeform_stars": 2,
      "commentary": "Regular slow starter but went very close to getting back to winning ways at Southwell in November. However, she wasn't able to get involved over the same C&D 6 weeks ago and comes with risks attached as she makes first run for yard after leaving Gemma Tutty.",
      "history": {
@@ -10624,8 +10624,8 @@
      "jockey": "A Mullen",
      "jockey_claim": 0,
      "trainer": "B Haslam",
-     "odds": "33/1",
-     "odds_dec": 34.0,
+     "odds": "40/1",
+     "odds_dec": 41.0,
      "timeform_stars": 2,
      "commentary": "Enjoyed a most productive 2025/26 all-weather campaign, winning 9 times including over this C&D on 7 occasions. However, he's struggled for form since, again finishing down the field here on his latest outing 5 weeks ago.",
      "history": {
@@ -10726,8 +10726,8 @@
       "jockey_claim": null,
       "comment": "Pressed leaders, pushed along and weakened over 2f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 12
     },
     {
@@ -10752,8 +10752,8 @@
      "jockey": "Cieren Fallon",
      "jockey_claim": 0,
      "trainer": "Dylan Cunha",
-     "odds": "14/1",
-     "odds_dec": 15.0,
+     "odds": "15/2",
+     "odds_dec": 8.5,
      "timeform_stars": 2,
      "commentary": "Made it 3 wins from his first 5 starts for current yard when scoring at Southwell in October. Unlucky also not to win here under a penalty but has found his run of good form coming to a halt the last twice, shaping as if amiss at Southwell 2 weeks ago. Tongue strap back on.",
      "history": {
@@ -10860,8 +10860,8 @@
       "jockey_claim": null,
       "comment": "Midfield, ridden and outpaced 3f out, soon lost position, weakened over 1f out, eased inside final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 13
     }
    ]
