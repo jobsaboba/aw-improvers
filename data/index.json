@@ -1,8 +1,17 @@
 {
  "app": "aw-improvers",
- "generated_at": "2026-12-29T16:02:24+00:00",
- "latest": "2026-12-29",
+ "generated_at": "2026-12-30T07:20:12+00:00",
+ "latest": "2026-12-30",
  "days": [
+  {
+   "date": "2026-12-30",
+   "meetings": [
+    "Newcastle"
+   ],
+   "races": 8,
+   "runners": 82,
+   "flagged": 20
+  },
   {
    "date": "2026-12-29",
    "meetings": [
