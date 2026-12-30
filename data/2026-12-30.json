@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2026-12-30",
  "date_long": "Wednesday 30 December 2026",
- "generated_at": "2026-12-30T19:31:37+00:00",
+ "generated_at": "2026-12-30T20:01:19+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Newcastle"
@@ -1913,7 +1913,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "5th"
   },
   {
    "race_id": 955534,
@@ -2245,7 +2245,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "11th"
   }
  ],
  "races": [
@@ -10881,7 +10881,7 @@
    "verdict": "An ultra-competitive finale which can go the way of LORD ABAMA, who notched his fourth C&D success last month and Michael Dods' 7-y-o remains on a workable mark. Billy Loughnane is back in the plate, and he can get the better of Aspire To Glory, who found only a 3-y-o improver too strong at Wolverhampton recently. Teddy Shaw and Drish Samphire are a couple of others making each-way appeal.",
    "runners_total": 14,
    "non_runners": [],
-   "settled": false,
+   "settled": true,
    "top_score": 28,
    "top_horse": "Aspire To Glory",
    "top_grade": "radar",
@@ -11150,8 +11150,8 @@
       "jockey_claim": null,
       "comment": "Bumped start, towards rear, pushed along over 3f out, stayed on from over 1f out, went second towards finish, no impression on winner"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 2
     },
     {
@@ -11273,8 +11273,8 @@
       "jockey_claim": null,
       "comment": "Chased leaders, pushed along over 1f out, not pace to challenge"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "11th",
+     "today_pos": 11,
      "rank": 3
     },
     {
@@ -11671,8 +11671,8 @@
       "jockey_claim": null,
       "comment": "Held up towards rear, some headway inside final furlong, never dangerous"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "13th",
+     "today_pos": 13,
      "rank": 6
     },
     {
@@ -11799,8 +11799,8 @@
       "jockey_claim": null,
       "comment": "In rear throughout"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "12th",
+     "today_pos": 12,
      "rank": 7
     },
     {
@@ -11921,8 +11921,8 @@
       "jockey_claim": null,
       "comment": "Chased leaders, ridden over 2f out, outpaced over 1f out, kept on final 75 yards"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "10th",
+     "today_pos": 10,
      "rank": 8
     },
     {
@@ -12179,8 +12179,8 @@
       "jockey_claim": null,
       "comment": "Close up with leaders, shaken up over 2f out, weakened over 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "9th",
+     "today_pos": 9,
      "rank": 10
     },
     {
@@ -12291,8 +12291,8 @@
       "jockey_claim": null,
       "comment": "Midfield, ridden over 2f out, no telling impression"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "8th",
+     "today_pos": 8,
      "rank": 11
     },
     {
@@ -12415,8 +12415,8 @@
       "jockey_claim": null,
       "comment": "Wore hood to post, midfield, ridden over 2f out, soon weakened"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "14th",
+     "today_pos": 14,
      "rank": 12
     },
     {
@@ -12537,8 +12537,8 @@
       "jockey_claim": null,
       "comment": "Mid-division, pushed along 2f out, no progress"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 13
     },
     {
@@ -12649,8 +12649,8 @@
       "jockey_claim": null,
       "comment": "Half reared start, held up towards rear, never involved"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "7th",
+     "today_pos": 7,
      "rank": 14
     }
    ]
