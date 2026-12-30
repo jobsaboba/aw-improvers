@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2026-12-30",
  "date_long": "Wednesday 30 December 2026",
- "generated_at": "2026-12-30T16:01:19+00:00",
+ "generated_at": "2026-12-30T17:01:26+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Newcastle"
@@ -589,7 +589,7 @@
    "score": 28,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "11/4",
+   "odds": "9/1",
    "jockey": "Mark Winn",
    "jockey_claim": 0,
    "trainer": "D O'Meara",
@@ -1148,7 +1148,7 @@
    "score": 22,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "7/2",
+   "odds": "12/1",
    "jockey": "Tyler Heard",
    "jockey_claim": 0,
    "trainer": "J Mackie",
@@ -1261,7 +1261,7 @@
    "score": 21,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "7/1",
+   "odds": "28/1",
    "jockey": "J P Sullivan",
    "jockey_claim": 0,
    "trainer": "Mrs R Carr",
@@ -4143,8 +4143,8 @@
      "jockey": "Mark Winn",
      "jockey_claim": 0,
      "trainer": "D O'Meara",
-     "odds": "11/4",
-     "odds_dec": 3.75,
+     "odds": "9/1",
+     "odds_dec": 10.0,
      "timeform_stars": 4,
      "commentary": "Won 4 times over C&D last winter and has started the current one in similarly good fashion, scoring twice over C&D this month. Up another 4 lb but has to be respected in his current mood.",
      "history": {
@@ -4279,8 +4279,8 @@
      "jockey": "Tyler Heard",
      "jockey_claim": 0,
      "trainer": "J Mackie",
-     "odds": "7/2",
-     "odds_dec": 4.5,
+     "odds": "12/1",
+     "odds_dec": 13.0,
      "timeform_stars": 4,
      "commentary": "Been kept busy after back-to-back Southwell wins in February, resuming winning ways back at Southwell (7f) 12 days ago. Retains handicapping scope off 3 lb higher.",
      "history": {
@@ -4409,8 +4409,8 @@
      "jockey": "J P Sullivan",
      "jockey_claim": 0,
      "trainer": "Mrs R Carr",
-     "odds": "7/1",
-     "odds_dec": 8.0,
+     "odds": "28/1",
+     "odds_dec": 29.0,
      "timeform_stars": 3,
      "commentary": "Showed promise on this surface for the Kubler stable in 2025, including a C&D novice win. A 12-month absence ahead of his handicap debut for a new yard (same owners) suggests he's had a few issues but he's very much unexposed.",
      "history": {
@@ -4549,8 +4549,8 @@
      "jockey": "Billy Loughnane",
      "jockey_claim": 0,
      "trainer": "R Spencer",
-     "odds": "11/2",
-     "odds_dec": 6.5,
+     "odds": "1/1",
+     "odds_dec": 2.0,
      "timeform_stars": 4,
      "commentary": "Enthusiastic sort who was well suited by the return to all-weather when second of 13 over C&D in October. Not in quite the same form back on turf at Newmarket 10 days later but respected back on tapeta with Billy Loughnane doing the steering.",
      "history": {
@@ -4663,8 +4663,8 @@
       "jockey_claim": null,
       "comment": "Raced near side, in touch with leaders, good headway to lead over 1f out, headed 1f out, ridden inside final furlong, weakened final 110yds"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 4
     },
     {
@@ -4685,8 +4685,8 @@
      "jockey": "Aiden Brookes",
      "jockey_claim": 0,
      "trainer": "I Jardine",
-     "odds": "12/1",
-     "odds_dec": 13.0,
+     "odds": "50/1",
+     "odds_dec": 51.0,
      "timeform_stars": 3,
      "commentary": "C&D winner. 18/1, respectable 3¼ lengths fifth of 10 to Flowstate over C&D 18 days ago, although he did find less than looked likely.",
      "history": {
@@ -4819,8 +4819,8 @@
      "jockey": "Jason Hart",
      "jockey_claim": 0,
      "trainer": "C Johnston",
-     "odds": "10/1",
-     "odds_dec": 11.0,
+     "odds": "8/1",
+     "odds_dec": 9.0,
      "timeform_stars": 3,
      "commentary": "Gradually eased in the weights over the summer and, equipped with a visor, made all in fine style in 1m Southwell handicap in November. Hasn't reproduced that level in 2 outings since and remains 8 lb above that winning mark. First-time blinkers replace the visor now.",
      "history": {
@@ -4927,8 +4927,8 @@
       "jockey_claim": null,
       "comment": "Tracked clear leader, closed over 2f out, ridden and no extra 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 6
     },
     {
@@ -4949,8 +4949,8 @@
      "jockey": "A Mullen",
      "jockey_claim": 0,
      "trainer": "I Jardine",
-     "odds": "20/1",
-     "odds_dec": 21.0,
+     "odds": "100/1",
+     "odds_dec": 101.0,
      "timeform_stars": 2,
      "commentary": "Placed a few times for Michael O'Callaghan in Ireland but below par on C&D yard debut 4 weeks ago, weakening when hampered.",
      "history": {
@@ -5061,8 +5061,8 @@
      "jockey": "Billy Garritty",
      "jockey_claim": 0,
      "trainer": "M & D Easterby",
-     "odds": "20/1",
-     "odds_dec": 21.0,
+     "odds": "28/1",
+     "odds_dec": 29.0,
      "timeform_stars": 2,
      "commentary": "C&D winner. Blinkered first time, last of 6 in handicap (12/1) at Ffos Las (7.4f, soft) in June. Sold out of Archie Watson's yard for 11,000 gns the following month. Better should guide for new yard after break.",
      "history": {
@@ -5191,8 +5191,8 @@
      "jockey": "Rhys Elliott",
      "jockey_claim": 3,
      "trainer": "M Dods",
-     "odds": "33/1",
-     "odds_dec": 34.0,
+     "odds": "100/1",
+     "odds_dec": 101.0,
      "timeform_stars": 2,
      "commentary": "C&D winner but absent since finishing seventh over C&D in March 2025. A watching brief has to be the call.",
      "history": {
@@ -5293,8 +5293,8 @@
       "jockey_claim": null,
       "comment": "Held up off the pace in last pair, never involved"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 9
     },
     {
@@ -5319,8 +5319,8 @@
      "jockey": "Lewis Edmunds",
      "jockey_claim": 0,
      "trainer": "Jessica Macey",
-     "odds": "25/1",
-     "odds_dec": 26.0,
+     "odds": "18/1",
+     "odds_dec": 19.0,
      "timeform_stars": 2,
      "commentary": "Dual all-weather winner who resumed winning ways in first-time cheekpieces at Yarmouth (7f) in April. Performed with credit on final 3 starts for James Fanshawe and this is easier than the Kempton Class 4 he tackled on last month's yard debut.",
      "history": {
@@ -5441,8 +5441,8 @@
      "jockey": "Shane Gray",
      "jockey_claim": 0,
      "trainer": "G A Harker",
-     "odds": "16/1",
-     "odds_dec": 17.0,
+     "odds": "11/2",
+     "odds_dec": 6.5,
      "timeform_stars": 5,
      "commentary": "Down in the weights and back in form upon fitting of blinkers in recent weeks, finishing well from a hopeless position as the race panned out over 6f here last time. Back up to 7f and this is a drop in class, so lots to like.",
      "history": {
@@ -5549,8 +5549,8 @@
       "jockey_claim": null,
       "comment": "Mid-division, waiting for gap 2f out, pushed along 1f out and ran on, never threatened"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 11
     },
     {
@@ -5571,8 +5571,8 @@
      "jockey": "K Stott",
      "jockey_claim": 0,
      "trainer": "K A Ryan",
-     "odds": "10/1",
-     "odds_dec": 11.0,
+     "odds": "5/1",
+     "odds_dec": 6.0,
      "timeform_stars": 3,
      "commentary": "Front runner who gained a fifth C&D success of 2026 when seeing off 10 rivals in September. Only ninth of 13 here last time but that outing might have been needed after 10 weeks off. He's not the type to stay down for long.",
      "history": {
