@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2026-12-30",
  "date_long": "Wednesday 30 December 2026",
- "generated_at": "2026-12-30T17:31:30+00:00",
+ "generated_at": "2026-12-30T18:01:18+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Newcastle"
@@ -363,7 +363,7 @@
    "score": 31,
    "grade": "live",
    "grade_label": "Live improver",
-   "odds": "14/1",
+   "odds": "18/1",
    "jockey": "T Eaves",
    "jockey_claim": 0,
    "trainer": "Mrs R Carr",
@@ -7022,8 +7022,8 @@
      "jockey": "T Eaves",
      "jockey_claim": 0,
      "trainer": "Mrs R Carr",
-     "odds": "14/1",
-     "odds_dec": 15.0,
+     "odds": "18/1",
+     "odds_dec": 19.0,
      "timeform_stars": 2,
      "commentary": "Went the wrong way for Ivan Furtado earlier in the year and has made little impact in a couple of starts for new connections in recent weeks. Handicapper continues to ease his grip.",
      "history": {
@@ -7152,8 +7152,8 @@
      "jockey": "Cam Hardie",
      "jockey_claim": 0,
      "trainer": "D W Whillans",
-     "odds": "13/2",
-     "odds_dec": 7.5,
+     "odds": "16/1",
+     "odds_dec": 17.0,
      "timeform_stars": 3,
      "commentary": "5-time C&D winner, though winless in 12 starts since February. Did no better than of late from his basement mark in first-time cheekpieces here 12 days ago but shouldn't be written off just yet given his 10 wins for these connections have come between January and early- April.",
      "history": {
@@ -7260,8 +7260,8 @@
       "jockey_claim": null,
       "comment": "Led, pushed along over 2f out, headed well over 1f out, faded"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 2
     },
     {
@@ -7286,8 +7286,8 @@
      "jockey": "Tom Kiely-Marshall",
      "jockey_claim": 3,
      "trainer": "Miss J A Camacho",
-     "odds": "12/1",
-     "odds_dec": 13.0,
+     "odds": "22/1",
+     "odds_dec": 23.0,
      "timeform_stars": 2,
      "commentary": "Remains with just the one career victory back in 2022 and has generally struggled this year despite her easing mark.",
      "history": {
@@ -7420,8 +7420,8 @@
      "jockey": "K Stott",
      "jockey_claim": 0,
      "trainer": "H Palmer",
-     "odds": "5/1",
-     "odds_dec": 6.0,
+     "odds": "6/4",
+     "odds_dec": 2.5,
      "timeform_stars": 3,
      "commentary": "Dundalk maiden winner in February but hasn't really threatened to add to that in handicaps since. Worth a second look on first outing after leaving P. J. McKenna in another change of headgear.",
      "history": {
@@ -7546,8 +7546,8 @@
      "jockey": "Elle-May Croot",
      "jockey_claim": 5,
      "trainer": "I Furtado",
-     "odds": "7/1",
-     "odds_dec": 8.0,
+     "odds": "25/1",
+     "odds_dec": 26.0,
      "timeform_stars": 3,
      "commentary": "Hasn't won for a long time and again failed to make an impact after 5 months off at Wolverhampton (5f) recently. No doubt he's lurking on a dangerous mark but needs to show more back up in trip.",
      "history": {
@@ -7642,8 +7642,8 @@
       "jockey_claim": null,
       "comment": "Slowly into stride, in rear, kept on final furlong, no impression on leaders"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 5
     },
     {
@@ -7668,8 +7668,8 @@
      "jockey": "Billy Loughnane",
      "jockey_claim": 0,
      "trainer": "P Morris",
-     "odds": "7/2",
-     "odds_dec": 4.5,
+     "odds": "6/4",
+     "odds_dec": 2.5,
      "timeform_stars": 5,
      "commentary": "Rarely runs away from this venue and stopped the slide when runner-up over C&D early this month. Raced too freely when fourth of 9 here (1m) 18 days ago but remains on a handy mark. Booking of Loughnane signals intent.",
      "history": {
@@ -7782,8 +7782,8 @@
       "jockey_claim": null,
       "comment": "Led, pushed along well over 1f out, headed over 1f out and one pace"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 6
     },
     {
@@ -7804,8 +7804,8 @@
      "jockey": "Rhys Elliott",
      "jockey_claim": 3,
      "trainer": "M Dods",
-     "odds": "20/1",
-     "odds_dec": 21.0,
+     "odds": "125/1",
+     "odds_dec": 126.0,
      "timeform_stars": 2,
      "commentary": "3-time winner at this track but most recent success was back in May 2024 and his efforts when last seen earlier in the year left plenty to be desired.",
      "history": {
@@ -7938,8 +7938,8 @@
      "jockey": "Conor Whiteley",
      "jockey_claim": 5,
      "trainer": "B Smart",
-     "odds": "12/1",
-     "odds_dec": 13.0,
+     "odds": "16/1",
+     "odds_dec": 17.0,
      "timeform_stars": 2,
      "commentary": "Won 6f Carlisle novice in summer 2025, leaving Kevin Ryan after final outing that year. Hasn't offered much in 4 starts this year so best to look elsewhere despite her slipping mark. First-time cheekpieces go on.",
      "history": {
@@ -8060,8 +8060,8 @@
      "jockey": "Cieren Fallon",
      "jockey_claim": 0,
      "trainer": "C Johnston",
-     "odds": "6/1",
-     "odds_dec": 7.0,
+     "odds": "12/1",
+     "odds_dec": 13.0,
      "timeform_stars": 4,
      "commentary": "Successful twice during a busy 2026 and he returned to form from a further-reduced mark when second at Lingfield (7f) in November. Not seen to best effect at Wolverhampton next time but ran poorly at Kempton since. Considered from a career-low mark in a reapplied visor.",
      "history": {
@@ -8196,8 +8196,8 @@
      "jockey": "L Morris",
      "jockey_claim": 0,
      "trainer": "L Bailey",
-     "odds": "11/2",
-     "odds_dec": 6.5,
+     "odds": "14/1",
+     "odds_dec": 15.0,
      "timeform_stars": 3,
      "commentary": "Just the one win to his name and back to form off sliding mark when 2½-length third here (6f) earlier in the month. However, he added to a patchy record 11 days ago so needs to bounce back quickly returned to 7f.",
      "history": {
@@ -8298,8 +8298,8 @@
       "jockey_claim": null,
       "comment": "In rear, pushed along 2f out, never in contention"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 10
     }
    ]
