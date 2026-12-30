@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2026-12-30",
  "date_long": "Wednesday 30 December 2026",
- "generated_at": "2026-12-30T18:01:18+00:00",
+ "generated_at": "2026-12-30T18:31:27+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Newcastle"
@@ -456,7 +456,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "6th"
   },
   {
    "race_id": 955534,
@@ -708,7 +708,7 @@
    "score": 28,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "9/2",
+   "odds": "10/3",
    "jockey": "Conor Whiteley",
    "jockey_claim": 5,
    "trainer": "G Tutty",
@@ -789,7 +789,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "1st"
   },
   {
    "race_id": 956083,
@@ -1600,7 +1600,7 @@
    "score": 20,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "13/8",
+   "odds": "8/1",
    "jockey": "Shane Gray",
    "jockey_claim": 0,
    "trainer": "P Neville",
@@ -1693,7 +1693,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "3rd"
   },
   {
    "race_id": 955537,
@@ -6997,7 +6997,7 @@
    "verdict": "TASEVER signalled he looked ready to strike when finding one too strong on his penultimate start and having been too free over 1m since, Patrick Morris' 6-y-o gets the nod with the booking of champion jockey Billy Loughnane only strengthening his claims. Sanditon lurks on a career-low mark so he can give the selection most to think about, with Pallas Lord rounding off the shortlist.",
    "runners_total": 10,
    "non_runners": [],
-   "settled": false,
+   "settled": true,
    "top_score": 31,
    "top_horse": "Electric Avenue",
    "top_grade": "live",
@@ -7124,8 +7124,8 @@
       "jockey_claim": null,
       "comment": "Led, ridden when pressed 2f out, headed and soon beaten when short of room over 1f out, not recover"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 1
     },
     {
@@ -7394,8 +7394,8 @@
       "jockey_claim": null,
       "comment": "Raced in touch with leaders, ridden over 2f out, weakened over 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 3
     },
     {
@@ -7520,8 +7520,8 @@
       "jockey_claim": null,
       "comment": "Rear of mid division, progress into mid division over 2f out, ridden to go 4th over 1f out, soon no extra and weakened from over 150 yards out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "7th",
+     "today_pos": 7,
      "rank": 4
     },
     {
@@ -7912,8 +7912,8 @@
       "jockey_claim": null,
       "comment": "Soon led, headed after 2f, soon dropped to midfield, outpaced from over 2f out, weakened over 1f out, tailed off final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "10th",
+     "today_pos": 10,
      "rank": 7
     },
     {
@@ -8034,8 +8034,8 @@
       "jockey_claim": null,
       "comment": "Raced near side in rear throughout"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "9th",
+     "today_pos": 9,
      "rank": 8
     },
     {
@@ -8168,8 +8168,8 @@
       "jockey_claim": null,
       "comment": "Towards rear, headway over 1f out, no impression final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "8th",
+     "today_pos": 8,
      "rank": 9
     },
     {
@@ -8344,8 +8344,8 @@
      "jockey": "Conor Whiteley",
      "jockey_claim": 5,
      "trainer": "G Tutty",
-     "odds": "9/2",
-     "odds_dec": 5.5,
+     "odds": "10/3",
+     "odds_dec": 4.333,
      "timeform_stars": 3,
      "commentary": "Doubled his career tally at Hamilton (1m) in August. Matched previous best after 10 weeks off when fifth in a C&D handicap last month but unable to build on that when fourth of 6 since. Probably needs further respite from the assessor.",
      "history": {
@@ -8434,8 +8434,8 @@
       "jockey_claim": null,
       "comment": "Prominent, ridden over 2f out, not clear run over 1f out, weakened towards finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 1
     },
     {
@@ -8460,8 +8460,8 @@
      "jockey": "Shane Gray",
      "jockey_claim": 0,
      "trainer": "P Neville",
-     "odds": "13/8",
-     "odds_dec": 2.625,
+     "odds": "8/1",
+     "odds_dec": 9.0,
      "timeform_stars": 4,
      "commentary": "Off the mark for current connections at Haydock in May and produced a career-best effort in reapplied cheekpieces to resume winning ways back from 11 weeks off in 10-runner handicap over C&D earlier in the month. Should remain competitive from 2 lb higher.",
      "history": {
@@ -8562,8 +8562,8 @@
       "jockey_claim": null,
       "comment": "Prominent, led 2f out, headed over 1f out, held on well when hard pressed towards finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 2
     },
     {
@@ -8588,8 +8588,8 @@
      "jockey": "Billy Loughnane",
      "jockey_claim": 0,
      "trainer": "R Spencer",
-     "odds": "7/1",
-     "odds_dec": 8.0,
+     "odds": "6/5",
+     "odds_dec": 2.2,
      "timeform_stars": 3,
      "commentary": "Sole success came at Sandown in August 2025 but has largely performed well in this campaign, including when fifth of 18 at Doncaster (1¼m, heavy) in October. Probably found race coming too soon a week later and now makes all-weather debut. First-time visor on.",
      "history": {
@@ -8690,8 +8690,8 @@
       "jockey_claim": null,
       "comment": "Wore hood to post, prominent, ridden over 3f out, weakened over 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 3
     },
     {
@@ -8716,8 +8716,8 @@
      "jockey": "D Nolan",
      "jockey_claim": 0,
      "trainer": "G A Harker",
-     "odds": "10/3",
-     "odds_dec": 4.333,
+     "odds": "7/2",
+     "odds_dec": 4.5,
      "timeform_stars": 5,
      "commentary": "Fairly useful maiden in Ireland for Noel Meade. Stepped up on his recent stable debut with a first-time hood applied when a staying-on second of 6 on handicap debut over C&D earlier in the month. Remains with handicapping scope back down in trip.",
      "history": {
@@ -8828,8 +8828,8 @@
      "jockey": "Jason Hart",
      "jockey_claim": 0,
      "trainer": "J Candlish",
-     "odds": "10/1",
-     "odds_dec": 11.0,
+     "odds": "28/1",
+     "odds_dec": 29.0,
      "timeform_stars": 2,
      "commentary": "Only minor promise in 2 outings for Charlie Johnston in the spring and showed little on first start for new connections when eighth of 9 in novice at Wolverhampton (7f) 11 weeks ago. Needs to show more now handicapping (gelded since last seen).",
      "history": {
@@ -8950,8 +8950,8 @@
      "jockey": "Cara Tuke",
      "jockey_claim": 7,
      "trainer": "I Jardine",
-     "odds": "14/1",
-     "odds_dec": 15.0,
+     "odds": "16/1",
+     "odds_dec": 17.0,
      "timeform_stars": 3,
      "commentary": "Largely consistent sort this season for the Kublers. Made a low-key start for this yard over 7f here last month and was too keen over C&D 12 days ago. Shouldn't be too long in finding her feet.",
      "history": {
@@ -9058,8 +9058,8 @@
       "jockey_claim": null,
       "comment": "Mid-division, weakened over 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 6
     },
     {
@@ -9080,8 +9080,8 @@
      "jockey": "A Mullen",
      "jockey_claim": 0,
      "trainer": "I Jardine",
-     "odds": "14/1",
-     "odds_dec": 15.0,
+     "odds": "28/1",
+     "odds_dec": 29.0,
      "timeform_stars": 2,
      "commentary": "Consistent without proving able to break his duck in maidens/minor events for Kevin Ryan during first half of this year. Changed hands (32,000 gns) after and ran too badly to be true in first-time cheekpieces (discarded) when last of 14 over 7f here just under 6 weeks ago. Best watched for now.",
      "history": {
