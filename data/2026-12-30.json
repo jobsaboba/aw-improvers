@@ -2,14 +2,14 @@
  "app": "aw-improvers",
  "date": "2026-12-30",
  "date_long": "Wednesday 30 December 2026",
- "generated_at": "2026-12-30T07:20:11+00:00",
+ "generated_at": "2026-12-30T15:31:23+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Newcastle"
  ],
  "counts": {
   "races": 8,
-  "runners": 82,
+  "runners": 81,
   "flagged": 20,
   "live_plus": 4,
   "races_flagged": 8,
@@ -19,7 +19,7 @@
   "by_grade": {
    "live": 4,
    "radar": 16,
-   "thin": 53,
+   "thin": 52,
    "watch": 9
   }
  },
@@ -922,7 +922,7 @@
    "score": 26,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "5/2",
+   "odds": "5/1",
    "jockey": "Billy Garritty",
    "jockey_claim": 0,
    "trainer": "L Bailey",
@@ -1021,7 +1021,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "6th"
   },
   {
    "race_id": 955534,
@@ -2262,9 +2262,11 @@
    "going": "Standard",
    "surface": "ALLWEATHER",
    "verdict": "TITAINIUM has done his recent racing over 1m but has form over this far and gets the nod having dipped to a mark in the 50s for the first time. Jujubella has a solid C&D record and is second choice ahead of Clansman, who also knows where the winning post is over C&D.",
-   "runners_total": 7,
-   "non_runners": [],
-   "settled": false,
+   "runners_total": 6,
+   "non_runners": [
+    "High Point"
+   ],
+   "settled": true,
    "top_score": 26,
    "top_horse": "Clansman",
    "top_grade": "radar",
@@ -2289,8 +2291,8 @@
      "jockey": "Billy Garritty",
      "jockey_claim": 0,
      "trainer": "L Bailey",
-     "odds": "5/2",
-     "odds_dec": 3.5,
+     "odds": "5/1",
+     "odds_dec": 6.0,
      "timeform_stars": 4,
      "commentary": "C&D winner in March. Went in again at Southwell in April. 14/1, creditable second of 10 in handicap at this course (2m) 26 days ago. Back down in trip.",
      "history": {
@@ -2397,8 +2399,8 @@
       "jockey_claim": null,
       "comment": "Wore hood to post, towards rear, switched left for running room and ridden over 1f out, kept on and took second inside final furlong, always held by winner"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 1
     },
     {
@@ -2423,8 +2425,8 @@
      "jockey": "Shane Gray",
      "jockey_claim": 0,
      "trainer": "Lizzie Quinlan",
-     "odds": "2/1",
-     "odds_dec": 3.0,
+     "odds": "9/2",
+     "odds_dec": 5.5,
      "timeform_stars": 3,
      "commentary": "Confirmed more positive signs for new yard when resuming winning ways from the front at Ayr (1¼m) in August. Added to his tally when just clinging on over C&D in a first-time visor last month and only 2 lb higher here.",
      "history": {
@@ -2513,8 +2515,8 @@
       "jockey_claim": null,
       "comment": "Made all, ridden 2f out, ran on well"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 2
     },
     {
@@ -2535,8 +2537,8 @@
      "jockey": "Sean Kirrane",
      "jockey_claim": 0,
      "trainer": "Grant Tuer",
-     "odds": "10/3",
-     "odds_dec": 4.333,
+     "odds": "7/4",
+     "odds_dec": 2.75,
      "timeform_stars": 5,
      "commentary": "Went close off his reduced mark over 1m at Southwell in November. Back in that sort of form when third of 7 here (1m) 11 days ago. Has form over this much longer trip. On a career-low mark.",
      "history": {
@@ -2643,127 +2645,9 @@
       "jockey_claim": null,
       "comment": "Led, pushed along well over 2f out, battled on, headed approaching final furlong, no extra"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 3
-    },
-    {
-     "horse": "High Point",
-     "slug": "high-point",
-     "cloth": 5,
-     "draw": 5,
-     "age": 5,
-     "form": "689000",
-     "days": 18,
-     "status": "RUNNER",
-     "doubtful": false,
-     "weight": "9-9",
-     "weight_lbs": 135,
-     "headgear": [],
-     "headgear_codes": [],
-     "official_rating": 66,
-     "jockey": "A Mullen",
-     "jockey_claim": 0,
-     "trainer": "I Jardine",
-     "odds": "20/1",
-     "odds_dec": 21.0,
-     "timeform_stars": 2,
-     "commentary": "Successful at Yarmouth (11.5f) in June on final outing for Ross Burdon but hasn't beaten many rivals in 9 subsequent starts for new yard. Could only consider if backed.",
-     "history": {
-      "course_distance_wins": 0,
-      "course_wins": 0,
-      "distance_wins": 0
-     },
-     "score": -1,
-     "grade": "thin",
-     "grade_label": "Thin case",
-     "flagged": false,
-     "factors": [
-      {
-       "kind": "class",
-       "label": "Class / handicap mark",
-       "points": 2,
-       "detail": "OR 68 → 66 (-2)"
-      },
-      {
-       "kind": "form",
-       "label": "Recent run",
-       "points": 2,
-       "detail": "18 days ago"
-      },
-      {
-       "kind": "weight",
-       "label": "Weight carried",
-       "points": -2,
-       "detail": "9-9 today vs 9-5 last time (+4lb)"
-      },
-      {
-       "kind": "form",
-       "label": "Well down the field",
-       "points": -3,
-       "detail": "10th/14 last time"
-      }
-     ],
-     "changes": {
-      "trip": {
-       "delta_f": 2.25,
-       "drop_f": 0.0,
-       "direction": "up",
-       "label": "Up 2.25f",
-       "today": "1m 4f 98y",
-       "last": "1m 2f 42y"
-      },
-      "claim": {
-       "unavailable": true,
-       "label": "Last jockey's allowance unavailable",
-       "today": 0,
-       "last": null,
-       "delta": null
-      },
-      "weight": {
-       "today": "9-9",
-       "last": "9-5",
-       "delta_lbs": 4,
-       "label": "4lb heavier"
-      },
-      "class": {
-       "today": "5",
-       "last": "5",
-       "delta": 0,
-       "label": "Same class (Cl5)"
-      },
-      "mark": {
-       "today": 66,
-       "last": 68,
-       "delta": -2,
-       "label": "OR 66 (-2 vs last time)"
-      },
-      "flat_prev": true
-     },
-     "last_run": {
-      "date": "2026-12-12",
-      "days_ago": 18,
-      "course": "Newcastle",
-      "distance": "1m 2f 42y",
-      "distance_f": 10.19,
-      "race_name": "Make The Move To Midnite Handicap",
-      "class": "5",
-      "run_type": "FLAT",
-      "going": "Standard",
-      "position": 10,
-      "runners": 14,
-      "result": "10th",
-      "odds": "50/1",
-      "odds_dec": 51.0,
-      "weight": "9-5",
-      "bha": 68,
-      "jockey": "",
-      "jockey_claim": null,
-      "comment": "Towards rear, pushed along well over 3f out, never showed"
-     },
-     "today_result": "",
-     "today_pos": 0,
-     "rank": 4
     },
     {
      "horse": "It's All About You",
@@ -2789,8 +2673,8 @@
      "jockey": "Greg Fairley",
      "jockey_claim": 0,
      "trainer": "Ewan Whillans",
-     "odds": "8/1",
-     "odds_dec": 9.0,
+     "odds": "33/1",
+     "odds_dec": 34.0,
      "timeform_stars": 2,
      "commentary": "Fair third over 2m here on yard debut in September but has gone backwards from that since, including over hurdles latest. New headgear (blinkers for cheekpieces) needs to help.",
      "history": {
@@ -2861,9 +2745,9 @@
       "jockey_claim": null,
       "comment": "Mid-division, mistake 4th, blundered 7th, not fluent 4 out, weakened 2 out"
      },
-     "today_result": "",
-     "today_pos": 0,
-     "rank": 5
+     "today_result": "2nd",
+     "today_pos": 2,
+     "rank": 4
     },
     {
      "horse": "Jujubella",
@@ -2887,8 +2771,8 @@
      "jockey": "P Mulrennan",
      "jockey_claim": 0,
      "trainer": "L Russell & M Scudamore",
-     "odds": "12/1",
-     "odds_dec": 13.0,
+     "odds": "9/4",
+     "odds_dec": 3.25,
      "timeform_stars": 4,
      "commentary": "Won over C&D in October (fourth course success). Creditable fifth of 12 over C&D next time and this is easier than the 1¼m Class 3 she contested here last time.",
      "history": {
@@ -2989,9 +2873,9 @@
       "jockey_claim": null,
       "comment": "Mid-division, ridden and weakened over 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
-     "rank": 6
+     "today_result": "5th",
+     "today_pos": 5,
+     "rank": 5
     },
     {
      "horse": "Circle Of Trust",
@@ -3015,8 +2899,8 @@
      "jockey": "Joanna Mason",
      "jockey_claim": 0,
      "trainer": "P Neville",
-     "odds": "16/1",
-     "odds_dec": 17.0,
+     "odds": "14/1",
+     "odds_dec": 15.0,
      "timeform_stars": 2,
      "commentary": "Built on previous effort when gaining a breakthrough victory at Ayr (7f) in June. Has failed to repeat that in 3 outings since, including for new yard over 1m here 12 days ago. Now steps up significantly in trip with cheekpieces refitted. Best watched unless the market hints otherwise.",
      "history": {
@@ -3117,9 +3001,9 @@
       "jockey_claim": null,
       "comment": "Towards rear, pushed along 2f out, never a factor"
      },
-     "today_result": "",
-     "today_pos": 0,
-     "rank": 7
+     "today_result": "4th",
+     "today_pos": 4,
+     "rank": 6
     }
    ]
   },
