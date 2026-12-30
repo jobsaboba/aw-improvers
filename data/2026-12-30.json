@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2026-12-30",
  "date_long": "Wednesday 30 December 2026",
- "generated_at": "2026-12-30T15:31:23+00:00",
+ "generated_at": "2026-12-30T16:01:19+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Newcastle"
@@ -250,7 +250,7 @@
    "score": 32,
    "grade": "live",
    "grade_label": "Live improver",
-   "odds": "5/1",
+   "odds": "15/2",
    "jockey": "Joanna Mason",
    "jockey_claim": 0,
    "trainer": "M & D Easterby",
@@ -349,7 +349,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "3rd"
   },
   {
    "race_id": 955535,
@@ -3022,7 +3022,7 @@
    "verdict": "FRIENDLY FORCE finished to good effect at Lingfield a fortnight ago and can open her account with more improvement likely. Thai Ginger is another well-bred sort who took a big step forward when third at Southwell and has to be of interest now handicapping, while Court Legend could have more races in him on the back of a pleasing return here.",
    "runners_total": 9,
    "non_runners": [],
-   "settled": false,
+   "settled": true,
    "top_score": 32,
    "top_horse": "Court Legend",
    "top_grade": "live",
@@ -3047,8 +3047,8 @@
      "jockey": "Joanna Mason",
      "jockey_claim": 0,
      "trainer": "M & D Easterby",
-     "odds": "5/1",
-     "odds_dec": 6.0,
+     "odds": "15/2",
+     "odds_dec": 8.5,
      "timeform_stars": 4,
      "commentary": "Opened account in 7.4f Beverley nursery on heavy going in August and has shaped as if still in good form since, showing plenty to work on after 9 weeks off in 1m nursery here (clear of rest in fourth behind thriving winner). Might strip fitter for that and one to note.",
      "history": {
@@ -3155,8 +3155,8 @@
       "jockey_claim": null,
       "comment": "Wore red hood to post, towards rear, closed well over 1f out, pushed along over 1f out and went fourth, held final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 1
     },
     {
@@ -3181,8 +3181,8 @@
      "jockey": "P Mulrennan",
      "jockey_claim": 0,
      "trainer": "P Neville",
-     "odds": "10/1",
-     "odds_dec": 11.0,
+     "odds": "11/2",
+     "odds_dec": 6.5,
      "timeform_stars": 3,
      "commentary": "Slow starter who got off the mark in 6f Pontefract maiden on heavy going in October. Down the field in all-weather nurseries since, not convincing over the 1m trip in a warm event here last time. Blinkers back on dropped to 7f and wouldn't dismiss after another 2 lb dip.",
      "history": {
@@ -3277,8 +3277,8 @@
       "jockey_claim": null,
       "comment": "Steadied towards rear, pushed along well over 2f out, no real progress"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 2
     },
     {
@@ -3299,8 +3299,8 @@
      "jockey": "Rowan Scott",
      "jockey_claim": 0,
      "trainer": "K P De Foy",
-     "odds": "9/4",
-     "odds_dec": 3.25,
+     "odds": "7/2",
+     "odds_dec": 4.5,
      "timeform_stars": 5,
      "commentary": "Gradually getting the hang of things and showed plenty of stamina back from 8 weeks off when going down narrowly on handicap debut at Lingfield (7f) a fortnight ago. Raised 3 lb but bred to be better than this (sister to a July Stakes winner) and has more to offer.",
      "history": {
@@ -3401,8 +3401,8 @@
       "jockey_claim": null,
       "comment": "Chased along start, keen in rear, ridden over 2f out, headway inside final furlong, kept on strongly towards finish, not reach winner"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "8th",
+     "today_pos": 8,
      "rank": 3
     },
     {
@@ -3423,8 +3423,8 @@
      "jockey": "Mark Winn",
      "jockey_claim": 0,
      "trainer": "M Dods",
-     "odds": "12/1",
-     "odds_dec": 13.0,
+     "odds": "14/1",
+     "odds_dec": 15.0,
      "timeform_stars": 3,
      "commentary": "Showed the benefit of a considerate introduction when off the mark at the second time of asking in 7f Catterick maiden in October but went off a big price on nursery debut at Southwell last month and was never involved after being bumped at the start. Too soon to give up on him.",
      "history": {
@@ -3513,8 +3513,8 @@
       "jockey_claim": null,
       "comment": "Dwelt, towards rear, never involved"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "7th",
+     "today_pos": 7,
      "rank": 4
     },
     {
@@ -3535,8 +3535,8 @@
      "jockey": "S H James",
      "jockey_claim": 0,
      "trainer": "Phillip Makin",
-     "odds": "20/1",
-     "odds_dec": 21.0,
+     "odds": "28/1",
+     "odds_dec": 29.0,
      "timeform_stars": 2,
      "commentary": "Maiden who ran to a fair level for George Boughey (shaped better than bare result in Kempton nursery final start before being sold for 10,000gns). Played up in the stalls and well held on first run for this yard at Southwell last month. Another 3 lb drop will help his cause.",
      "history": {
@@ -3625,8 +3625,8 @@
       "jockey_claim": null,
       "comment": "In rear, never showed"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 5
     },
     {
@@ -3651,8 +3651,8 @@
      "jockey": "Billy Loughnane",
      "jockey_claim": 0,
      "trainer": "C Johnston",
-     "odds": "8/1",
-     "odds_dec": 9.0,
+     "odds": "10/1",
+     "odds_dec": 11.0,
      "timeform_stars": 3,
      "commentary": "Knew his job and knuckled down well to make a winning start in 7f Lingfield maiden in August. Good effort at Kempton (7f) in October under Billy Loughnane but went with little promise on nursery debut back at Lingfield 9 weeks on. Headgear reached for and others more persuasive.",
      "history": {
@@ -3747,8 +3747,8 @@
       "jockey_claim": null,
       "comment": "Close up with leaders, ridden over 2f out, weakened over 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 6
     },
     {
@@ -3769,8 +3769,8 @@
      "jockey": "Mikey Sheehy",
      "jockey_claim": 0,
      "trainer": "A Keatley",
-     "odds": "4/1",
-     "odds_dec": 5.0,
+     "odds": "7/2",
+     "odds_dec": 4.5,
      "timeform_stars": 4,
      "commentary": "Not the useful early 2-y-o he's bred to be but did show his first form having been gelded when third in well-run 6f Southwell maiden 4 weeks ago. The second has won well since and he could kick on now handicapping upped to 7f.",
      "history": {
@@ -3869,8 +3869,8 @@
       "jockey_claim": null,
       "comment": "Chased leaders, pushed along 2f out and edged left, ridden and hung left over 1f out, one pace"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 7
     },
     {
@@ -3891,8 +3891,8 @@
      "jockey": "Jason Hart",
      "jockey_claim": 0,
      "trainer": "J Candlish",
-     "odds": "11/2",
-     "odds_dec": 6.5,
+     "odds": "3/1",
+     "odds_dec": 4.0,
      "timeform_stars": 3,
      "commentary": "Modest form in 6f/7f turf maidens in Ireland. €46,000 purchase for new connections and has joined good yard but his mark looks stiff on handicap debut. The betting may guide.",
      "history": {
@@ -3971,8 +3971,8 @@
       "jockey_claim": null,
       "comment": "Chased leader, 2nd halfway, pushed along in 4th over 2f out, ridden in 5th over 1f out, soon no extra and lost a further place close home"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 8
     },
     {
@@ -3993,8 +3993,8 @@
      "jockey": "Rhys Elliott",
      "jockey_claim": 3,
      "trainer": "Ewan Whillans",
-     "odds": "25/1",
-     "odds_dec": 26.0,
+     "odds": "66/1",
+     "odds_dec": 67.0,
      "timeform_stars": 3,
      "commentary": "Well beaten in 7f/1m novices for Ed de Giles in the summer. Interesting to see what the market says now handicapping for a new yard.",
      "history": {
@@ -4093,8 +4093,8 @@
       "jockey_claim": null,
       "comment": "Keen towards rear, never a factor"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "9th",
+     "today_pos": 9,
      "rank": 9
     }
    ]
