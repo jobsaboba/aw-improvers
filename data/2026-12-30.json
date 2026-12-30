@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2026-12-30",
  "date_long": "Wednesday 30 December 2026",
- "generated_at": "2026-12-30T17:01:26+00:00",
+ "generated_at": "2026-12-30T17:31:30+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Newcastle"
@@ -470,7 +470,7 @@
    "score": 29,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "10/1",
+   "odds": "6/1",
    "jockey": "Jason Hart",
    "jockey_claim": 0,
    "trainer": "K Scott",
@@ -575,7 +575,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "2nd"
   },
   {
    "race_id": 955533,
@@ -694,7 +694,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "5th"
   },
   {
    "race_id": 955536,
@@ -1035,7 +1035,7 @@
    "score": 25,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "9/4",
+   "odds": "5/6",
    "jockey": "Billy Loughnane",
    "jockey_claim": 0,
    "trainer": "P Morris",
@@ -1134,7 +1134,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "1st"
   },
   {
    "race_id": 955533,
@@ -1247,7 +1247,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "8th"
   },
   {
    "race_id": 955533,
@@ -1366,7 +1366,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "7th"
   },
   {
    "race_id": 955537,
@@ -1481,7 +1481,7 @@
    "score": 20,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "3/1",
+   "odds": "16/1",
    "jockey": "Tyler Heard",
    "jockey_claim": 0,
    "trainer": "J Mackie",
@@ -1586,7 +1586,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "5th"
   },
   {
    "race_id": 955536,
@@ -1927,7 +1927,7 @@
    "score": 19,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "8/1",
+   "odds": "40/1",
    "jockey": "L Morris",
    "jockey_claim": 0,
    "trainer": "E Bethell",
@@ -2020,7 +2020,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "7th"
   },
   {
    "race_id": 955537,
@@ -4114,7 +4114,7 @@
    "verdict": "GRAND TRAVERSE has looked back in form since equipped with blinkers and can take advantage of this career-low mark. Billy Loughnane's mount Atmosphere has a good all-weather record and is second choice ahead of C&D specialist Flowstate.",
    "runners_total": 12,
    "non_runners": [],
-   "settled": false,
+   "settled": true,
    "top_score": 28,
    "top_horse": "Flowstate",
    "top_grade": "radar",
@@ -4257,8 +4257,8 @@
       "jockey_claim": null,
       "comment": "In rear, pushed along and headway on stands rail over 1f out, strong run final furlong and led closing stages, cosily in end"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 1
     },
     {
@@ -4387,8 +4387,8 @@
       "jockey_claim": null,
       "comment": "Held up in rear, shaken up over 2f out, headway to lead inside final furlong, drifted right inside final 110yds but kept on well"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "8th",
+     "today_pos": 8,
      "rank": 2
     },
     {
@@ -4523,8 +4523,8 @@
       "jockey_claim": null,
       "comment": "Raced wide and tracked leaders, improved to track leader after 2f, shaken up to lead 2f out, headed 1f out, kept on but no match for winner"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "7th",
+     "today_pos": 7,
      "rank": 3
     },
     {
@@ -4793,8 +4793,8 @@
       "jockey_claim": null,
       "comment": "Mid-division, improved well over 2f out, pushed along disputing second well over 1f out, ridden over 1f out and faded"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "10th",
+     "today_pos": 10,
      "rank": 5
     },
     {
@@ -5039,8 +5039,8 @@
       "jockey_claim": null,
       "comment": "Took keen hold, led, headed 2f out, soon weakened"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "12th",
+     "today_pos": 12,
      "rank": 7
     },
     {
@@ -5169,8 +5169,8 @@
       "jockey_claim": null,
       "comment": "Led, headed after 2 furlongs, remained close up, pushed along and dropped away tamely 2f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "9th",
+     "today_pos": 9,
      "rank": 8
     },
     {
@@ -5415,8 +5415,8 @@
       "jockey_claim": null,
       "comment": "Slowly into stride, in rear, ridden over 2f out, no impression"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "11th",
+     "today_pos": 11,
      "rank": 10
     },
     {
@@ -5673,8 +5673,8 @@
       "jockey_claim": null,
       "comment": "Led, ridden over 2f out, edged right and headed over 1f out, weakened inside final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 12
     }
    ]
@@ -5694,7 +5694,7 @@
    "verdict": "MYTHICAL ISLE has been going the right way of late, well on top at the finish when successful at Wolverhampton 3 days ago, and a penalty might not prevent him from scoring again in his current form. He can get the better of 7-time course winner Tomorrow Day, with Saeculamation also considered.",
    "runners_total": 10,
    "non_runners": [],
-   "settled": false,
+   "settled": true,
    "top_score": 29,
    "top_horse": "Concert Boy",
    "top_grade": "radar",
@@ -5723,8 +5723,8 @@
      "jockey": "Jason Hart",
      "jockey_claim": 0,
      "trainer": "K Scott",
-     "odds": "10/1",
-     "odds_dec": 11.0,
+     "odds": "6/1",
+     "odds_dec": 7.0,
      "timeform_stars": 3,
      "commentary": "Regular slow starter but all 6 wins at this venue, the latest over C&D in October. Below form on his last 2 outings, though he now switches back to his usual blinkers and is only 1 lb higher than for his success in the autumn.",
      "history": {
@@ -5837,8 +5837,8 @@
       "jockey_claim": null,
       "comment": "Dwelt, rear mid-division, pushed along 2f out, ran on final furlong, never involved"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 1
     },
     {
@@ -5859,8 +5859,8 @@
      "jockey": "Billy Loughnane",
      "jockey_claim": 0,
      "trainer": "P Morris",
-     "odds": "9/4",
-     "odds_dec": 3.25,
+     "odds": "5/6",
+     "odds_dec": 1.833,
      "timeform_stars": 5,
      "commentary": "Arrives in top form, making it 2 wins at Wolverhampton (8.5f) from his last 3 starts with a comfortable success in 12-runner contest under Billy Loughnane 3 days ago. Looks to hold strong claims under a penalty.",
      "history": {
@@ -5967,8 +5967,8 @@
       "jockey_claim": null,
       "comment": "Midfield, shaken up over 1f out, headway to lead inside final furlong, ran on towards finish, cosily"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 2
     },
     {
@@ -5993,8 +5993,8 @@
      "jockey": "Tyler Heard",
      "jockey_claim": 0,
      "trainer": "J Mackie",
-     "odds": "3/1",
-     "odds_dec": 4.0,
+     "odds": "16/1",
+     "odds_dec": 17.0,
      "timeform_stars": 4,
      "commentary": "Came good this time last year and, making only fourth start for present stable, he doubled his tally in 10-runner handicap at Wolverhampton 11 days ago. Enters calculations with yard going well.",
      "history": {
@@ -6107,8 +6107,8 @@
       "jockey_claim": null,
       "comment": "Went left start, prominent, took second over 1f out, ran on strongly inside final furlong, led inside final 110yds, won going away"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 3
     },
     {
@@ -6133,8 +6133,8 @@
      "jockey": "L Morris",
      "jockey_claim": 0,
      "trainer": "E Bethell",
-     "odds": "8/1",
-     "odds_dec": 9.0,
+     "odds": "40/1",
+     "odds_dec": 41.0,
      "timeform_stars": 3,
      "commentary": "Still looking for a breakthrough success but has placed 3 times in all-weather handicaps, fitted with cheekpieces when never-nearer third of 10 at Wolverhampton (7f) 11 days ago. More needed.",
      "history": {
@@ -6235,8 +6235,8 @@
       "jockey_claim": null,
       "comment": "Towards rear, take to towards centre over 1f out headway inside final furlong, third final stride"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "7th",
+     "today_pos": 7,
      "rank": 4
     },
     {
@@ -6261,8 +6261,8 @@
      "jockey": "Lewis Edmunds",
      "jockey_claim": 0,
      "trainer": "Jessica Macey",
-     "odds": "11/2",
-     "odds_dec": 6.5,
+     "odds": "16/1",
+     "odds_dec": 17.0,
      "timeform_stars": 3,
      "commentary": "Yet to win in 2026 but from a career-low mark and refitted with tongue strap he's returned to form the last twice, beaten only by a pair of 3-y-os in 12-runner contest at Southwell in November. Given more time ahead of this race but he could be in the mix.",
      "history": {
@@ -6369,8 +6369,8 @@
       "jockey_claim": null,
       "comment": "Wore hood and went early to post, keen in midfield, shaken up over 2f out, kept on well over 1f out, ran on and took third towards finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 5
     },
     {
@@ -6391,8 +6391,8 @@
      "jockey": "Rhys Elliott",
      "jockey_claim": 3,
      "trainer": "Grant Tuer",
-     "odds": "33/1",
-     "odds_dec": 34.0,
+     "odds": "18/1",
+     "odds_dec": 19.0,
      "timeform_stars": 2,
      "commentary": "Long-standing maiden who produced one of her better efforts when runner-up over this C&D in October. She isn't the easiest to catch right, though, and her form has been mixed since, down the field at Southwell (1m) 19 days ago.",
      "history": {
@@ -6499,8 +6499,8 @@
       "jockey_claim": null,
       "comment": "Dwelt, always towards rear"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 6
     },
     {
@@ -6521,8 +6521,8 @@
      "jockey": "T Eaves",
      "jockey_claim": 0,
      "trainer": "I Furtado",
-     "odds": "25/1",
-     "odds_dec": 26.0,
+     "odds": "17/2",
+     "odds_dec": 9.5,
      "timeform_stars": 3,
      "commentary": "Dual C&D winner who went close here in early in the year when trained by Stephen Hanlon. No better than mid-division in 3 starts for current yard, but after 5 months off he's possibly been working his way back to fitness the last twice.",
      "history": {
@@ -6616,8 +6616,8 @@
       "jockey_claim": null,
       "comment": "Prominent on outer, lost position over 2f out, soon beaten"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 7
     },
     {
@@ -6644,8 +6644,8 @@
      "jockey": "Ethan Tindall",
      "jockey_claim": 5,
      "trainer": "M D I Usher",
-     "odds": "7/1",
-     "odds_dec": 8.0,
+     "odds": "15/2",
+     "odds_dec": 8.5,
      "timeform_stars": 4,
      "commentary": "All 7 career victories at this track, scoring twice this year including when making all over C&D in November. Soon bounced back from a lesser effort at Southwell when third of 8 here last time and he can make another bold bid.",
      "history": {
@@ -6739,8 +6739,8 @@
       "jockey_claim": null,
       "comment": "Led, pushed along and edged left to rails over 2f out, ridden well over 1f out, headed under 1f out, one pace"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "10th",
+     "today_pos": 10,
      "rank": 8
     },
     {
@@ -6765,8 +6765,8 @@
      "jockey": "J P Sullivan",
      "jockey_claim": 0,
      "trainer": "Mrs R Carr",
-     "odds": "12/1",
-     "odds_dec": 13.0,
+     "odds": "22/1",
+     "odds_dec": 23.0,
      "timeform_stars": 2,
      "commentary": "Veteran who has scored 10 times over this C&D, including on 3 occasions in 2025. However, he's yet to get his head in front this year, returning from a further 6 weeks off when only fifth of 8 here 25 days ago.",
      "history": {
@@ -6860,8 +6860,8 @@
       "jockey_claim": null,
       "comment": "Prominent, pushed along over 2f out, faded over 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "8th",
+     "today_pos": 8,
      "rank": 9
     },
     {
@@ -6886,8 +6886,8 @@
      "jockey": "A Mullen",
      "jockey_claim": 0,
      "trainer": "H Palmer",
-     "odds": "33/1",
-     "odds_dec": 34.0,
+     "odds": "18/1",
+     "odds_dec": 19.0,
      "timeform_stars": 2,
      "commentary": "Not the most straightforward and lost her way on turf in Ireland for Rodger Sweeney this year. After 4 months off, was switched to a hood on stable debut and fared no better when ninth of 13 at Southwell (6f) 22 days ago.",
      "history": {
@@ -6976,8 +6976,8 @@
       "jockey_claim": null,
       "comment": "In rear, never showed"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "9th",
+     "today_pos": 9,
      "rank": 10
     }
    ]
