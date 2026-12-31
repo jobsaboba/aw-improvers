@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2026-12-31",
  "date_long": "Thursday 31 December 2026",
- "generated_at": "2026-12-31T15:31:34+00:00",
+ "generated_at": "2026-12-31T16:01:34+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Lingfield"
@@ -369,7 +369,7 @@
    "score": 29,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "20/1",
+   "odds": "17/2",
    "jockey": "Finley Marsh",
    "jockey_claim": 0,
    "trainer": "J & S Best",
@@ -444,7 +444,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "5th"
   },
   {
    "race_id": 955912,
@@ -785,7 +785,7 @@
    "score": 21,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "7/2",
+   "odds": "5/2",
    "jockey": "Billy Loughnane",
    "jockey_claim": 0,
    "trainer": "Jamie & Josh Moore",
@@ -884,7 +884,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "4th"
   },
   {
    "race_id": 955909,
@@ -6274,8 +6274,8 @@
      "jockey": "Finley Marsh",
      "jockey_claim": 0,
      "trainer": "J & S Best",
-     "odds": "20/1",
-     "odds_dec": 21.0,
+     "odds": "17/2",
+     "odds_dec": 9.5,
      "timeform_stars": 3,
      "commentary": "Veteran who is well handicapped on winning Dundalk form for Ado McGuinness. Shaped a lot more encouragingly than on yard debut when seventh of 11 in handicap at Kempton (7f) 22 days ago and is worth a second look in the market.",
      "history": {
@@ -6358,8 +6358,8 @@
       "jockey_claim": null,
       "comment": "Very slowly into stride, well off the pace in rear, strongly ridden and closing when short of room 1f out, kept on final furlong, nearest finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 1
     },
     {
@@ -6380,8 +6380,8 @@
      "jockey": "Billy Loughnane",
      "jockey_claim": 0,
      "trainer": "Jamie & Josh Moore",
-     "odds": "7/2",
-     "odds_dec": 4.5,
+     "odds": "5/2",
+     "odds_dec": 3.5,
      "timeform_stars": 4,
      "commentary": "Off the mark when narrowly landing 14-runner handicap over C&D 17 days ago. 5 lb higher mark will make life tougher but she must enter calculations.",
      "history": {
@@ -6488,8 +6488,8 @@
       "jockey_claim": null,
       "comment": "Midfield, headway and going well 2f out, ridden and switched right approaching 1f out, kept on strongly inside final furlong, led last 110yds, always doing enough near finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 2
     },
     {
@@ -6514,8 +6514,8 @@
      "jockey": "Paddy Bradley",
      "jockey_claim": 0,
      "trainer": "P Phelan",
-     "odds": "10/3",
-     "odds_dec": 4.333,
+     "odds": "5/2",
+     "odds_dec": 3.5,
      "timeform_stars": 5,
      "commentary": "Arrives in fine form, making the frame again when good second of 11 in handicap (9/2) at this course (1m) 17 days ago. Remains feasibly treated and looks well worth a crack at this longer trip.",
      "history": {
@@ -6610,8 +6610,8 @@
       "jockey_claim": null,
       "comment": "Prominent, ridden and chased winner over 1f out, kept on well inside final furlong, pressed winner near finish, just held"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 3
     },
     {
@@ -6734,8 +6734,8 @@
       "jockey_claim": null,
       "comment": "Prominent, outpaced over 2f out, weakened over 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 4
     },
     {
@@ -6756,8 +6756,8 @@
      "jockey": "Callum Hutchinson",
      "jockey_claim": 0,
      "trainer": "D Steele",
-     "odds": "50/1",
-     "odds_dec": 51.0,
+     "odds": "66/1",
+     "odds_dec": 67.0,
      "timeform_stars": 1,
      "commentary": "Regressed from a promising debut at Dundalk at 3 yrs and has made no impact on all 3 starts for new connections this year.",
      "history": {
@@ -6858,8 +6858,8 @@
       "jockey_claim": null,
       "comment": "Slowly away, towards rear, ridden over 2f out, no response, never involved"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "8th",
+     "today_pos": 8,
      "rank": 5
     },
     {
@@ -6886,8 +6886,8 @@
      "jockey": "H Crouch",
      "jockey_claim": 0,
      "trainer": "M Madgwick",
-     "odds": "10/1",
-     "odds_dec": 11.0,
+     "odds": "11/2",
+     "odds_dec": 6.5,
      "timeform_stars": 2,
      "commentary": "Long-standing maiden for all she's fairly consistent at her level. Not seen to best effect at Kempton latest but she remains opposable. Tongue strap now added to cheekpieces worn last time.",
      "history": {
@@ -6998,8 +6998,8 @@
      "jockey": "Josephine Gordon",
      "jockey_claim": 0,
      "trainer": "Kieran Burke",
-     "odds": "15/2",
-     "odds_dec": 8.5,
+     "odds": "14/1",
+     "odds_dec": 15.0,
      "timeform_stars": 2,
      "commentary": "Lightly-raced maiden who matched previous best when creditable fifth of 13 in handicap at Kempton (11f, 18/1) 30 days ago. Others look better treated, though.",
      "history": {
@@ -7094,8 +7094,8 @@
       "jockey_claim": null,
       "comment": "Pressed leader, led well over 2f out, pushed along well over 1f out, headed approaching 1f out, weakened"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "7th",
+     "today_pos": 7,
      "rank": 7
     },
     {
@@ -7122,8 +7122,8 @@
      "jockey": "Gina Mangan",
      "jockey_claim": 0,
      "trainer": "F O'Brien",
-     "odds": "16/1",
-     "odds_dec": 17.0,
+     "odds": "40/1",
+     "odds_dec": 41.0,
      "timeform_stars": 1,
      "commentary": "Poor form over hurdles and it's been a similar story in 4 runs on the Flat over a variety of distances. Hard to recommend.",
      "history": {
@@ -7218,8 +7218,8 @@
       "jockey_claim": null,
       "comment": "Ridden away from stalls, soon led, headed over 2f out, weakened inside final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 8
     },
     {
@@ -7240,8 +7240,8 @@
      "jockey": "Jonny Peate",
      "jockey_claim": 0,
      "trainer": "D M Simcock",
-     "odds": "20/1",
-     "odds_dec": 21.0,
+     "odds": "11/1",
+     "odds_dec": 12.0,
      "timeform_stars": 2,
      "commentary": "Cost 6 figures as a yearling but has finished nearer last than first in all 4 starts thus far, including on handicap bow at Kempton in September. Subsequent gelding operation needs to have had positive effect ahead of this.",
      "history": {
@@ -7374,8 +7374,8 @@
      "jockey": "William Carson",
      "jockey_claim": 0,
      "trainer": "M J Attwater",
-     "odds": "16/1",
-     "odds_dec": 17.0,
+     "odds": "14/1",
+     "odds_dec": 15.0,
      "timeform_stars": 2,
      "commentary": "Back to winning ways at Wolverhampton last month but ran no sort of race at same course since. Others preferred.",
      "history": {
@@ -7470,8 +7470,8 @@
       "jockey_claim": null,
       "comment": "Always towards rear"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 10
     },
     {
@@ -7586,8 +7586,8 @@
       "jockey_claim": null,
       "comment": "Prominent, shaken up over 3f out, weakened over 2f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "9th",
+     "today_pos": 9,
      "rank": 11
     },
     {
@@ -7608,8 +7608,8 @@
      "jockey": "William Cox",
      "jockey_claim": 0,
      "trainer": "J & S Best",
-     "odds": "20/1",
-     "odds_dec": 21.0,
+     "odds": "66/1",
+     "odds_dec": 67.0,
      "timeform_stars": 2,
      "commentary": "Ex-Irish gelding who doubled his career tally in claiming company at Roscommon (10.4f) in August. Yet to make an impact for current yard, though.",
      "history": {
@@ -7716,8 +7716,8 @@
       "jockey_claim": null,
       "comment": "Mid-division, headway to chase leader after 6f, ridden and weakened quickly over 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "10th",
+     "today_pos": 10,
      "rank": 12
     }
    ]
