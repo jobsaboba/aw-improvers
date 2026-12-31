@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2026-12-31",
  "date_long": "Thursday 31 December 2026",
- "generated_at": "2026-12-31T15:01:39+00:00",
+ "generated_at": "2026-12-31T15:31:34+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Lingfield"
@@ -1011,7 +1011,7 @@
    "score": 18,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "9/2",
+   "odds": "4/1",
    "jockey": "Oliver Stammers",
    "jockey_claim": 0,
    "trainer": "C Johnston",
@@ -1116,7 +1116,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "2nd"
   }
  ],
  "races": [
@@ -5371,7 +5371,7 @@
    "verdict": "This is competitive but William Haggas' Night Of Thunder gelding EL RA'ADY steps into handicap company with the scope for further progress after just 2 runs so looks the way to go. Suddenly I See is feared most on the back of a recent Newcastle success with Colonnade and All You Can Be also in the picture.",
    "runners_total": 7,
    "non_runners": [],
-   "settled": false,
+   "settled": true,
    "top_score": 18,
    "top_horse": "Suddenly I See",
    "top_grade": "radar",
@@ -5396,8 +5396,8 @@
      "jockey": "Oliver Stammers",
      "jockey_claim": 0,
      "trainer": "C Johnston",
-     "odds": "9/2",
-     "odds_dec": 5.5,
+     "odds": "4/1",
+     "odds_dec": 5.0,
      "timeform_stars": 4,
      "commentary": "Confirmed earlier promise when gaining a third career success in 8-runner handicap at Newcastle (1¼m) 12 days ago. Up 4 lb for his polytrack debut but not taken lightly.",
      "history": {
@@ -5510,8 +5510,8 @@
       "jockey_claim": null,
       "comment": "Took keen hold, midfield, ridden 3f out, headway to chase clear leader over 2f out, kept on well final furlong, led towards finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 1
     },
     {
@@ -5536,8 +5536,8 @@
      "jockey": "Billy Loughnane",
      "jockey_claim": 0,
      "trainer": "S Crisford",
-     "odds": "13/2",
-     "odds_dec": 7.5,
+     "odds": "11/4",
+     "odds_dec": 3.75,
      "timeform_stars": 3,
      "commentary": "Gained a breakthrough win at Chelmsford in November and backed it up with a good fourth of 6 in handicap at Wolverhampton (9.5f) 19 days ago. Considered eased 1 lb.",
      "history": {
@@ -5656,8 +5656,8 @@
       "jockey_claim": null,
       "comment": "A little slow into stride, soon handy, lost place but still in touch 4f out, ridden and hung left over 1f out, kept on towards finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 2
     },
     {
@@ -5678,8 +5678,8 @@
      "jockey": "H Crouch",
      "jockey_claim": 0,
      "trainer": "C Hills",
-     "odds": "7/2",
-     "odds_dec": 4.5,
+     "odds": "11/4",
+     "odds_dec": 3.75,
      "timeform_stars": 3,
      "commentary": "Lightly-raced sort who proved more settled when opening his account in 9-runner novice at Chelmsford City (7.5f) 21 days ago. Can't be ruled out on his handicap debut over this longer distance.",
      "history": {
@@ -5780,8 +5780,8 @@
       "jockey_claim": null,
       "comment": "Soon led, ridden to assert 2f out, pushed clear from over 1f out, comfortably"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 3
     },
     {
@@ -5802,8 +5802,8 @@
      "jockey": "Cieren Fallon",
      "jockey_claim": 0,
      "trainer": "W J Haggas",
-     "odds": "2/1",
-     "odds_dec": 3.0,
+     "odds": "9/4",
+     "odds_dec": 3.25,
      "timeform_stars": 5,
      "commentary": "Night of Thunder gelding built on debut promise when readily landing 5-runner novice at Newcastle (1m) 26 days ago. Steps up in trip for his handicap debut and open to further improvement. Big player.",
      "history": {
@@ -5902,8 +5902,8 @@
       "jockey_claim": null,
       "comment": "Led narrowly, quickened 3f out, ridden to assert over 2f out, stayed on strongly and pushed clear final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 4
     },
     {
@@ -5924,8 +5924,8 @@
      "jockey": "S M Levey",
      "jockey_claim": 0,
      "trainer": "A King",
-     "odds": "25/1",
-     "odds_dec": 26.0,
+     "odds": "14/1",
+     "odds_dec": 15.0,
      "timeform_stars": 2,
      "commentary": "Lightly-raced 7f winner who showed plenty of promise during his juvenile campaign in 2024 for George Boughey. Missed the following season and has failed to beat both runs in 2026, hooded when last of 10 for new yard at Wolverhampton (7f) last month. Makes polytrack debut.",
      "history": {
@@ -6014,8 +6014,8 @@
       "jockey_claim": null,
       "comment": "Slowly away, towards rear, ridden and outpaced 3f out, never involved"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 5
     },
     {
@@ -6036,8 +6036,8 @@
      "jockey": "K Shoemark",
      "jockey_claim": 0,
      "trainer": "D Loughnane",
-     "odds": "5/1",
-     "odds_dec": 6.0,
+     "odds": "66/1",
+     "odds_dec": 67.0,
      "timeform_stars": 2,
      "commentary": "Failed to go on after a promising start for John & Thady Gosden. Left that yard for 30,000 gns and back on track for current yard, completing a simple task in 3-runner maiden at Wolverhampton (9.5f) 19 days ago. More is needed on her handicap debut here though.",
      "history": {
@@ -6132,8 +6132,8 @@
       "jockey_claim": null,
       "comment": "Made all, shaken up over 1f out, unchallenged"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "7th",
+     "today_pos": 7,
      "rank": 6
     },
     {
@@ -6154,8 +6154,8 @@
      "jockey": "Tyler Heard",
      "jockey_claim": 0,
      "trainer": "Mrs L Richards",
-     "odds": "12/1",
-     "odds_dec": 13.0,
+     "odds": "80/1",
+     "odds_dec": 81.0,
      "timeform_stars": 3,
      "commentary": "In very good form under both codes (won over hurdles at Fontwell in October) until last of 6 in handicap hurdle at Plumpton (2m, good to soft) last month. The sort to bounce back.",
      "history": {
@@ -6226,8 +6226,8 @@
       "jockey_claim": null,
       "comment": "Mid-division, not fluent 1st, dropped away before 2 out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 7
     }
    ]
