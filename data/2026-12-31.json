@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2026-12-31",
  "date_long": "Thursday 31 December 2026",
- "generated_at": "2026-12-31T13:01:31+00:00",
+ "generated_at": "2026-12-31T15:01:39+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Lingfield"
@@ -36,7 +36,7 @@
    "score": 34,
    "grade": "live",
    "grade_label": "Live improver",
-   "odds": "6/1",
+   "odds": "16/1",
    "jockey": "Hope Regan",
    "jockey_claim": 7,
    "trainer": "D M Loughnane",
@@ -147,7 +147,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "4th"
   },
   {
    "race_id": 956219,
@@ -458,7 +458,7 @@
    "score": 24,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "5/1",
+   "odds": "10/1",
    "jockey": "L Morris",
    "jockey_claim": 0,
    "trainer": "J Tate",
@@ -557,7 +557,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "6th"
   },
   {
    "race_id": 955912,
@@ -571,7 +571,7 @@
    "score": 23,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "5/4",
+   "odds": "4/11",
    "jockey": "Billy Loughnane",
    "jockey_claim": 0,
    "trainer": "James Owen",
@@ -670,7 +670,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "1st"
   },
   {
    "race_id": 955908,
@@ -4569,7 +4569,7 @@
    "verdict": "ON THE INLET has shown improved form since joining James Owen, making it 2-2 for the stable when forging clear over this C&D 11 days ago, and he holds leading claims 4 lb well-in under a penalty. The main danger could be Reciprocated who remains on a workable mark following his Chelmsford success, ahead of Giorgio M.",
    "runners_total": 6,
    "non_runners": [],
-   "settled": false,
+   "settled": true,
    "top_score": 34,
    "top_horse": "Giorgio M",
    "top_grade": "live",
@@ -4600,8 +4600,8 @@
      "jockey": "Hope Regan",
      "jockey_claim": 7,
      "trainer": "D M Loughnane",
-     "odds": "6/1",
-     "odds_dec": 7.0,
+     "odds": "16/1",
+     "odds_dec": 17.0,
      "timeform_stars": 3,
      "commentary": "Has been in fine form since refitted with cheekpieces after a break, making it back-to-back wins when scoring here (6f) in November. Runner-up last 3 starts and he can give another good account, even if he was no match for On The Inlet over C&D on penultimate outing.",
      "history": {
@@ -4720,8 +4720,8 @@
       "jockey_claim": null,
       "comment": "Soon prominent, challenged inside final furlong, led briefly towards finish, kept on, just held"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 1
     },
     {
@@ -4742,8 +4742,8 @@
      "jockey": "L Morris",
      "jockey_claim": 0,
      "trainer": "J Tate",
-     "odds": "5/1",
-     "odds_dec": 6.0,
+     "odds": "10/1",
+     "odds_dec": 11.0,
      "timeform_stars": 3,
      "commentary": "Without a win in handicaps this year, but left behind a couple of lesser efforts when staying on for third in 7-runner contest at Wolverhampton (6f) 12 days ago. More needed as he steps up in trip.",
      "history": {
@@ -4850,8 +4850,8 @@
       "jockey_claim": null,
       "comment": "Slowly away, held up in rear, taken towards centre to make headway inside final furlong, ran on well, took third near finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 2
     },
     {
@@ -4872,8 +4872,8 @@
      "jockey": "Billy Loughnane",
      "jockey_claim": 0,
      "trainer": "James Owen",
-     "odds": "5/4",
-     "odds_dec": 2.25,
+     "odds": "4/11",
+     "odds_dec": 1.364,
      "timeform_stars": 5,
      "commentary": "Bounced back to winning ways at Southwell on stable debut earlier this month, before producing a career best when following up in 8-runner contest over this C&D 11 days ago, scoring by 4¼ lengths from Giorgio M. The one to beat under a penalty.",
      "history": {
@@ -4980,8 +4980,8 @@
       "jockey_claim": null,
       "comment": "Prominent, ridden to lead over 1f out, kept on well and extended advantage inside final furlong, comfortably"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 3
     },
     {
@@ -5002,8 +5002,8 @@
      "jockey": "H Crouch",
      "jockey_claim": 0,
      "trainer": "D Loughnane",
-     "odds": "11/4",
-     "odds_dec": 3.75,
+     "odds": "4/1",
+     "odds_dec": 5.0,
      "timeform_stars": 4,
      "commentary": "Took advantage of his career-low mark when gaining a breakthrough handicap success in 8-runner event at Chelmsford 2 weeks ago. Back up 4 lb in the weights but he can make his presence felt.",
      "history": {
@@ -5116,8 +5116,8 @@
       "jockey_claim": null,
       "comment": "Chased leaders, effort 2f out, went second over 1f out, led 110 yards out, kept on well"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 4
     },
     {
@@ -5138,8 +5138,8 @@
      "jockey": "Joey Haynes",
      "jockey_claim": 0,
      "trainer": "C Banham",
-     "odds": "25/1",
-     "odds_dec": 26.0,
+     "odds": "66/1",
+     "odds_dec": 67.0,
      "timeform_stars": 2,
      "commentary": "Doubled his tally over this C&D in March when trained by Richard Hannon. However, he was below par next time and has failed to beat a rival in 3 races for current yard.",
      "history": {
@@ -5234,8 +5234,8 @@
       "jockey_claim": null,
       "comment": "Mid-division, pushed along under 3f out, found nil"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 5
     },
     {
@@ -5260,8 +5260,8 @@
      "jockey": "Joe Leavy",
      "jockey_claim": 0,
      "trainer": "Charlie Pike",
-     "odds": "14/1",
-     "odds_dec": 15.0,
+     "odds": "25/1",
+     "odds_dec": 26.0,
      "timeform_stars": 2,
      "commentary": "Placed 3 times at Goodwood (6f) this year, the latest when third in a class 3 event in October. However, he's run below form at this track on his last 2 starts, so others are preferred back up in trip (well held only other attempt over this far).",
      "history": {
@@ -5350,8 +5350,8 @@
       "jockey_claim": null,
       "comment": "Held up in rear, ridden over 2f out, no impression final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 6
     }
    ]
