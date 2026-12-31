@@ -1,6 +1,6 @@
 {
  "app": "aw-improvers",
- "generated_at": "2026-12-31T07:20:11+00:00",
+ "generated_at": "2026-12-31T13:01:31+00:00",
  "latest": "2026-12-31",
  "days": [
   {
@@ -9,7 +9,7 @@
     "Lingfield"
    ],
    "races": 6,
-   "runners": 53,
+   "runners": 52,
    "flagged": 10
   },
   {

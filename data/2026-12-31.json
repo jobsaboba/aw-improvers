@@ -2,14 +2,14 @@
  "app": "aw-improvers",
  "date": "2026-12-31",
  "date_long": "Thursday 31 December 2026",
- "generated_at": "2026-12-31T07:20:11+00:00",
+ "generated_at": "2026-12-31T13:01:31+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Lingfield"
  ],
  "counts": {
   "races": 6,
-  "runners": 53,
+  "runners": 52,
   "flagged": 10,
   "live_plus": 3,
   "races_flagged": 6,
@@ -19,7 +19,7 @@
   "by_grade": {
    "live": 3,
    "radar": 7,
-   "thin": 30,
+   "thin": 29,
    "watch": 13
   }
  },
@@ -161,7 +161,7 @@
    "score": 32,
    "grade": "live",
    "grade_label": "Live improver",
-   "odds": "4/1",
+   "odds": "3/1",
    "jockey": "Billy Loughnane",
    "jockey_claim": 0,
    "trainer": "D M Loughnane",
@@ -242,7 +242,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "1st"
   },
   {
    "race_id": 955908,
@@ -256,7 +256,7 @@
    "score": 30,
    "grade": "live",
    "grade_label": "Live improver",
-   "odds": "8/1",
+   "odds": "6/1",
    "jockey": "Callum Shepherd",
    "jockey_claim": 0,
    "trainer": "M Murphy",
@@ -355,7 +355,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "3rd"
   },
   {
    "race_id": 955914,
@@ -684,7 +684,7 @@
    "score": 21,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "7/2",
+   "odds": "16/1",
    "jockey": "Joe Leavy",
    "jockey_claim": 0,
    "trainer": "C Allen",
@@ -771,7 +771,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "5th"
   },
   {
    "race_id": 955914,
@@ -898,7 +898,7 @@
    "score": 20,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "5/2",
+   "odds": "4/7",
    "jockey": "Billy Loughnane",
    "jockey_claim": 0,
    "trainer": "G Boughey",
@@ -997,7 +997,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "1st"
   },
   {
    "race_id": 955913,
@@ -1135,7 +1135,7 @@
    "verdict": "YEHUDI wasn't ideally placed when narrowly denied here earlier this month and has the assistance of Billy Loughnane once more. He makes most appeal. Chapman's Peak and Ernie Mccrew rate the principal dangers.",
    "runners_total": 12,
    "non_runners": [],
-   "settled": false,
+   "settled": true,
    "top_score": 32,
    "top_horse": "Yehudi",
    "top_grade": "live",
@@ -1166,8 +1166,8 @@
      "jockey": "Billy Loughnane",
      "jockey_claim": 0,
      "trainer": "D M Loughnane",
-     "odds": "4/1",
-     "odds_dec": 5.0,
+     "odds": "3/1",
+     "odds_dec": 4.0,
      "timeform_stars": 5,
      "commentary": "Won at Wolverhampton in October and back to that sort of form when creditable second of 6 in handicap over C&D 11 days ago. Shortlist material.",
      "history": {
@@ -1256,8 +1256,8 @@
       "jockey_claim": null,
       "comment": "Keen in fifth, shaken up over 2f out, soon switched left for clear run, kept on well and headway inside final furlong, led narrowly towards finish, headed post, just denied"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 1
     },
     {
@@ -1278,8 +1278,8 @@
      "jockey": "K Shoemark",
      "jockey_claim": 0,
      "trainer": "E A L Dunlop",
-     "odds": "10/3",
-     "odds_dec": 4.333,
+     "odds": "8/1",
+     "odds_dec": 9.0,
      "timeform_stars": 4,
      "commentary": "Exploited a career-low mark when taking 12-runner handicap at this course (7f) earlier this month and followed up at Newcastle (7f) 12 days ago. Remains feasibly handicapped and looks sure to go well again.",
      "history": {
@@ -1386,8 +1386,8 @@
       "jockey_claim": null,
       "comment": "Tracked leaders, led approaching 2f out and pushed along, soon challenged, stayed on gamely final furlong to just prevail"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 2
     },
     {
@@ -1412,8 +1412,8 @@
      "jockey": "S C Cronin",
      "jockey_claim": 3,
      "trainer": "J S Moore",
-     "odds": "5/1",
-     "odds_dec": 6.0,
+     "odds": "11/1",
+     "odds_dec": 12.0,
      "timeform_stars": 3,
      "commentary": "Posted career best when winning 11-runner handicap over C&D 17 days ago, all out. 3 lb rise will make life tougher but he must be respected.",
      "history": {
@@ -1520,8 +1520,8 @@
       "jockey_claim": null,
       "comment": "Chased leader, pushed along and led over 2f out, ridden over 1f out, kept on strongly inside final furlong, strongly pressed near finish, just held on"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "9th",
+     "today_pos": 9,
      "rank": 3
     },
     {
@@ -1546,8 +1546,8 @@
      "jockey": "Nicola Currie",
      "jockey_claim": 0,
      "trainer": "P Phelan",
-     "odds": "33/1",
-     "odds_dec": 34.0,
+     "odds": "80/1",
+     "odds_dec": 81.0,
      "timeform_stars": 1,
      "commentary": "Got off the mark for her new yard over C&D in September but hasn't scaled same heights since. Cheekpieces back on. Makes limited appeal.",
      "history": {
@@ -1648,8 +1648,8 @@
       "jockey_claim": null,
       "comment": "Slowly into stride, always rear division"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "11th",
+     "today_pos": 11,
      "rank": 4
     },
     {
@@ -1674,8 +1674,8 @@
      "jockey": "Joey Haynes",
      "jockey_claim": 0,
      "trainer": "C Banham",
-     "odds": "7/1",
-     "odds_dec": 8.0,
+     "odds": "4/1",
+     "odds_dec": 5.0,
      "timeform_stars": 3,
      "commentary": "Three-time C&D winner who shaped as if better for the run, back from 5 months off, when 3 lengths eighth of 11 to Ernie Mccrew in handicap over C&D 17 days ago. Can make presence felt.",
      "history": {
@@ -1776,8 +1776,8 @@
       "jockey_claim": null,
       "comment": "Slowly away, in rear, some headway 2f out, no impression until stayed on inside final furlong, never nearer"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 5
     },
     {
@@ -1798,8 +1798,8 @@
      "jockey": "Marco Ghiani",
      "jockey_claim": 0,
      "trainer": "Jane Chapple-Hyam",
-     "odds": "12/1",
-     "odds_dec": 13.0,
+     "odds": "10/1",
+     "odds_dec": 11.0,
      "timeform_stars": 2,
      "commentary": "Yet to score after 8 attempts and didn't show enough on recent return from a break to make her of interest here.",
      "history": {
@@ -1894,8 +1894,8 @@
       "jockey_claim": null,
       "comment": "Slowly away, midfield, ridden and outpaced over 2f out, kept on near finish, never nearer"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 6
     },
     {
@@ -1920,8 +1920,8 @@
      "jockey": "Alfie Redman",
      "jockey_claim": 7,
      "trainer": "M Pattinson",
-     "odds": "25/1",
-     "odds_dec": 26.0,
+     "odds": "20/1",
+     "odds_dec": 21.0,
      "timeform_stars": 1,
      "commentary": "On a long losing sequence and ran no sort of race over C&D last month. Visor back on. Hard to fancy.",
      "history": {
@@ -2010,8 +2010,8 @@
       "jockey_claim": null,
       "comment": "Slowly into stride, in rear, lost touch well over 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 7
     },
     {
@@ -2036,8 +2036,8 @@
      "jockey": "Callum Shepherd",
      "jockey_claim": 0,
      "trainer": "C Johnston",
-     "odds": "16/1",
-     "odds_dec": 17.0,
+     "odds": "25/1",
+     "odds_dec": 26.0,
      "timeform_stars": 2,
      "commentary": "Remains a maiden and ran just respectably when seventh of 12 in handicap over C&D 17 days ago. Application of first-time cheekpieces needs to bring about improvement.",
      "history": {
@@ -2132,8 +2132,8 @@
       "jockey_claim": null,
       "comment": "Rear of midfield, ridden 2f out, plugged on inside final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 8
     },
     {
@@ -2154,8 +2154,8 @@
      "jockey": "Finley Marsh",
      "jockey_claim": 0,
      "trainer": "J & S Best",
-     "odds": "33/1",
-     "odds_dec": 34.0,
+     "odds": "66/1",
+     "odds_dec": 67.0,
      "timeform_stars": 1,
      "commentary": "Dual 7f winner earlier this year but rarely threatened since and is readily opposed.",
      "history": {
@@ -2250,8 +2250,8 @@
       "jockey_claim": null,
       "comment": "Slowly into stride, always rear division"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "8th",
+     "today_pos": 8,
      "rank": 9
     },
     {
@@ -2272,8 +2272,8 @@
      "jockey": "Jack Doughty",
      "jockey_claim": 0,
      "trainer": "M P Tregoning",
-     "odds": "6/1",
-     "odds_dec": 7.0,
+     "odds": "14/1",
+     "odds_dec": 15.0,
      "timeform_stars": 3,
      "commentary": "Posted a personal best when neck third of 12 to Chapman's Peak in handicap at this course (7f) 22 days ago. Should appreciate this longer trip and must enter calculations.",
      "history": {
@@ -2362,8 +2362,8 @@
       "jockey_claim": null,
       "comment": "Held up in rear, ridden 2f out, kept on final furlong, went third towards finish, never nearer"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "10th",
+     "today_pos": 10,
      "rank": 10
     },
     {
@@ -2490,8 +2490,8 @@
       "jockey_claim": null,
       "comment": "Held up behind leaders, ridden and weakened over 2f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "7th",
+     "today_pos": 7,
      "rank": 11
     },
     {
@@ -2512,8 +2512,8 @@
      "jockey": "Paddy Bradley",
      "jockey_claim": 0,
      "trainer": "S Dow",
-     "odds": "8/1",
-     "odds_dec": 9.0,
+     "odds": "5/2",
+     "odds_dec": 3.5,
      "timeform_stars": 3,
      "commentary": "Course winner who has dropped down the weights and returned to form when close second over C&D last month. Not in same form latest, though, and percentage call is to look elsewhere.",
      "history": {
@@ -2620,8 +2620,8 @@
       "jockey_claim": null,
       "comment": "Chased leader, contested lead after 2f, ridden to lead 2f out, headed and weakened inside final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "12th",
+     "today_pos": 12,
      "rank": 12
     }
    ]
@@ -2641,7 +2641,7 @@
    "verdict": "TYGER BAY did best of those held up when runner-up at Kempton last month and remains feasibly treated. He gets the nod. Seven Questions is feared most.",
    "runners_total": 6,
    "non_runners": [],
-   "settled": false,
+   "settled": true,
    "top_score": 30,
    "top_horse": "Star Chorus",
    "top_grade": "live",
@@ -2666,8 +2666,8 @@
      "jockey": "Callum Shepherd",
      "jockey_claim": 0,
      "trainer": "M Murphy",
-     "odds": "8/1",
-     "odds_dec": 9.0,
+     "odds": "6/1",
+     "odds_dec": 7.0,
      "timeform_stars": 3,
      "commentary": "Scored 3 times on all-weather this year, most recently at Kempton (6f) in October. Didn't get best of runs when fifth of 7 in handicap over C&D 14 days ago and is now below his last winning mark. Respected.",
      "history": {
@@ -2774,8 +2774,8 @@
       "jockey_claim": null,
       "comment": "Hampered start, in rear, shaken up inside final furlong, soon no impression on leaders"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 1
     },
     {
@@ -2802,8 +2802,8 @@
      "jockey": "Joe Leavy",
      "jockey_claim": 0,
      "trainer": "C Allen",
-     "odds": "7/2",
-     "odds_dec": 4.5,
+     "odds": "16/1",
+     "odds_dec": 17.0,
      "timeform_stars": 5,
      "commentary": "Three-time C&D winner who ran up to his recent best when good second of 11 in handicap at Kempton (6f, 33/1) 31 days ago. Likely contender.",
      "history": {
@@ -2898,8 +2898,8 @@
       "jockey_claim": null,
       "comment": "Dwelt, towards rear, headway 2f out and pushed along, ridden over 1f out, went second closing stages, no telling impression on winner"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 2
     },
     {
@@ -2920,8 +2920,8 @@
      "jockey": "George Wood",
      "jockey_claim": 0,
      "trainer": "J & S Best",
-     "odds": "25/1",
-     "odds_dec": 26.0,
+     "odds": "200/1",
+     "odds_dec": 201.0,
      "timeform_stars": 1,
      "commentary": "Proved disappointing on debut for this yard at Bath 14 months ago and hasn't been seen since. Best watched.",
      "history": {
@@ -3022,8 +3022,8 @@
       "jockey_claim": null,
       "comment": "Bumped start, towards rear, driven and modest effort over 2f out, soon weakened"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 3
     },
     {
@@ -3044,8 +3044,8 @@
      "jockey": "Billy Loughnane",
      "jockey_claim": 0,
      "trainer": "R M H Cowell",
-     "odds": "2/1",
-     "odds_dec": 3.0,
+     "odds": "11/8",
+     "odds_dec": 2.375,
      "timeform_stars": 4,
      "commentary": "Arrives in good form, making the frame in C&D handicaps the last twice. Remains on a workable mark and must be of interest with Billy Loughnane booked.",
      "history": {
@@ -3152,8 +3152,8 @@
       "jockey_claim": null,
       "comment": "Went early to post, led, ridden over 2f out, headed and lost second inside final furlong, kept on towards finish, held close home"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 4
     },
     {
@@ -3180,8 +3180,8 @@
      "jockey": "K Shoemark",
      "jockey_claim": 0,
      "trainer": "Dylan Cunha",
-     "odds": "9/2",
-     "odds_dec": 5.5,
+     "odds": "4/1",
+     "odds_dec": 5.0,
      "timeform_stars": 2,
      "commentary": "Has shown improved form since joining current yard this summer, resuming winning ways in ready fashion at Newcastle earlier this month. 7 lb higher mark enough to prevent the follow up at Wolverhampton since, though. Blinkers back on now.",
      "history": {
@@ -3276,8 +3276,8 @@
       "jockey_claim": null,
       "comment": "Soon raced in second, pushed along over 2f out, ridden and lost one position 2f out, weakened and lost further ground towards finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 5
     },
     {
@@ -3298,8 +3298,8 @@
      "jockey": "Joey Haynes",
      "jockey_claim": 0,
      "trainer": "C Banham",
-     "odds": "3/1",
-     "odds_dec": 4.0,
+     "odds": "9/4",
+     "odds_dec": 3.25,
      "timeform_stars": 3,
      "commentary": "Multiple winner on all-weather who ran right up to his best when close fourth of 7 in handicap (7/1) over C&D 14 days ago. Just 1 lb higher now and can't be ruled out.",
      "history": {
@@ -3400,8 +3400,8 @@
       "jockey_claim": null,
       "comment": "Went right start, keen in midfield, ridden over 1f out, kept on inside final furlong, no extra close home"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 6
     }
    ]
@@ -3421,7 +3421,7 @@
    "verdict": "Having had excuses on his previous outing, BACHA wasted no time getting back on the up despite still looking a little rough around the edges when landing a Southwell nursery 23 days ago. He looks a big player back down at 5f following a 4 lb rise and earns preference over recent C&D scorer Wopbopaloomop who likely has more to offer herself. Urumita and Madeleine complete the dangers.",
    "runners_total": 9,
    "non_runners": [],
-   "settled": false,
+   "settled": true,
    "top_score": 20,
    "top_horse": "Bacha",
    "top_grade": "radar",
@@ -3446,8 +3446,8 @@
      "jockey": "Billy Loughnane",
      "jockey_claim": 0,
      "trainer": "G Boughey",
-     "odds": "5/2",
-     "odds_dec": 3.5,
+     "odds": "4/7",
+     "odds_dec": 1.571,
      "timeform_stars": 5,
      "commentary": "Improver switched to nurseries for new yard and with his penultimate run easily overlooked, he was quickly back on the up when scoring at Southwell (6f) 23 days ago. 4 lb rise should see him play a lead role back at the minimum trip with Billy Loughnane again in the saddle.",
      "history": {
@@ -3554,8 +3554,8 @@
       "jockey_claim": null,
       "comment": "Raced keenly early, mid-division, closed 3f out, pushed along in fourth 2f out, ridden and edged left over 1f out, soon led and ran on well, asserted towards finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 1
     },
     {
@@ -3576,8 +3576,8 @@
      "jockey": "S M Levey",
      "jockey_claim": 0,
      "trainer": "R Hannon",
-     "odds": "5/1",
-     "odds_dec": 6.0,
+     "odds": "4/1",
+     "odds_dec": 5.0,
      "timeform_stars": 3,
      "commentary": "Got off the mark in 5f novice at Bath in October and placed all 3 subsequent outings, fending off one challenger only to be trumped by another late in the day at Chelmsford (5f) 2 weeks ago. No reason why she won't remain competitive.",
      "history": {
@@ -3678,8 +3678,8 @@
       "jockey_claim": null,
       "comment": "Led, ridden and hard pressed from over 1f out, kept on, headed towards finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 2
     },
     {
@@ -3700,8 +3700,8 @@
      "jockey": "Tyler Heard",
      "jockey_claim": 0,
      "trainer": "G Boughey",
-     "odds": "20/1",
-     "odds_dec": 21.0,
+     "odds": "66/1",
+     "odds_dec": 67.0,
      "timeform_stars": 2,
      "commentary": "Improved on previous efforts having been gelded when a close fourth on nursery debut at Yarmouth (7f) in October but essentially disappointing on all-weather since.",
      "history": {
@@ -3802,8 +3802,8 @@
       "jockey_claim": null,
       "comment": "Mid-division, some headway on inside over 1f out, weakened inside final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "8th",
+     "today_pos": 8,
      "rank": 3
     },
     {
@@ -3824,8 +3824,8 @@
      "jockey": "L Morris",
      "jockey_claim": 0,
      "trainer": "A Watson",
-     "odds": "9/2",
-     "odds_dec": 5.5,
+     "odds": "15/2",
+     "odds_dec": 8.5,
      "timeform_stars": 3,
      "commentary": "Ardad filly who stepped up on her debut run following 8 months off when second at Newcastle (5f) 4 weeks ago and matched that form when going a place better in 6-runner novice at Southwell (5f) 2 weeks ago, always holding on. Still low mileage now handicapping and another not ruled out.",
      "history": {
@@ -3926,8 +3926,8 @@
       "jockey_claim": null,
       "comment": "Prominent, shaken up over 1f out, soon led, kept on well inside final furlong, always doing enough"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 4
     },
     {
@@ -3952,8 +3952,8 @@
      "jockey": "George Wood",
      "jockey_claim": 0,
      "trainer": "R Spencer",
-     "odds": "11/2",
-     "odds_dec": 6.5,
+     "odds": "10/1",
+     "odds_dec": 11.0,
      "timeform_stars": 4,
      "commentary": "Has proved a different proposition switched to nurseries, quickly dispelling whatever ailed her at Southwell when making it 2 wins from last 3 starts over C&D 24 days ago, beating Urumita a head, proving brave and willing to edge a tight finish. Feasible to think she can rate higher still.",
      "history": {
@@ -4042,8 +4042,8 @@
       "jockey_claim": null,
       "comment": "Mid-division, improved on inner well over 1f out, pushed along and took fourth 1f out, ran on well to lead narrowly closing stages"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 5
     },
     {
@@ -4064,8 +4064,8 @@
      "jockey": "H Crouch",
      "jockey_claim": 0,
      "trainer": "J Tate",
-     "odds": "15/2",
-     "odds_dec": 8.5,
+     "odds": "22/1",
+     "odds_dec": 23.0,
      "timeform_stars": 3,
      "commentary": "Gained a first win at the fourth attempt when making all in 8-runner C&D novice in August and similar form on 2 of her 3 starts in nurseries, not seen to best effect having met trouble when fourth behind Wopbopaloomop over C&D 24 days ago. Widest draw not ideal here, though.",
      "history": {
@@ -4160,8 +4160,8 @@
       "jockey_claim": null,
       "comment": "Chased leaders, ridden over 1f out, not much room in close third towards finish, not recover"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "9th",
+     "today_pos": 9,
      "rank": 6
     },
     {
@@ -4186,8 +4186,8 @@
      "jockey": "Kaiya Fraser",
      "jockey_claim": 0,
      "trainer": "E A L Dunlop",
-     "odds": "12/1",
-     "odds_dec": 13.0,
+     "odds": "16/1",
+     "odds_dec": 17.0,
      "timeform_stars": 3,
      "commentary": "Brighton maiden winner (6f) during the summer who resumed progress in first-time hood when second at Chelmsford (6f) in November. Didn't see her race out as strongly when 4 lengths fourth behind Bacha at Southwell latest and connections now opt for a drop in trip.",
      "history": {
@@ -4288,8 +4288,8 @@
       "jockey_claim": null,
       "comment": "Mounted in chute, went to post early, rear mid-division, good headway on inner over 2f out, pressed leaders over 1f out, disputed lead briefly approaching 1f out, soon headed and weakened over 110yds out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 7
     },
     {
@@ -4310,8 +4310,8 @@
      "jockey": "Marco Ghiani",
      "jockey_claim": 0,
      "trainer": "Dylan Cunha",
-     "odds": "10/1",
-     "odds_dec": 11.0,
+     "odds": "25/1",
+     "odds_dec": 26.0,
      "timeform_stars": 3,
      "commentary": "Doubled her tally on yard debut in a C&D nursery in November but recent efforts suggest her present mark leaves little margin for error, holding every chance when 2 lengths third of 4 at Chelmsford (5f) 2 weeks ago. Others look stronger for win purposes.",
      "history": {
@@ -4418,8 +4418,8 @@
       "jockey_claim": null,
       "comment": "Reared slightly just before start, prominent on inside, ridden over 2f out, third and no extra towards finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "7th",
+     "today_pos": 7,
      "rank": 8
     },
     {
@@ -4440,8 +4440,8 @@
      "jockey": "Cieren Fallon",
      "jockey_claim": 0,
      "trainer": "C Johnston",
-     "odds": "16/1",
-     "odds_dec": 17.0,
+     "odds": "33/1",
+     "odds_dec": 34.0,
      "timeform_stars": 2,
      "commentary": "Had finished runner-up 3 times on turf prior to getting off the mark in a C&D novice in August. However, not matched that returned to nurseries on last 2 starts and others look to hold more pressing claims.",
      "history": {
@@ -4548,8 +4548,8 @@
       "jockey_claim": null,
       "comment": "Chased leaders, ridden over 1f out, weakened quickly 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 9
     }
    ]
@@ -6245,8 +6245,10 @@
    "going": "Standard",
    "surface": "POLYTRACK",
    "verdict": "This longer trip should suit UPSOMDOWNS, who was closing all the way to the line when narrowly beaten here earlier this month. He makes most appeal in the finale. Thundering Breeze and Gallant Pioneer head the list of dangers.",
-   "runners_total": 13,
-   "non_runners": [],
+   "runners_total": 12,
+   "non_runners": [
+    "Gallant Pioneer"
+   ],
    "settled": false,
    "top_score": 29,
    "top_horse": "Enough Already",
@@ -6861,124 +6863,6 @@
      "rank": 5
     },
     {
-     "horse": "Gallant Pioneer",
-     "slug": "gallant-pioneer",
-     "cloth": 3,
-     "draw": 13,
-     "age": 3,
-     "form": "565724",
-     "days": 13,
-     "status": "RUNNER",
-     "doubtful": false,
-     "weight": "9-7",
-     "weight_lbs": 133,
-     "headgear": [],
-     "headgear_codes": [],
-     "official_rating": 60,
-     "jockey": "Joe Leavy",
-     "jockey_claim": 0,
-     "trainer": "Charlie Pike",
-     "odds": "5/1",
-     "odds_dec": 6.0,
-     "timeform_stars": 3,
-     "commentary": "Lightly-raced maiden who matched his best form when creditable fourth of 12 in handicap at Newcastle (1¼m, 8/1) 13 days ago. One of likelier contenders.",
-     "history": {
-      "course_distance_wins": 0,
-      "course_wins": 0,
-      "distance_wins": 0
-     },
-     "score": 8,
-     "grade": "thin",
-     "grade_label": "Thin case",
-     "flagged": false,
-     "factors": [
-      {
-       "kind": "trip",
-       "label": "Slight drop in trip",
-       "points": 4,
-       "detail": "-0.19f today (1m 2f 42y → 1m 2f)"
-      },
-      {
-       "kind": "form",
-       "label": "Recent run",
-       "points": 2,
-       "detail": "13 days ago"
-      },
-      {
-       "kind": "note",
-       "label": "Slow start, no recovery",
-       "points": 1,
-       "detail": "“dwelt”"
-      },
-      {
-       "kind": "form",
-       "label": "Top-five last time",
-       "points": 1,
-       "detail": "Finished 4th"
-      }
-     ],
-     "changes": {
-      "trip": {
-       "delta_f": -0.19,
-       "drop_f": 0.19,
-       "direction": "drop",
-       "label": "Drops 0.19f",
-       "today": "1m 2f",
-       "last": "1m 2f 42y"
-      },
-      "claim": {
-       "unavailable": true,
-       "label": "Last jockey's allowance unavailable",
-       "today": 0,
-       "last": null,
-       "delta": null
-      },
-      "weight": {
-       "today": "9-7",
-       "last": "9-7",
-       "delta_lbs": 0,
-       "label": "Same weight"
-      },
-      "class": {
-       "today": "6",
-       "last": "6",
-       "delta": 0,
-       "label": "Same class (Cl6)"
-      },
-      "mark": {
-       "today": 60,
-       "last": 60,
-       "delta": 0,
-       "label": "Same mark (OR 60)"
-      },
-      "flat_prev": true
-     },
-     "last_run": {
-      "date": "2026-12-18",
-      "days_ago": 13,
-      "course": "Newcastle",
-      "distance": "1m 2f 42y",
-      "distance_f": 10.19,
-      "race_name": "Midnite A Next Generation Betting App Handicap",
-      "class": "6",
-      "run_type": "FLAT",
-      "going": "Standard",
-      "position": 4,
-      "runners": 12,
-      "result": "4th",
-      "odds": "8/1",
-      "odds_dec": 9.0,
-      "weight": "9-7",
-      "bha": 60,
-      "jockey": "",
-      "jockey_claim": null,
-      "comment": "Dwelt, soon close up, pushed along over 2f out, no extra 1f out"
-     },
-     "today_result": "",
-     "today_pos": 0,
-     "rank": 6
-    },
-    {
      "horse": "Kurios Lady",
      "slug": "kurios-lady",
      "cloth": 2,
@@ -7094,7 +6978,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 7
+     "rank": 6
     },
     {
      "horse": "Paniolo Creek",
@@ -7212,7 +7096,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 8
+     "rank": 7
     },
     {
      "horse": "Circle Of Secrets",
@@ -7336,7 +7220,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 9
+     "rank": 8
     },
     {
      "horse": "Knight Of Storms",
@@ -7466,7 +7350,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 10
+     "rank": 9
     },
     {
      "horse": "Pitney",
@@ -7588,7 +7472,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 11
+     "rank": 10
     },
     {
      "horse": "Wind Summer",
@@ -7704,7 +7588,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 12
+     "rank": 11
     },
     {
      "horse": "Hexagonal",
@@ -7834,7 +7718,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 13
+     "rank": 12
     }
    ]
   }
