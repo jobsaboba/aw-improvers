@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2027-01-01",
  "date_long": "Friday 1 January 2027",
- "generated_at": "2027-01-01T17:32:50+00:00",
+ "generated_at": "2027-01-01T18:03:18+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Newcastle",
@@ -10,7 +10,7 @@
  ],
  "counts": {
   "races": 12,
-  "runners": 110,
+  "runners": 109,
   "flagged": 32,
   "live_plus": 6,
   "races_flagged": 11,
@@ -21,7 +21,7 @@
   "by_grade": {
    "live": 6,
    "radar": 26,
-   "thin": 61,
+   "thin": 60,
    "watch": 17
   }
  },
@@ -476,7 +476,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "1st"
   },
   {
    "race_id": 955879,
@@ -1838,7 +1838,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "6th"
   },
   {
    "race_id": 955887,
@@ -16945,11 +16945,12 @@
    "going": "Standard",
    "surface": "ALLWEATHER",
    "verdict": "BIBENDUM justified good support when capitalising on his reduced mark in resounding fashion over C&D 4 weeks ago and a 7 lb rise may not be enough to prevent him following up if arriving in similar form. Havanagreattime isn't one to write off and first-time blinkers could put an extra edge on him. In-form duo Auntie Jo and Lord Abama may emerge as best of the others if taking their chance.",
-   "runners_total": 7,
+   "runners_total": 6,
    "non_runners": [
+    "Pickersgill",
     "Siviez"
    ],
-   "settled": false,
+   "settled": true,
    "top_score": 33,
    "top_horse": "Lord Abama",
    "top_grade": "live",
@@ -17092,8 +17093,8 @@
       "jockey_claim": 0,
       "comment": "Raced stands side, prominent, led over 2f out, headed over 1f out, kept on inside final furlong, took second post"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 1
     },
     {
@@ -17232,8 +17233,8 @@
       "jockey_claim": 5,
       "comment": "Raced centre, held up in mid-division, headway and switched left over 1f out, led entering final furlong, clear inside final 110 yards, readily"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 2
     },
     {
@@ -17360,8 +17361,8 @@
       "jockey_claim": null,
       "comment": "Dwelt, mid-division, ridden under 2f out, no progress"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 3
     },
     {
@@ -17494,8 +17495,8 @@
       "jockey_claim": null,
       "comment": "Towards rear, shaken up over 1f out, soon headway between horses, led inside final furlong, ran on well"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 4
     },
     {
@@ -17628,8 +17629,8 @@
       "jockey_claim": null,
       "comment": "Close up, led before halfway, pushed along 2f out, headed over 1f out and dropped away"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 5
     },
     {
@@ -17752,121 +17753,9 @@
       "jockey_claim": null,
       "comment": "Mid-division, pushed along and weakened over 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 6
-    },
-    {
-     "horse": "Pickersgill",
-     "slug": "pickersgill",
-     "cloth": 3,
-     "draw": 3,
-     "age": 5,
-     "form": "985489-",
-     "days": 58,
-     "status": "RUNNER",
-     "doubtful": false,
-     "weight": "9-6",
-     "weight_lbs": 132,
-     "headgear": [],
-     "headgear_codes": [],
-     "official_rating": 57,
-     "jockey": "Jack Nicholls",
-     "jockey_claim": 0,
-     "trainer": "I Jardine",
-     "odds": "9/1",
-     "odds_dec": 10.0,
-     "timeform_stars": 3,
-     "commentary": "Free-going sort who is on a losing run and shaped with some encouragement when fourth at Southwell (6f) in October, although never threatened in pair of 5f Musselburgh handicaps to end the turf season. Mark has fallen further but not the easiest to catch right.",
-     "history": {
-      "course_distance_wins": 0,
-      "course_wins": 0,
-      "distance_wins": 0
-     },
-     "score": -8,
-     "grade": "thin",
-     "grade_label": "Thin case",
-     "flagged": false,
-     "factors": [
-      {
-       "kind": "class",
-       "label": "Class / handicap mark",
-       "points": -1,
-       "detail": "Class rise Cl5 → Cl6; OR 60 → 57 (-3)"
-      },
-      {
-       "kind": "form",
-       "label": "Well down the field",
-       "points": -3,
-       "detail": "9th/11 last time"
-      },
-      {
-       "kind": "weight",
-       "label": "Weight carried",
-       "points": -4,
-       "detail": "9-6 today vs 9-1 last time (+5lb)"
-      }
-     ],
-     "changes": {
-      "trip": {
-       "delta_f": -0.0,
-       "drop_f": 0.0,
-       "direction": "same",
-       "label": "Same trip",
-       "today": "5f",
-       "last": "5f 1y"
-      },
-      "claim": {
-       "unavailable": true,
-       "label": "Last jockey's allowance unavailable",
-       "today": 0,
-       "last": null,
-       "delta": null
-      },
-      "weight": {
-       "today": "9-6",
-       "last": "9-1",
-       "delta_lbs": 5,
-       "label": "5lb heavier"
-      },
-      "class": {
-       "today": "6",
-       "last": "5",
-       "delta": 1,
-       "label": "Cl6 (up from Cl5)"
-      },
-      "mark": {
-       "today": 57,
-       "last": 60,
-       "delta": -3,
-       "label": "OR 57 (-3 vs last time)"
-      },
-      "flat_prev": true
-     },
-     "last_run": {
-      "date": "2026-11-04",
-      "days_ago": 58,
-      "course": "Musselburgh",
-      "distance": "5f 1y",
-      "distance_f": 5.0,
-      "race_name": "Veronika Walker: Moments That Matter Handicap",
-      "class": "5",
-      "run_type": "FLAT",
-      "going": "Soft (Good to Soft in places)",
-      "position": 9,
-      "runners": 11,
-      "result": "9th",
-      "odds": "10/1",
-      "odds_dec": 11.0,
-      "weight": "9-1",
-      "bha": 60,
-      "jockey": "",
-      "jockey_claim": null,
-      "comment": "Went to post early wearing red hood, mid-division, ridden under 2f out, soon beaten"
-     },
-     "today_result": "",
-     "today_pos": 0,
-     "rank": 7
     }
    ]
   }
