@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2027-01-01",
  "date_long": "Friday 1 January 2027",
- "generated_at": "2027-01-01T14:32:09+00:00",
+ "generated_at": "2027-01-01T15:32:13+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Newcastle",
@@ -704,7 +704,7 @@
    "score": 28,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "13/2",
+   "odds": "10/1",
    "jockey": "Mark Winn",
    "jockey_claim": 0,
    "trainer": "P D Niven",
@@ -1965,7 +1965,7 @@
    "score": 22,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "11/4",
+   "odds": "10/3",
    "jockey": "Marco Ghiani",
    "jockey_claim": 0,
    "trainer": "S C Williams",
@@ -2064,7 +2064,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "2nd"
   },
   {
    "race_id": 955882,
@@ -2078,7 +2078,7 @@
    "score": 22,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "9/4",
+   "odds": "5/1",
    "jockey": "Charlie Tucker",
    "jockey_claim": 7,
    "trainer": "A W Carroll",
@@ -2423,7 +2423,7 @@
    "score": 21,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "16/1",
+   "odds": "28/1",
    "jockey": "K T O'Neill",
    "jockey_claim": 0,
    "trainer": "P T Midgley",
@@ -3095,7 +3095,7 @@
    "score": 18,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "5/2",
+   "odds": "15/8",
    "jockey": "Ross Coakley",
    "jockey_claim": 0,
    "trainer": "R Varian",
@@ -3194,7 +3194,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "3rd"
   },
   {
    "race_id": 955882,
@@ -3208,7 +3208,7 @@
    "score": 18,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "6/1",
+   "odds": "8/1",
    "jockey": "Rowan Scott",
    "jockey_claim": 0,
    "trainer": "T Davidson",
@@ -6926,7 +6926,7 @@
    "verdict": "A competitive event featuring 3 last time out winners. PALMS OASIS gets the verdict, having looked likely to win by much further than the eventual margin at Lingfield last time, though Lord Ragnar and Zambezi Shark both hold strong claims in opposition.",
    "runners_total": 5,
    "non_runners": [],
-   "settled": false,
+   "settled": true,
    "top_score": 22,
    "top_horse": "Zambezi Shark",
    "top_grade": "radar",
@@ -6951,8 +6951,8 @@
      "jockey": "Marco Ghiani",
      "jockey_claim": 0,
      "trainer": "S C Williams",
-     "odds": "11/4",
-     "odds_dec": 3.75,
+     "odds": "10/3",
+     "odds_dec": 4.333,
      "timeform_stars": 4,
      "commentary": "Built on his promising second at Wolverhampton (7f) 13 days ago when overcoming a slow break to win an 11-runner nursery (9/4) at Chelmsford City (7f) 29 days ago. Still unexposed on all-weather and he's a player despite 8 lb rise.",
      "history": {
@@ -7059,8 +7059,8 @@
       "jockey_claim": null,
       "comment": "Soon led, ridden and clear 1f out, ran on, comfortably"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 1
     },
     {
@@ -7081,8 +7081,8 @@
      "jockey": "Ross Coakley",
      "jockey_claim": 0,
      "trainer": "R Varian",
-     "odds": "5/2",
-     "odds_dec": 3.5,
+     "odds": "15/8",
+     "odds_dec": 2.875,
      "timeform_stars": 5,
      "commentary": "Oasis Dream colt who landed 6f novice here in November. Has improved for the step up to 7f at Wolverhampton, going close at Wolverhampton last month prior to doubling his tally in a 7-runner nursery at Lingfield 15 days ago. Leading player after 5 lb rise.",
      "history": {
@@ -7189,8 +7189,8 @@
       "jockey_claim": null,
       "comment": "Made all, ridden over 1f out, kept on inside final furlong, reduced lead towards finish, held on"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 2
     },
     {
@@ -7211,8 +7211,8 @@
      "jockey": "T Eaves",
      "jockey_claim": 0,
      "trainer": "P D Evans",
-     "odds": "11/2",
-     "odds_dec": 6.5,
+     "odds": "9/1",
+     "odds_dec": 10.0,
      "timeform_stars": 3,
      "commentary": "Level looks pretty well established but he ran well when second of 7 in 1m nursery here in October. Ran as well as he could after a slow break when 2 lengths fourth of 6 to Lord Ragnar in nursery (10/1) at Kempton (7f) 31 days ago. Probably vulnerable to progressive rivals again.",
      "history": {
@@ -7313,8 +7313,8 @@
       "jockey_claim": null,
       "comment": "Shifted left start, close up in rear, pushed along 2f out, stayed on but always held"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 3
     },
     {
@@ -7335,8 +7335,8 @@
      "jockey": "Rhys Clutterbuck",
      "jockey_claim": 0,
      "trainer": "E A L Dunlop",
-     "odds": "9/4",
-     "odds_dec": 3.25,
+     "odds": "15/8",
+     "odds_dec": 2.875,
      "timeform_stars": 4,
      "commentary": "Successful all-weather debut at Newcastle (7f) in June. Largely held form well in defeat subsequently before resuming winning ways in a 6-runner nursery at Wolverhampton (6f) in November. Showed a good attitude to follow up at Kempton (7f) last month and he can go well again from only 2 lb higher.",
      "history": {
@@ -7431,8 +7431,8 @@
       "jockey_claim": null,
       "comment": "Prominent on inner, ridden well over 1f out, stayed on well to press leader final 110yds, led post"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 4
     },
     {
@@ -7457,8 +7457,8 @@
      "jockey": "L Morris",
      "jockey_claim": 0,
      "trainer": "M Botti",
-     "odds": "10/1",
-     "odds_dec": 11.0,
+     "odds": "12/1",
+     "odds_dec": 13.0,
      "timeform_stars": 2,
      "commentary": "Suited by a well-run race when winning a maiden at Wolverhampton in July. Good second over 6f here in November and didn't get the cleanest of passages when fifth of 6 in nursery at Wolverhampton (7f) 6 days ago. Still to prove she stays this far, though.",
      "history": {
@@ -7547,8 +7547,8 @@
       "jockey_claim": null,
       "comment": "Held up in rear, pushed along halfway, waiting for room over 2f, outpaced over 1f out, weakened inside final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 5
     }
    ]
@@ -7593,8 +7593,8 @@
      "jockey": "Mark Winn",
      "jockey_claim": 0,
      "trainer": "P D Niven",
-     "odds": "13/2",
-     "odds_dec": 7.5,
+     "odds": "10/1",
+     "odds_dec": 11.0,
      "timeform_stars": 3,
      "commentary": "C&D winner who returned to form to score over 6f here in October. Hard to knock his consistency in defeat since, running right up to his best when edged out over C&D 3 weeks ago. Mark has crept back up as a result, which may leave him vulnerable to a couple.",
      "history": {
@@ -7727,8 +7727,8 @@
      "jockey": "Charlie Tucker",
      "jockey_claim": 7,
      "trainer": "A W Carroll",
-     "odds": "9/4",
-     "odds_dec": 3.25,
+     "odds": "5/1",
+     "odds_dec": 6.0,
      "timeform_stars": 4,
      "commentary": "Not long with this yard and he's really found his feet since blinkers went back on, bringing up a quick-fire hat-trick with a bit to spare at Southwell (5f) 16 days ago. This asks more on the back of highest weight rise yet but respected given he's in top form.",
      "history": {
@@ -7867,8 +7867,8 @@
      "jockey": "K T O'Neill",
      "jockey_claim": 0,
      "trainer": "P T Midgley",
-     "odds": "16/1",
-     "odds_dec": 17.0,
+     "odds": "28/1",
+     "odds_dec": 29.0,
      "timeform_stars": 3,
      "commentary": "Three-time C&D winner who ended a losing run at Nottingham (5f) in May. More miss than hit in recent months, returning from a breathing operation when only sixth of 7 in handicap at Southwell (5f) 16 days ago. Cheekpieces applied now and assessor has given him a chance if stepping forward.",
      "history": {
@@ -7991,8 +7991,8 @@
      "jockey": "Rowan Scott",
      "jockey_claim": 0,
      "trainer": "T Davidson",
-     "odds": "6/1",
-     "odds_dec": 7.0,
+     "odds": "8/1",
+     "odds_dec": 9.0,
      "timeform_stars": 3,
      "commentary": "Three-time C&D winner who scored twice at Catterick last summer and bounced back from some below-par efforts when finishing ½-length second of 13 to Paddy's Day in C&D handicap 14 days ago. 2 lb better off with that rival here but not certain to be in the same form.",
      "history": {
@@ -8115,8 +8115,8 @@
      "jockey": "Greg Fairley",
      "jockey_claim": 0,
      "trainer": "I Jardine",
-     "odds": "10/1",
-     "odds_dec": 11.0,
+     "odds": "17/2",
+     "odds_dec": 9.5,
      "timeform_stars": 3,
      "commentary": "Form proved mixed on turf for Ben Haslam last year but with blinkers tried (discarded here), wasn't seen to best effect starting out for new yard when fifth in a C&D handicap 3 weeks ago (short of room from 2f out). Lurking on a dangerous mark if he can build on that run.",
      "history": {
@@ -8255,8 +8255,8 @@
      "jockey": "Tom Kiely-Marshall",
      "jockey_claim": 3,
      "trainer": "Miss L A Perratt",
-     "odds": "10/1",
-     "odds_dec": 11.0,
+     "odds": "15/2",
+     "odds_dec": 8.5,
      "timeform_stars": 3,
      "commentary": "Stepped forward from his stable debut effort when winning at Hamilton in August. Form has been mixed since, albeit not seen to best effect in a race with no pace on when sixth of 9 in 6f handicap here 3 weeks ago. Has edged back down to last winning mark and he's unexposed at the minimum trip.",
      "history": {
@@ -8383,8 +8383,8 @@
      "jockey": "Lauren Young",
      "jockey_claim": 5,
      "trainer": "J S Goldie",
-     "odds": "10/1",
-     "odds_dec": 11.0,
+     "odds": "5/1",
+     "odds_dec": 6.0,
      "timeform_stars": 3,
      "commentary": "Not long with current stable when opening account at Ayr in May. Hard to knock his consistency in defeat since and shaped promisingly despite the trip looking inadequate when fourth behind Paddy's Day over C&D 2 weeks ago. Longer trips around here may prove more suitable, though.",
      "history": {
@@ -8511,8 +8511,8 @@
      "jockey": "Alex Jary",
      "jockey_claim": 3,
      "trainer": "N Tinkler",
-     "odds": "7/2",
-     "odds_dec": 4.5,
+     "odds": "9/4",
+     "odds_dec": 3.25,
      "timeform_stars": 5,
      "commentary": "7-y-o who is prolific around here, returning to form as he recorded an eighth C&D success 2 weeks ago by ½ length from Our Absent Friends. Remains feasibly treated on the back of a 3 lb rise and definite claims in follow-up bid.",
      "history": {
@@ -8647,8 +8647,8 @@
      "jockey": "Warren Fentiman",
      "jockey_claim": 3,
      "trainer": "Olly Williams",
-     "odds": "50/1",
-     "odds_dec": 51.0,
+     "odds": "33/1",
+     "odds_dec": 34.0,
      "timeform_stars": 2,
      "commentary": "Kept busy during 2026, producing a career best to record his fifth win of the year at Leicester (5f, heavy) in October. However, the handicapper has looked in charge since, including on all-weather more recently.",
      "history": {
@@ -8783,8 +8783,8 @@
      "jockey": "A Mullen",
      "jockey_claim": 0,
      "trainer": "I Jardine",
-     "odds": "20/1",
-     "odds_dec": 21.0,
+     "odds": "16/1",
+     "odds_dec": 17.0,
      "timeform_stars": 3,
      "commentary": "Much improved this year, winning 5 times (3 coming over C&D). Operating some way below best when last seen in the autumn, again proving very headstrong when last of 11 over C&D in October. Mark is steadily easing but she'll need to settle better returning from a break.",
      "history": {
