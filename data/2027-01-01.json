@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2027-01-01",
  "date_long": "Friday 1 January 2027",
- "generated_at": "2027-01-01T17:02:11+00:00",
+ "generated_at": "2027-01-01T17:32:50+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Newcastle",
@@ -371,7 +371,7 @@
    "score": 33,
    "grade": "live",
    "grade_label": "Live improver",
-   "odds": "5/1",
+   "odds": "7/2",
    "jockey": "Rhys Elliott",
    "jockey_claim": 0,
    "trainer": "M Dods",
@@ -1733,7 +1733,7 @@
    "score": 23,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "9/2",
+   "odds": "3/1",
    "jockey": "Ashley Lewis",
    "jockey_claim": 0,
    "trainer": "K Scott",
@@ -2861,7 +2861,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "2nd"
   },
   {
    "race_id": 955891,
@@ -15899,7 +15899,7 @@
    "verdict": "UNCLE SAM has thrived with cheekpieces refitted in recent months, never looking seriously troubled once hitting the front when making it 3 wins from his last 4 starts over C&D 2 weeks ago. He's a major player again from 2 lb higher, with recent C&D second Golden Havana and Ay Gee Ell heading up the dangers.",
    "runners_total": 8,
    "non_runners": [],
-   "settled": false,
+   "settled": true,
    "top_score": 21,
    "top_horse": "Uncle Sam",
    "top_grade": "radar",
@@ -16036,8 +16036,8 @@
       "jockey_claim": null,
       "comment": "Chased leaders, pushed along 2f out, ridden and led over 1f out, kept on strongly"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 1
     },
     {
@@ -16172,8 +16172,8 @@
       "jockey_claim": null,
       "comment": "Went to post early, led, headed over 2f out and beaten"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 2
     },
     {
@@ -16312,8 +16312,8 @@
       "jockey_claim": null,
       "comment": "Chased leaders, pushed along 2f out, no impression"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 3
     },
     {
@@ -16436,8 +16436,8 @@
       "jockey_claim": null,
       "comment": "Chased leaders, pushed along 2f out, no extra final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 4
     },
     {
@@ -16554,8 +16554,8 @@
       "jockey_claim": null,
       "comment": "Towards rear, never showed"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 5
     },
     {
@@ -16676,8 +16676,8 @@
       "jockey_claim": null,
       "comment": "Midfield, ridden over 2f out, weakened over 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "7th",
+     "today_pos": 7,
      "rank": 6
     },
     {
@@ -16792,8 +16792,8 @@
       "jockey_claim": null,
       "comment": "Prominent, ridden to lead over 1f out, kept on well inside final furlong, headed and no extra towards finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 7
     },
     {
@@ -16926,8 +16926,8 @@
       "jockey_claim": null,
       "comment": "Early pace, led, headed after 1f, ridden 3f out, weakened quickly over 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "8th",
+     "today_pos": 8,
      "rank": 8
     }
    ]
@@ -16978,8 +16978,8 @@
      "jockey": "Rhys Elliott",
      "jockey_claim": 0,
      "trainer": "M Dods",
-     "odds": "5/1",
-     "odds_dec": 6.0,
+     "odds": "7/2",
+     "odds_dec": 4.5,
      "timeform_stars": 3,
      "commentary": "Front runner who scored for the second time in 2026 over 6f here in November. Best effort since when runner-up to Auntie Jo here on Wednesday and has a rare go over 5f now.",
      "history": {
@@ -17118,8 +17118,8 @@
      "jockey": "Ashley Lewis",
      "jockey_claim": 0,
      "trainer": "K Scott",
-     "odds": "9/2",
-     "odds_dec": 5.5,
+     "odds": "3/1",
+     "odds_dec": 4.0,
      "timeform_stars": 3,
      "commentary": "Dual C&D winner, the latest coming in June on final outing for David O'Meara. Has gradually found her feet for current connections and very much back on the up with a clear-cut success over 6f here on Wednesday evening.",
      "history": {
@@ -17258,8 +17258,8 @@
      "jockey": "Warren Fentiman",
      "jockey_claim": 0,
      "trainer": "Mrs R Carr",
-     "odds": "7/1",
-     "odds_dec": 8.0,
+     "odds": "7/2",
+     "odds_dec": 4.5,
      "timeform_stars": 4,
      "commentary": "Losing run is mounting up but his mark reflects that and best effort since joining present stable when second over 6f here in November. Not replicated that in 2 starts since but a return to more prominent tactics can help dropped to 5f with blinkers now reached for.",
      "history": {
@@ -17386,8 +17386,8 @@
      "jockey": "Tom Kiely-Marshall",
      "jockey_claim": 0,
      "trainer": "Miss J A Camacho",
-     "odds": "13/8",
-     "odds_dec": 2.625,
+     "odds": "9/2",
+     "odds_dec": 5.5,
      "timeform_stars": 5,
      "commentary": "Struggling for form in the autumn but eased in weights/back down in trip, landed a gamble in resounding fashion over C&D 4 weeks ago, produced to lead last ½f and driven clear. 7 lb higher now but manner of that victory means he commands serious respect again.",
      "history": {
@@ -17520,8 +17520,8 @@
      "jockey": "Jake Dickson",
      "jockey_claim": 3,
      "trainer": "P A Kirby",
-     "odds": "8/1",
-     "odds_dec": 9.0,
+     "odds": "6/1",
+     "odds_dec": 7.0,
      "timeform_stars": 3,
      "commentary": "Made a positive start for current yard, scoring twice over C&D in the autumn. Likely found return to 6f against him here latest and better now expected.",
      "history": {
@@ -17774,8 +17774,8 @@
      "jockey": "Jack Nicholls",
      "jockey_claim": 0,
      "trainer": "I Jardine",
-     "odds": "6/1",
-     "odds_dec": 7.0,
+     "odds": "9/1",
+     "odds_dec": 10.0,
      "timeform_stars": 3,
      "commentary": "Free-going sort who is on a losing run and shaped with some encouragement when fourth at Southwell (6f) in October, although never threatened in pair of 5f Musselburgh handicaps to end the turf season. Mark has fallen further but not the easiest to catch right.",
      "history": {
