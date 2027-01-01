@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2027-01-01",
  "date_long": "Friday 1 January 2027",
- "generated_at": "2027-01-01T13:01:57+00:00",
+ "generated_at": "2027-01-01T14:01:57+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Newcastle",
@@ -10,7 +10,7 @@
  ],
  "counts": {
   "races": 12,
-  "runners": 111,
+  "runners": 110,
   "flagged": 32,
   "live_plus": 6,
   "races_flagged": 11,
@@ -21,7 +21,7 @@
   "by_grade": {
    "live": 6,
    "radar": 26,
-   "thin": 62,
+   "thin": 61,
    "watch": 17
   }
  },
@@ -490,7 +490,7 @@
    "score": 32,
    "grade": "live",
    "grade_label": "Live improver",
-   "odds": "7/1",
+   "odds": "5/1",
    "jockey": "Lauren Young",
    "jockey_claim": 5,
    "trainer": "J S Goldie",
@@ -577,7 +577,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "5th"
   },
   {
    "race_id": 955884,
@@ -817,7 +817,7 @@
    "score": 26,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "6/1",
+   "odds": "14/1",
    "jockey": "Ryan Sexton",
    "jockey_claim": 0,
    "trainer": "Miss J A Camacho",
@@ -916,7 +916,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "6th"
   },
   {
    "race_id": 955890,
@@ -1513,7 +1513,7 @@
    "score": 23,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "14/1",
+   "odds": "3/1",
    "jockey": "Cieren Fallon",
    "jockey_claim": 0,
    "trainer": "D O'Meara",
@@ -1852,7 +1852,7 @@
    "score": 22,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "5/2",
+   "odds": "10/3",
    "jockey": "Kaiya Fraser",
    "jockey_claim": 0,
    "trainer": "T Ward",
@@ -1951,7 +1951,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "3rd"
   },
   {
    "race_id": 955889,
@@ -3641,7 +3641,7 @@
    "verdict": "GEO had a few of today's rivals behind her in a bigger field over C&D last month and she'll take a bit of stopping if in the same form. Thriving front runner Rory's Gold is second choice ahead of Haveyoumissedme.",
    "runners_total": 7,
    "non_runners": [],
-   "settled": false,
+   "settled": true,
    "top_score": 32,
    "top_horse": "Humble Spark",
    "top_grade": "live",
@@ -3670,8 +3670,8 @@
      "jockey": "Lauren Young",
      "jockey_claim": 5,
      "trainer": "J S Goldie",
-     "odds": "7/1",
-     "odds_dec": 8.0,
+     "odds": "5/1",
+     "odds_dec": 6.0,
      "timeform_stars": 3,
      "commentary": "Three-time C&D winner. Also successful over 12.5f here in November. Respectable fifth of 14 in C&D handicap 20 days ago but reopposing stablemate Geo holds him on that form.",
      "history": {
@@ -3766,8 +3766,8 @@
       "jockey_claim": null,
       "comment": "Steadied in rear, headway well over 3f out, denied clear run 2f out, pushed along over 1f out and stayed on, never nearer"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 1
     },
     {
@@ -3792,8 +3792,8 @@
      "jockey": "Ryan Sexton",
      "jockey_claim": 0,
      "trainer": "Miss J A Camacho",
-     "odds": "6/1",
-     "odds_dec": 7.0,
+     "odds": "14/1",
+     "odds_dec": 15.0,
      "timeform_stars": 3,
      "commentary": "Course winner. It's now 15 runs since he last tasted success in 2025 but has run well to place over C&D on his most recent 3 outings.",
      "history": {
@@ -3900,8 +3900,8 @@
       "jockey_claim": null,
       "comment": "Keen, prominent, headway to lead over 2f out, soon headed but remained prominent, ridden over 1f out, kept on inside final furlong, took second post"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 2
     },
     {
@@ -3922,8 +3922,8 @@
      "jockey": "Amie Waugh",
      "jockey_claim": 3,
      "trainer": "S Waugh",
-     "odds": "5/2",
-     "odds_dec": 3.5,
+     "odds": "4/1",
+     "odds_dec": 5.0,
      "timeform_stars": 4,
      "commentary": "Front runner with a good record of late, including a career best to score by 3 lengths over this trip a fortnight ago. Raised 5 lb but merits plenty of respect in current mood.",
      "history": {
@@ -4024,8 +4024,8 @@
       "jockey_claim": null,
       "comment": "Made all, pushed along 2f out, forged away 1f out, readily"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 3
     },
     {
@@ -4046,8 +4046,8 @@
      "jockey": "P Mulrennan",
      "jockey_claim": 0,
      "trainer": "J S Goldie",
-     "odds": "3/1",
-     "odds_dec": 4.0,
+     "odds": "9/4",
+     "odds_dec": 3.25,
      "timeform_stars": 5,
      "commentary": "Consistent filly who gained a second win of 2026 at Ayr in September. Good close second of 14 over C&D 3 weeks ago. Looks well treated off just 1 lb higher.",
      "history": {
@@ -4142,8 +4142,8 @@
       "jockey_claim": null,
       "comment": "Went to post early, mid-division, pushed along and improved 3f out, led 2f out, faced challenge final furlong, battled on, headed narrowly towards finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 4
     },
     {
@@ -4272,8 +4272,8 @@
       "jockey_claim": null,
       "comment": "Rear mid-division, pushed along and headway well over 3f out, pressed leaders 2f out, soon drifted right and stayed on one pace"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 5
     },
     {
@@ -4294,8 +4294,8 @@
      "jockey": "Shane Gray",
      "jockey_claim": 0,
      "trainer": "S England",
-     "odds": "25/1",
-     "odds_dec": 26.0,
+     "odds": "11/1",
+     "odds_dec": 12.0,
      "timeform_stars": 3,
      "commentary": "Third win of a productive first half of 2026 when overcoming a pace bias at Windsor in June. Sold from Ross Burdon for 46,000 gns after finishing second at Newmarket later that month. Better effort on all-weather for new yard when seventh of 14 over C&D latest but some of these were ahead of him.",
      "history": {
@@ -4396,8 +4396,8 @@
       "jockey_claim": null,
       "comment": "Front mid-division, pushed along 3f out, no headway"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "7th",
+     "today_pos": 7,
      "rank": 6
     },
     {
@@ -4422,8 +4422,8 @@
      "jockey": "Dylan Hogan",
      "jockey_claim": 0,
      "trainer": "P Morris",
-     "odds": "6/1",
-     "odds_dec": 7.0,
+     "odds": "11/2",
+     "odds_dec": 6.5,
      "timeform_stars": 3,
      "commentary": "Consistent C&D winner who arrives in fine heart. Landed third win of 2026 at Southwell at the start of December and has posted 2 creditable efforts over this C&D since. Likely to be on the premises again.",
      "history": {
@@ -4524,8 +4524,8 @@
       "jockey_claim": null,
       "comment": "Held up in rear, pushed along 3f out, headway entering final furlong, went third inside final 110yds, never nearer"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 7
     }
    ]
@@ -4543,9 +4543,10 @@
    "going": "Standard",
    "surface": "ALLWEATHER",
    "verdict": "A few with chances but BINTNASEEFA has improved with each of her 3 runs and starts life in handicaps off an attractive mark so looks the way to go here. Recent Kempton scorer Darn Hot Dame is next on the list with Melody De Vega and Sibling Rivelry also in the picture.",
-   "runners_total": 8,
+   "runners_total": 7,
    "non_runners": [
-    "Bintnaseefa"
+    "Bintnaseefa",
+    "Allaire"
    ],
    "settled": false,
    "top_score": 23,
@@ -4572,8 +4573,8 @@
      "jockey": "Cieren Fallon",
      "jockey_claim": 0,
      "trainer": "D O'Meara",
-     "odds": "14/1",
-     "odds_dec": 15.0,
+     "odds": "3/1",
+     "odds_dec": 4.0,
      "timeform_stars": 3,
      "commentary": "Won a pair of 4-runner novices on first 2 starts last year. Good third at Goodwood in October but a below-par sixth of 10 in handicap at Catterick (1½m, heavy) since. Needs to get back on track on tapeta debut after a break.",
      "history": {
@@ -4708,8 +4709,8 @@
      "jockey": "Kaiya Fraser",
      "jockey_claim": 0,
      "trainer": "T Ward",
-     "odds": "5/2",
-     "odds_dec": 3.5,
+     "odds": "10/3",
+     "odds_dec": 4.333,
      "timeform_stars": 4,
      "commentary": "Off 5 months but doubled her career tally in 13-runner handicap at Kempton (11f) last month. Up 5 lb but well on top at the finish there so very much one to consider.",
      "history": {
@@ -4816,8 +4817,8 @@
       "jockey_claim": null,
       "comment": "Front mid-division, headway over 2f out, led approaching final furlong and ridden, ran on well"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 2
     },
     {
@@ -4838,8 +4839,8 @@
      "jockey": "Isobelle Chalmers",
      "jockey_claim": 7,
      "trainer": "J Insole",
-     "odds": "9/2",
-     "odds_dec": 5.5,
+     "odds": "13/2",
+     "odds_dec": 7.5,
      "timeform_stars": 3,
      "commentary": "Got off the mark at Leicester (1¼m) in July. Tailed off on second start for Tom Ward here in October but back on track having rejoined former yard with second of 5 in handicap at Wolverhampton (9.5f) 10 days ago. In the mix.",
      "history": {
@@ -4940,8 +4941,8 @@
       "jockey_claim": null,
       "comment": "Edged right start, held up in touch, effort over 1f out, went second inside final furlong, not threaten winner, kept on"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 3
     },
     {
@@ -4966,8 +4967,8 @@
      "jockey": "George Bass",
      "jockey_claim": 0,
      "trainer": "J Channon",
-     "odds": "12/1",
-     "odds_dec": 13.0,
+     "odds": "7/1",
+     "odds_dec": 8.0,
      "timeform_stars": 3,
      "commentary": "Maiden winner at Kempton (11f) for Andrew Balding in January. Has posted solid efforts for new yard on her last 2 runs, fifth of 8 over C&D 2 weeks ago. Not out of things with cheekpieces added for the first time.",
      "history": {
@@ -5096,8 +5097,8 @@
      "jockey": "George Wood",
      "jockey_claim": 0,
      "trainer": "R Spencer",
-     "odds": "12/1",
-     "odds_dec": 13.0,
+     "odds": "9/1",
+     "odds_dec": 10.0,
      "timeform_stars": 3,
      "commentary": "Good second in novice at Newcastle on her belated return in November and possibly found the run coming too soon when fourth of 9 in novice here (1½m) after. Much respected after a break now going into handicaps.",
      "history": {
@@ -5198,8 +5199,8 @@
       "jockey_claim": null,
       "comment": "Wore hood to post, led, headed but remained prominent after 1f, ridden over 2f out, plugged on inside final furlong, soon no extra"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 5
     },
     {
@@ -5224,8 +5225,8 @@
      "jockey": "Lewis Edmunds",
      "jockey_claim": 0,
      "trainer": "W Muir & C Grassick",
-     "odds": "12/1",
-     "odds_dec": 13.0,
+     "odds": "6/1",
+     "odds_dec": 7.0,
      "timeform_stars": 3,
      "commentary": "C&D winner who added to her tally at Kempton (11f) in February. Hard to fault her consistency since but she's been off since a solid fourth at Kempton (1½m) in June.",
      "history": {
@@ -5338,8 +5339,8 @@
       "jockey_claim": null,
       "comment": "Steadied start, held up towards rear, hung right and not much room over 2f out, soon switched left, headway over 1f out, went fourth inside final furlong, never dangerous"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 6
     },
     {
@@ -5364,8 +5365,8 @@
      "jockey": "Jack Dace",
      "jockey_claim": 5,
      "trainer": "D M Simcock",
-     "odds": "8/1",
-     "odds_dec": 9.0,
+     "odds": "11/2",
+     "odds_dec": 6.5,
      "timeform_stars": 3,
      "commentary": "Course winner who also scored at Lingfield in September. Not seen to ideal effect when fourth of 5 in handicap at Wolverhampton (9.5f) 10 days ago. This consistent sort can bounce back with cheekpieces added.",
      "history": {
@@ -5466,121 +5467,9 @@
       "jockey_claim": null,
       "comment": "Chased leaders, effort over 1f out, unable to get on terms"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 7
-    },
-    {
-     "horse": "Allaire",
-     "slug": "allaire",
-     "cloth": 8,
-     "draw": 5,
-     "age": 4,
-     "form": "263326-",
-     "days": 45,
-     "status": "RUNNER",
-     "doubtful": false,
-     "weight": "9-2",
-     "weight_lbs": 128,
-     "headgear": [],
-     "headgear_codes": [],
-     "official_rating": 70,
-     "jockey": "Callum Hutchinson",
-     "jockey_claim": 0,
-     "trainer": "A M Balding",
-     "odds": "12/1",
-     "odds_dec": 13.0,
-     "timeform_stars": 3,
-     "commentary": "In good form without winning until only sixth of 9 in novice here (1½m) 45 days ago. The sort to bounce back now going into handicaps.",
-     "history": {
-      "course_distance_wins": 0,
-      "course_wins": 0,
-      "distance_wins": 0
-     },
-     "score": 3,
-     "grade": "thin",
-     "grade_label": "Thin case",
-     "flagged": false,
-     "factors": [
-      {
-       "kind": "trip",
-       "label": "Distance drop",
-       "points": 11,
-       "detail": "-0.96f today (1m 4f 14y → 1m 3f 23y)"
-      },
-      {
-       "kind": "class",
-       "label": "Class / handicap mark",
-       "points": -2,
-       "detail": "Class rise Cl3 → Cl4; OR 72 → 70 (-2)"
-      },
-      {
-       "kind": "note",
-       "label": "Weakened / one pace",
-       "points": -6,
-       "detail": "weakened"
-      }
-     ],
-     "changes": {
-      "trip": {
-       "delta_f": -0.96,
-       "drop_f": 0.96,
-       "direction": "drop",
-       "label": "Drops 0.96f",
-       "today": "1m 3f 23y",
-       "last": "1m 4f 14y"
-      },
-      "claim": {
-       "unavailable": true,
-       "label": "Last jockey's allowance unavailable",
-       "today": 0,
-       "last": null,
-       "delta": null
-      },
-      "weight": {
-       "today": "9-2",
-       "last": "9-2",
-       "delta_lbs": 0,
-       "label": "Same weight"
-      },
-      "class": {
-       "today": "4",
-       "last": "3",
-       "delta": 1,
-       "label": "Cl4 (up from Cl3)"
-      },
-      "mark": {
-       "today": 70,
-       "last": 72,
-       "delta": -2,
-       "label": "OR 70 (-2 vs last time)"
-      },
-      "flat_prev": true
-     },
-     "last_run": {
-      "date": "2026-11-17",
-      "days_ago": 45,
-      "course": "Southwell",
-      "distance": "1m 4f 14y",
-      "distance_f": 12.06,
-      "race_name": "AWC Season 14 Has Begun Fillies' Novice Stakes (GBB/GBBPlus Race)",
-      "class": "3",
-      "run_type": "FLAT",
-      "going": "Standard",
-      "position": 6,
-      "runners": 9,
-      "result": "6th",
-      "odds": "13/2",
-      "odds_dec": 7.5,
-      "weight": "9-2",
-      "bha": 72,
-      "jockey": "",
-      "jockey_claim": null,
-      "comment": "Wore hood to post, raced in touch tracking leaders, ridden over 2f out, weakened over 1f out"
-     },
-     "today_result": "",
-     "today_pos": 0,
-     "rank": 8
     }
    ]
   },
