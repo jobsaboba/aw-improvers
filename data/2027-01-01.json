@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2027-01-01",
  "date_long": "Friday 1 January 2027",
- "generated_at": "2027-01-01T14:01:57+00:00",
+ "generated_at": "2027-01-01T14:32:09+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Newcastle",
@@ -5488,7 +5488,7 @@
    "verdict": "The style of HABARI's recent Southwell success suggests he may be able to cope with a 5 lb rise. Spirit of Nature shaped better than the result over 1¼m here last time and his 2 C&D visits prior to that resulted in good in-frame efforts. Prince Achille is next on the list.",
    "runners_total": 12,
    "non_runners": [],
-   "settled": false,
+   "settled": true,
    "top_score": 8,
    "top_horse": "Angelardo",
    "top_grade": "thin",
@@ -5513,8 +5513,8 @@
      "jockey": "Mark Winn",
      "jockey_claim": 0,
      "trainer": "L Bailey",
-     "odds": "20/1",
-     "odds_dec": 21.0,
+     "odds": "28/1",
+     "odds_dec": 29.0,
      "timeform_stars": 2,
      "commentary": "Off the mark over 2m here in March but mixed record since, finishing tailed off on his last 2 outings.",
      "history": {
@@ -5621,8 +5621,8 @@
       "jockey_claim": null,
       "comment": "Raced in rear of mid-division, never on terms"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 1
     },
     {
@@ -5647,8 +5647,8 @@
      "jockey": "Lexie Clarkson",
      "jockey_claim": 7,
      "trainer": "T Davidson",
-     "odds": "14/1",
-     "odds_dec": 15.0,
+     "odds": "25/1",
+     "odds_dec": 26.0,
      "timeform_stars": 2,
      "commentary": "Fair maiden in Ireland for John Joseph Murphy. Yet to offer much for current yard, including finishing sixth of 10 at Musselburgh (12.5f) when last seen 8 weeks ago.",
      "history": {
@@ -5731,8 +5731,8 @@
       "jockey_claim": null,
       "comment": "Slowly away, in rear, plugged on, no real progress"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 2
     },
     {
@@ -5753,8 +5753,8 @@
      "jockey": "J Garritty",
      "jockey_claim": 0,
      "trainer": "Jedd O'Keeffe",
-     "odds": "4/1",
-     "odds_dec": 5.0,
+     "odds": "9/1",
+     "odds_dec": 10.0,
      "timeform_stars": 3,
      "commentary": "Five-time course winner who has gone a while without a success but recent all-weather efforts have been creditable, finishing third of 9 over C&D on latest outing 6 weeks ago.",
      "history": {
@@ -5855,8 +5855,8 @@
       "jockey_claim": null,
       "comment": "Midfield, ridden 3f out, headway over 1f out, ran on"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 3
     },
     {
@@ -5881,8 +5881,8 @@
      "jockey": "Paddy Bradley",
      "jockey_claim": 0,
      "trainer": "R Menzies",
-     "odds": "16/1",
-     "odds_dec": 17.0,
+     "odds": "10/1",
+     "odds_dec": 11.0,
      "timeform_stars": 3,
      "commentary": "C&D winner. Well held when last seen on the Flat in October but has been runner-up over hurdles twice since, including at Sedgefield 10 days ago.",
      "history": {
@@ -5965,8 +5965,8 @@
       "jockey_claim": null,
       "comment": "Tracked leaders, led 2 out and ridden, headed before last, stayed on one pace"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 4
     },
     {
@@ -5987,8 +5987,8 @@
      "jockey": "A Mullen",
      "jockey_claim": 0,
      "trainer": "C Grant",
-     "odds": "25/1",
-     "odds_dec": 26.0,
+     "odds": "33/1",
+     "odds_dec": 34.0,
      "timeform_stars": 2,
      "commentary": "Lightly-raced maiden. Eighth of 12 in handicap (20/1) at Southwell (11f) 24 days ago. Others are more persuasive.",
      "history": {
@@ -6077,8 +6077,8 @@
       "jockey_claim": null,
       "comment": "Mid-division, hung left over 2f out and beaten"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "7th",
+     "today_pos": 7,
      "rank": 5
     },
     {
@@ -6103,8 +6103,8 @@
      "jockey": "K T O'Neill",
      "jockey_claim": 0,
      "trainer": "P T Midgley",
-     "odds": "14/1",
-     "odds_dec": 15.0,
+     "odds": "25/1",
+     "odds_dec": 26.0,
      "timeform_stars": 2,
      "commentary": "2m turf winner for Jedd O'Keeffe in summer 2025. Also placed twice on turf for this yard last summer but hard to be encouraged by recent hurdle efforts ahead of this return to the Flat. Visored first time.",
      "history": {
@@ -6169,8 +6169,8 @@
       "jockey_claim": null,
       "comment": "Towards rear, not fluent 5th, ridden and lost touch before 3 out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "10th",
+     "today_pos": 10,
      "rank": 6
     },
     {
@@ -6191,8 +6191,8 @@
      "jockey": "Shane Gray",
      "jockey_claim": 0,
      "trainer": "D Bourke",
-     "odds": "3/1",
-     "odds_dec": 4.0,
+     "odds": "11/4",
+     "odds_dec": 3.75,
      "timeform_stars": 5,
      "commentary": "Attracted support and left previous efforts for this yard behind when seeing off 12 rivals at Southwell (11f) 16 days ago. Well on top at the finish and a 5 lb rise may not stop him.",
      "history": {
@@ -6293,8 +6293,8 @@
       "jockey_claim": null,
       "comment": "Towards rear, pushed along and outpaced 3f out, ridden and headway 2f out, strong run and hung left inside final furlong, led 110yds out, cosily"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 7
     },
     {
@@ -6315,8 +6315,8 @@
      "jockey": "Oliver Stammers",
      "jockey_claim": 0,
      "trainer": "Grant Tuer",
-     "odds": "10/3",
-     "odds_dec": 4.333,
+     "odds": "9/4",
+     "odds_dec": 3.25,
      "timeform_stars": 3,
      "commentary": "Went close off his reduced mark over 1m at Southwell in November. Back in that sort of form when third of 7 here (1m) 13 days ago. 7/4 favourite but could only manage a respectable third of 6 over C&D on Wednesday.",
      "history": {
@@ -6423,8 +6423,8 @@
       "jockey_claim": 0,
       "comment": "Held up in touch, headway to chase winner over 2f out, no impression from over 1f out, lost second towards finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "9th",
+     "today_pos": 9,
      "rank": 8
     },
     {
@@ -6449,8 +6449,8 @@
      "jockey": "Joanna Mason",
      "jockey_claim": 0,
      "trainer": "B Ellison",
-     "odds": "8/1",
-     "odds_dec": 9.0,
+     "odds": "13/2",
+     "odds_dec": 7.5,
      "timeform_stars": 3,
      "commentary": "Fit from hurdling, creditable fifth of 10 at Southwell (11f) 29 days ago but needed to see more to make her of serious interest.",
      "history": {
@@ -6551,8 +6551,8 @@
       "jockey_claim": null,
       "comment": "Close up tracking leaders, pushed along over 3f out, ran on same pace inside final furlong, lost fourth towards finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 9
     },
     {
@@ -6573,8 +6573,8 @@
      "jockey": "P Mulrennan",
      "jockey_claim": 0,
      "trainer": "J S Goldie",
-     "odds": "12/1",
-     "odds_dec": 13.0,
+     "odds": "16/1",
+     "odds_dec": 17.0,
      "timeform_stars": 3,
      "commentary": "Course winner who rattled off a quick-fire turf hat-trick in May. Not disgraced when seventh of 11at this course over 1¼m 39 days ago and being eased another 2 lb can only help now stepping back up in trip.",
      "history": {
@@ -6669,8 +6669,8 @@
       "jockey_claim": null,
       "comment": "Prominent, led over 2f out, headed 2f out, faded inside final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "11th",
+     "today_pos": 11,
      "rank": 10
     },
     {
@@ -6691,8 +6691,8 @@
      "jockey": "Lauren Young",
      "jockey_claim": 5,
      "trainer": "J S Goldie",
-     "odds": "14/1",
-     "odds_dec": 15.0,
+     "odds": "13/2",
+     "odds_dec": 7.5,
      "timeform_stars": 4,
      "commentary": "Low-mileage maiden who went close over C&D in September. Similar form when fourth here in November and had excuses over 1¼m since. One to consider.",
      "history": {
@@ -6781,8 +6781,8 @@
       "jockey_claim": null,
       "comment": "Raced in rear of mid-division, shaken up over 1f out, switched left and ran on inside final furlong, no impression on leaders towards finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "12th",
+     "today_pos": 12,
      "rank": 11
     },
     {
@@ -6803,8 +6803,8 @@
      "jockey": "Rhys Elliott",
      "jockey_claim": 3,
      "trainer": "J S Goldie",
-     "odds": "25/1",
-     "odds_dec": 26.0,
+     "odds": "50/1",
+     "odds_dec": 51.0,
      "timeform_stars": 2,
      "commentary": "Course winner. Last success came over 11f at Hamilton in June. Also second there in August but well beaten back on all-weather here last time.",
      "history": {
@@ -6905,8 +6905,8 @@
       "jockey_claim": null,
       "comment": "Always in rear"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "8th",
+     "today_pos": 8,
      "rank": 12
     }
    ]
