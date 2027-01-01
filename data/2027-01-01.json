@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2027-01-01",
  "date_long": "Friday 1 January 2027",
- "generated_at": "2027-01-01T16:02:10+00:00",
+ "generated_at": "2027-01-01T16:32:32+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Newcastle",
@@ -39,7 +39,7 @@
    "grade": "live",
    "grade_label": "Live improver",
    "odds": "10/1",
-   "jockey": "Cieren Fallon",
+   "jockey": "Edward Greatrex",
    "jockey_claim": 0,
    "trainer": "P J McBride",
    "last_run": {
@@ -357,7 +357,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "8th"
   },
   {
    "race_id": 956308,
@@ -591,7 +591,7 @@
    "score": 31,
    "grade": "live",
    "grade_label": "Live improver",
-   "odds": "13/2",
+   "odds": "18/1",
    "jockey": "Paddy Bradley",
    "jockey_claim": 0,
    "trainer": "Miss L A Perratt",
@@ -1273,7 +1273,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "9th"
   },
   {
    "race_id": 955891,
@@ -1392,7 +1392,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "10th"
   },
   {
    "race_id": 955890,
@@ -2296,7 +2296,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "8th"
   },
   {
    "race_id": 955892,
@@ -2530,7 +2530,7 @@
    "score": 21,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "5/1",
+   "odds": "11/2",
    "jockey": "C Lee",
    "jockey_claim": 0,
    "trainer": "T D Barron",
@@ -2629,7 +2629,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "2nd"
   },
   {
    "race_id": 955892,
@@ -2875,7 +2875,7 @@
    "score": 20,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "14/1",
+   "odds": "6/1",
    "jockey": "Daniel Muscutt",
    "jockey_claim": 0,
    "trainer": "J R Fanshawe",
@@ -2968,7 +2968,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "1st"
   },
   {
    "race_id": 955884,
@@ -2982,7 +2982,7 @@
    "score": 19,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "4/1",
+   "odds": "85/40",
    "jockey": "Rowan Scott",
    "jockey_claim": 0,
    "trainer": "K Scott",
@@ -3414,7 +3414,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "6th"
   },
   {
    "race_id": 955883,
@@ -3521,7 +3521,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "3rd"
   },
   {
    "race_id": 955892,
@@ -10364,7 +10364,7 @@
    "verdict": "No shortage of chances but POPPEYE is comfortably the least exposed in this line up and showed improved form when opening his account over C&D back in October. He could yet have more to offer on the back of just 6 career starts and is fancied to prove as much from a 4 lb higher mark. Dragonflame has thrived since the visor went on, landing a quick-fire C&D hat-trick 2 weeks ago and his ceiling may not have been reached. Second Fiddle and Bajan Bandit are others worth a second look.",
    "runners_total": 9,
    "non_runners": [],
-   "settled": false,
+   "settled": true,
    "top_score": 26,
    "top_horse": "Dragonflame",
    "top_grade": "radar",
@@ -10507,8 +10507,8 @@
       "jockey_claim": null,
       "comment": "Close up, pushed along 2f out, led approaching final furlong, stayed on, always doing enough"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "9th",
+     "today_pos": 9,
      "rank": 1
     },
     {
@@ -10641,8 +10641,8 @@
       "jockey_claim": null,
       "comment": "Chased leaders, ridden 2f out, not pace to challenge"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "8th",
+     "today_pos": 8,
      "rank": 2
     },
     {
@@ -10771,8 +10771,8 @@
       "jockey_claim": null,
       "comment": "Led, headed 2f out and stopped quickly"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 3
     },
     {
@@ -10899,8 +10899,8 @@
       "jockey_claim": null,
       "comment": "Led, ridden over 1f out, kept on, challenged final 110yds and headed closing stages"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 4
     },
     {
@@ -11033,8 +11033,8 @@
       "jockey_claim": null,
       "comment": "In rear, some headway well over 1f out, one pace final 110yds"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "7th",
+     "today_pos": 7,
      "rank": 5
     },
     {
@@ -11167,8 +11167,8 @@
       "jockey_claim": null,
       "comment": "Midfield, ridden over 2f out, weakened over 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 6
     },
     {
@@ -11297,8 +11297,8 @@
       "jockey_claim": null,
       "comment": "Chased leaders, ridden over 2f out, headway to lead 1f out, pushed clear inside final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 7
     },
     {
@@ -11431,8 +11431,8 @@
       "jockey_claim": null,
       "comment": "Mid-division, ridden well over 1f out, faded"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 8
     },
     {
@@ -11561,8 +11561,8 @@
       "jockey_claim": null,
       "comment": "Towards rear, ridden over 2f out, brief headway 2f out, weakened over 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 9
     }
    ]
@@ -11582,7 +11582,7 @@
    "verdict": "Quite an open race and preference is for ARTAGNAN who looks to be building up to something for this yard. Caviar Cowboy and Weffaag head the list of dangers, with Tip Foster another to consider.",
    "runners_total": 12,
    "non_runners": [],
-   "settled": false,
+   "settled": true,
    "top_score": 36,
    "top_horse": "Pietro",
    "top_grade": "live",
@@ -11719,8 +11719,8 @@
       "jockey_claim": null,
       "comment": "Mid-division, ridden over 2f out, not clear run over 110yds out, not recover"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "8th",
+     "today_pos": 8,
      "rank": 1
     },
     {
@@ -11855,8 +11855,8 @@
       "jockey_claim": null,
       "comment": "Went to post early, awkward start, raced near side, mid-division, closed 2f out, ridden approaching final furlong, stayed on but held closing stages"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "10th",
+     "today_pos": 10,
      "rank": 2
     },
     {
@@ -11877,8 +11877,8 @@
      "jockey": "C Lee",
      "jockey_claim": 0,
      "trainer": "T D Barron",
-     "odds": "5/1",
-     "odds_dec": 6.0,
+     "odds": "11/2",
+     "odds_dec": 6.5,
      "timeform_stars": 3,
      "commentary": "Built on debut promise to gamely land 10-runner maiden at Thirsk in June. Disappointed in 2 heavy-ground handicaps after but resumed progress switched to all-weather over C&D last time. Off over 2 months but has to be respected.",
      "history": {
@@ -11985,8 +11985,8 @@
       "jockey_claim": null,
       "comment": "Chased leaders, pushed along when hampered over 2f out, ridden 2f out, led over 1f out, kept on well inside final furlong, pressed 110yds out, always doing enough"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 3
     },
     {
@@ -12011,8 +12011,8 @@
      "jockey": "Daniel Muscutt",
      "jockey_claim": 0,
      "trainer": "J R Fanshawe",
-     "odds": "14/1",
-     "odds_dec": 15.0,
+     "odds": "6/1",
+     "odds_dec": 7.0,
      "timeform_stars": 4,
      "commentary": "Built on previous promise when opening his account on handicap debut at Lingfield (7f) in April. Has several respectable efforts to his name since but should find the big field on the drop back to 6f to his liking and the cheekpieces now go on down in grade.",
      "history": {
@@ -12113,8 +12113,8 @@
       "jockey_claim": null,
       "comment": "Held up towards rear, headway on outside over 1f out, never troubled leaders"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 4
     },
     {
@@ -12135,8 +12135,8 @@
      "jockey": "Edward Greatrex",
      "jockey_claim": 0,
      "trainer": "Ian Williams",
-     "odds": "7/2",
-     "odds_dec": 4.5,
+     "odds": "9/1",
+     "odds_dec": 10.0,
      "timeform_stars": 5,
      "commentary": "Winner for previous yards and has gradually found his feet for this yard. making the frame at Lingfield before finishing runner-up at Wolverhampton last time. He lurks on a potentially lenient mark and should be well in the mix.",
      "history": {
@@ -12237,8 +12237,8 @@
       "jockey_claim": null,
       "comment": "Prominent early, in touch, headway and switched left over 1f out, led inside final furlong, headed towards finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 5
     },
     {
@@ -12263,8 +12263,8 @@
      "jockey": "Lewis Edmunds",
      "jockey_claim": 0,
      "trainer": "M Herrington",
-     "odds": "15/2",
-     "odds_dec": 8.5,
+     "odds": "14/1",
+     "odds_dec": 15.0,
      "timeform_stars": 3,
      "commentary": "Won back-to-back handicaps at Leicester and Haydock in October. Disappointed next 2 runs but bounced back to form over C&D 16 days ago. Can give another good account.",
      "history": {
@@ -12365,8 +12365,8 @@
       "jockey_claim": null,
       "comment": "In rear, ridden 2f out, headway 1f out, stayed on inside final furlong, nearest finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "7th",
+     "today_pos": 7,
      "rank": 6
     },
     {
@@ -12387,8 +12387,8 @@
      "jockey": "T Eaves",
      "jockey_claim": 0,
      "trainer": "P D Evans",
-     "odds": "14/1",
-     "odds_dec": 15.0,
+     "odds": "33/1",
+     "odds_dec": 34.0,
      "timeform_stars": 2,
      "commentary": "Experienced sprinter who proved prolific on all-weather last winter but hasn't quite kicked on yet back on the surface last 2 starts. Has dropped back to last winning mark but others preferred.",
      "history": {
@@ -12483,8 +12483,8 @@
       "jockey_claim": null,
       "comment": "Went to post early, edged left start, midfield, ridden over 2f out, kept on final furlong, no danger"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "11th",
+     "today_pos": 11,
      "rank": 7
     },
     {
@@ -12505,8 +12505,8 @@
      "jockey": "J P Sullivan",
      "jockey_claim": 0,
      "trainer": "Mrs R Carr",
-     "odds": "20/1",
-     "odds_dec": 21.0,
+     "odds": "28/1",
+     "odds_dec": 29.0,
      "timeform_stars": 3,
      "commentary": "Improved when scoring back-to-back successes on turf on reappearance in June. Hit and miss thereafter but made a positive start for this yard when close third at Newcastle but wasn't in the same form there next time. Should be suited by the return to 6f but others make more appeal.",
      "history": {
@@ -12601,8 +12601,8 @@
       "jockey_claim": null,
       "comment": "Raced near side, rear mid-division, pushed along well over 2f out, plugged on"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "12th",
+     "today_pos": 12,
      "rank": 8
     },
     {
@@ -12627,8 +12627,8 @@
      "jockey": "George Wood",
      "jockey_claim": 0,
      "trainer": "Joey Ramsden",
-     "odds": "4/1",
-     "odds_dec": 5.0,
+     "odds": "11/2",
+     "odds_dec": 6.5,
      "timeform_stars": 4,
      "commentary": "Winner at Newcastle in September for William Haggas. Sold from that yard for 50,000 gns and made a fine start for new stable when second over C&D 16 days ago. Tongue strap back on and merits consideration.",
      "history": {
@@ -12717,8 +12717,8 @@
       "jockey_claim": null,
       "comment": "Midfield, ridden and headway 2f out, led over 1f out, kept on inside final furlong, headed 110yds out, no extra near finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 9
     },
     {
@@ -12743,8 +12743,8 @@
      "jockey": "Jason Hart",
      "jockey_claim": 0,
      "trainer": "M Herrington",
-     "odds": "14/1",
-     "odds_dec": 15.0,
+     "odds": "4/1",
+     "odds_dec": 5.0,
      "timeform_stars": 3,
      "commentary": "Showed much improved form dropped to this trip when second at York in June but not replicated that form since. It's still early days with this yard, hood goes back on and gets some further respite from the assessor.",
      "history": {
@@ -12833,8 +12833,8 @@
       "jockey_claim": null,
       "comment": "Wore hood to post, chased leader, ridden and led 2f out, headed over 1f out, kept on same pace inside final furlong, no extra near finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 10
     },
     {
@@ -12859,8 +12859,8 @@
      "jockey": "Pierre-Louis Jamin",
      "jockey_claim": 0,
      "trainer": "Tom Dascombe",
-     "odds": "14/1",
-     "odds_dec": 15.0,
+     "odds": "9/1",
+     "odds_dec": 10.0,
      "timeform_stars": 3,
      "commentary": "Close runner-up on first 2 starts on all-weather but ran poorly against older rivals after a break at Lingfield last time. Needs to bounce back.",
      "history": {
@@ -12955,8 +12955,8 @@
       "jockey_claim": null,
       "comment": "Took keen hold, in touch with leaders, ridden and lost position 2f out, soon weakened"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "9th",
+     "today_pos": 9,
      "rank": 11
     },
     {
@@ -12977,8 +12977,8 @@
      "jockey": "Marco Ghiani",
      "jockey_claim": 0,
      "trainer": "S C Williams",
-     "odds": "20/1",
-     "odds_dec": 21.0,
+     "odds": "9/1",
+     "odds_dec": 10.0,
      "timeform_stars": 1,
      "commentary": "Scored twice in 2025 for Oliver Cole. Struggled to hit those heights last season, showing little on first 4 outings for this yard but shaping a bit better last time. Market may be best guide.",
      "history": {
@@ -13073,8 +13073,8 @@
       "jockey_claim": null,
       "comment": "Raced in rear, ridden over 1f out, ran on same pace towards finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 12
     }
    ]
@@ -13119,8 +13119,8 @@
      "jockey": "Paddy Bradley",
      "jockey_claim": 0,
      "trainer": "Miss L A Perratt",
-     "odds": "13/2",
-     "odds_dec": 7.5,
+     "odds": "18/1",
+     "odds_dec": 19.0,
      "timeform_stars": 3,
      "commentary": "Veteran 4-time C&D winner (including this race 12 months ago) who made it 6 wins here over 7f in July. However, that came in classified company and he failed to pose much of a win threat in 2 handicaps thereafter. Others preferred for win purposes.",
      "history": {
@@ -13253,8 +13253,8 @@
      "jockey": "Rowan Scott",
      "jockey_claim": 0,
      "trainer": "K Scott",
-     "odds": "4/1",
-     "odds_dec": 5.0,
+     "odds": "85/40",
+     "odds_dec": 3.125,
      "timeform_stars": 4,
      "commentary": "Regular slow starter but all 6 wins at this venue, the latest over 7f in October before posting a good second over the same C&D from 1 lb higher on Wednesday. Goes in the usual blinkers and has clear possibilities.",
      "history": {
@@ -13387,8 +13387,8 @@
      "jockey": "Joanna Mason",
      "jockey_claim": 0,
      "trainer": "L Morgan",
-     "odds": "25/1",
-     "odds_dec": 26.0,
+     "odds": "14/1",
+     "odds_dec": 15.0,
      "timeform_stars": 1,
      "commentary": "Sole win came back in 2023. Placed on a couple of occasions last summer but big prices and well held on all-weather in recent months. Not one to be interested in.",
      "history": {
@@ -13502,8 +13502,8 @@
      "jockey": "P Mulrennan",
      "jockey_claim": 0,
      "trainer": "J S Goldie",
-     "odds": "10/1",
-     "odds_dec": 11.0,
+     "odds": "15/2",
+     "odds_dec": 8.5,
      "timeform_stars": 3,
      "commentary": "Won 5 times at this track and caught the eye to a degree when fourth in a C&D handicap in November. Turned in a pair of dull displays last month but no doubting he's lurking on a dangerous mark if refitting of usual blinkers has a positive effect.",
      "history": {
@@ -13624,8 +13624,8 @@
      "jockey": "Ryan Sexton",
      "jockey_claim": 0,
      "trainer": "P A Kirby",
-     "odds": "8/1",
-     "odds_dec": 9.0,
+     "odds": "10/1",
+     "odds_dec": 11.0,
      "timeform_stars": 3,
      "commentary": "Responded well to front-running tactics when successful over C&D on stable debut in September. Standout effort since without being seen to best effect when fifth of 10 in handicap at Southwell (1m) 2 weeks ago (raced wide) but it remains the case he isn't one for maximum confidence.",
      "history": {
@@ -13752,8 +13752,8 @@
      "jockey": "Mark Winn",
      "jockey_claim": 0,
      "trainer": "D O'Meara",
-     "odds": "16/1",
-     "odds_dec": 17.0,
+     "odds": "33/1",
+     "odds_dec": 34.0,
      "timeform_stars": 3,
      "commentary": "Improved plenty back from a break when opening her account over 7f here early in October, suited by a strong pace at this trip. Not in anywhere near the same form in trio of starts since, though.",
      "history": {
@@ -13882,8 +13882,8 @@
      "jockey": "Oliver Stammers",
      "jockey_claim": 0,
      "trainer": "C Johnston",
-     "odds": "20/1",
-     "odds_dec": 21.0,
+     "odds": "17/2",
+     "odds_dec": 9.5,
      "timeform_stars": 3,
      "commentary": "Dual 1m winner during first half of last year and shaped bit better than the distance beaten suggests when fourth at Southwell (1m) in November. Not ideally placed when last of 11 at Lingfield latest but certainly down to a handy mark on best form.",
      "history": {
@@ -14010,8 +14010,8 @@
      "jockey": "Rhys Elliott",
      "jockey_claim": 3,
      "trainer": "A D Brown",
-     "odds": "9/4",
-     "odds_dec": 3.25,
+     "odds": "5/2",
+     "odds_dec": 3.5,
      "timeform_stars": 5,
      "commentary": "Long-standing maiden who has returned from an absence in good order, building on his Southwell fourth when finding only one too good over C&D 2 weeks ago, likely he'd have gone closer but for hanging throughout the final 1f. This could well be his day.",
      "history": {
@@ -14132,8 +14132,8 @@
      "jockey": "Shane Gray",
      "jockey_claim": 0,
      "trainer": "K Scott",
-     "odds": "6/1",
-     "odds_dec": 7.0,
+     "odds": "15/2",
+     "odds_dec": 8.5,
      "timeform_stars": 3,
      "commentary": "Long-standing maiden who has twice finished placed this winter and again not seen to best effect when keeping on well for fifth over 7f here 2 weeks ago, looking unsuited by the drop in trip. Returns to 1m with cheekpieces refitted and holds claims despite ultimately hard to win with.",
      "history": {
@@ -14256,8 +14256,8 @@
      "jockey": "William Pyle",
      "jockey_claim": 0,
      "trainer": "T D Barron",
-     "odds": "16/1",
-     "odds_dec": 17.0,
+     "odds": "20/1",
+     "odds_dec": 21.0,
      "timeform_stars": 3,
      "commentary": "Tricky customer who struggled for Tom Dascombe last season but shaped more positively for new yard after 3 months off when sixth in a C&D handicap 2 weeks ago. Leaves the impression she can build on that if continuing to break better than was previously the case.",
      "history": {
@@ -14374,8 +14374,8 @@
      "jockey": "Aiden Brookes",
      "jockey_claim": 0,
      "trainer": "Micky Hammond",
-     "odds": "33/1",
-     "odds_dec": 34.0,
+     "odds": "80/1",
+     "odds_dec": 81.0,
      "timeform_stars": 1,
      "commentary": "Maiden who was trained by H-A. Pantall in France to start this season, proving effective at 1m to 15.5f. However, offered little in 2 turf handicaps on Flat for new yard and sole start over hurdles at Sedgefield (17f) 31 days ago. Plenty to prove back on the level.",
      "history": {
@@ -14468,8 +14468,8 @@
      "jockey": "Warren Fentiman",
      "jockey_claim": 3,
      "trainer": "Olly Williams",
-     "odds": "33/1",
-     "odds_dec": 34.0,
+     "odds": "50/1",
+     "odds_dec": 51.0,
      "timeform_stars": 2,
      "commentary": "Successful on handicap debut at here (6f) in March for George Scott but shown little for current connections on turf/all-weather during the summer. Off 3 months and gelded in the interim but only confidence behind him in the betting would make him of interest.",
      "history": {
@@ -14619,7 +14619,7 @@
      "headgear": [],
      "headgear_codes": [],
      "official_rating": 84,
-     "jockey": "Cieren Fallon",
+     "jockey": "Edward Greatrex",
      "jockey_claim": 0,
      "trainer": "P J McBride",
      "odds": "10/1",
