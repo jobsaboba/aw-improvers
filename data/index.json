@@ -1,6 +1,6 @@
 {
  "app": "aw-improvers",
- "generated_at": "2027-01-01T07:20:20+00:00",
+ "generated_at": "2027-01-01T13:01:58+00:00",
  "latest": "2027-01-01",
  "days": [
   {
@@ -10,8 +10,8 @@
     "Southwell"
    ],
    "races": 12,
-   "runners": 113,
-   "flagged": 33
+   "runners": 111,
+   "flagged": 32
   },
   {
    "date": "2026-12-31",

@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2027-01-01",
  "date_long": "Friday 1 January 2027",
- "generated_at": "2027-01-01T07:20:20+00:00",
+ "generated_at": "2027-01-01T13:01:57+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Newcastle",
@@ -10,8 +10,8 @@
  ],
  "counts": {
   "races": 12,
-  "runners": 113,
-  "flagged": 33,
+  "runners": 111,
+  "flagged": 32,
   "live_plus": 6,
   "races_flagged": 11,
   "by_course": {
@@ -20,8 +20,8 @@
   },
   "by_grade": {
    "live": 6,
-   "radar": 27,
-   "thin": 63,
+   "radar": 26,
+   "thin": 62,
    "watch": 17
   }
  },
@@ -1389,119 +1389,6 @@
      "last": 81,
      "delta": -1,
      "label": "OR 80 (-1 vs last time)"
-    },
-    "flat_prev": true
-   },
-   "today_result": ""
-  },
-  {
-   "race_id": 955890,
-   "time": "15:39",
-   "meeting": "Southwell",
-   "race_name": "Midnite: Built For 2027 Not 2007 Handicap",
-   "distance": "7f 14y",
-   "class": "2",
-   "horse": "Goldwork",
-   "slug": "goldwork",
-   "score": 24,
-   "grade": "radar",
-   "grade_label": "On the radar",
-   "odds": "11/2",
-   "jockey": "Charles Bishop",
-   "jockey_claim": 0,
-   "trainer": "Eve Johnson Houghton",
-   "last_run": {
-    "date": "2026-11-28",
-    "days_ago": 34,
-    "course": "Southwell",
-    "distance": "7f 14y",
-    "distance_f": 7.06,
-    "race_name": "Midnite A Next Generation Betting App Handicap (Div 1)",
-    "class": "5",
-    "run_type": "FLAT",
-    "going": "Standard",
-    "position": 1,
-    "runners": 12,
-    "result": "1st",
-    "odds": "10/3",
-    "odds_dec": 4.333,
-    "weight": "10-3",
-    "bha": 81,
-    "jockey": "",
-    "jockey_claim": null,
-    "comment": "Rear mid-division, smooth headway 2f out, pushed along and led over 1f out and drifted right, readily cleared away inside final furlong"
-   },
-   "factors": [
-    {
-     "kind": "note",
-     "label": "Late headway / kept on",
-     "points": 7,
-     "detail": "headway"
-    },
-    {
-     "kind": "weight",
-     "label": "Weight carried",
-     "points": 6,
-     "detail": "9-2 today vs 10-3 last time (-15lb)"
-    },
-    {
-     "kind": "class",
-     "label": "Class / handicap mark",
-     "points": 3,
-     "detail": "Class drop Cl5 → Cl2; OR 81 → 90 (+9)"
-    },
-    {
-     "kind": "course",
-     "label": "Proven C&D winner",
-     "points": 3,
-     "detail": "1 course-and-distance win"
-    },
-    {
-     "kind": "form",
-     "label": "Won last time",
-     "points": 3,
-     "detail": "Last-start winner"
-    },
-    {
-     "kind": "note",
-     "label": "In contention",
-     "points": 2,
-     "detail": "led"
-    }
-   ],
-   "changes": {
-    "trip": {
-     "delta_f": -0.0,
-     "drop_f": 0.0,
-     "direction": "same",
-     "label": "Same trip",
-     "today": "7f 14y",
-     "last": "7f 14y"
-    },
-    "claim": {
-     "unavailable": true,
-     "label": "Last jockey's allowance unavailable",
-     "today": 0,
-     "last": null,
-     "delta": null
-    },
-    "weight": {
-     "today": "9-2",
-     "last": "10-3",
-     "delta_lbs": -15,
-     "label": "15lb lighter"
-    },
-    "class": {
-     "today": "2",
-     "last": "5",
-     "delta": -3,
-     "label": "Cl2 (down from Cl5)"
-    },
-    "mark": {
-     "today": 90,
-     "last": 81,
-     "delta": 9,
-     "label": "OR 90 (+9 vs last time)"
     },
     "flat_prev": true
    },
@@ -4656,8 +4543,10 @@
    "going": "Standard",
    "surface": "ALLWEATHER",
    "verdict": "A few with chances but BINTNASEEFA has improved with each of her 3 runs and starts life in handicaps off an attractive mark so looks the way to go here. Recent Kempton scorer Darn Hot Dame is next on the list with Melody De Vega and Sibling Rivelry also in the picture.",
-   "runners_total": 9,
-   "non_runners": [],
+   "runners_total": 8,
+   "non_runners": [
+    "Bintnaseefa"
+   ],
    "settled": false,
    "top_score": 23,
    "top_horse": "Aequitas",
@@ -5056,134 +4945,6 @@
      "rank": 3
     },
     {
-     "horse": "Bintnaseefa",
-     "slug": "bintnaseefa",
-     "cloth": 5,
-     "draw": 3,
-     "age": 4,
-     "form": "042",
-     "days": 32,
-     "status": "RUNNER",
-     "doubtful": false,
-     "weight": "9-6",
-     "weight_lbs": 132,
-     "headgear": [],
-     "headgear_codes": [],
-     "official_rating": 74,
-     "jockey": "Lewis Edmunds",
-     "jockey_claim": 0,
-     "trainer": "Harry Charlton",
-     "odds": "10/3",
-     "odds_dec": 4.333,
-     "timeform_stars": 5,
-     "commentary": "Progressive Sea The Stars filly who posted an excellent head second of 6 in maiden at Kempton (11f) 32 days ago. That form has been franked and she looks to have got in lightly for her handicap debut. Major shout.",
-     "history": {
-      "course_distance_wins": 0,
-      "course_wins": 0,
-      "distance_wins": 0
-     },
-     "score": 11,
-     "grade": "thin",
-     "grade_label": "Thin case",
-     "flagged": false,
-     "factors": [
-      {
-       "kind": "note",
-       "label": "Late headway / kept on",
-       "points": 7,
-       "detail": "kept on well, closed"
-      },
-      {
-       "kind": "note",
-       "label": "Minor trouble in running",
-       "points": 4,
-       "detail": "“carried left”"
-      },
-      {
-       "kind": "form",
-       "label": "Runner-up last time",
-       "points": 4,
-       "detail": "Beaten but close last time"
-      },
-      {
-       "kind": "note",
-       "label": "In contention",
-       "points": 2,
-       "detail": "pressed"
-      },
-      {
-       "kind": "weight",
-       "label": "Weight carried",
-       "points": -2,
-       "detail": "9-6 today vs 9-2 last time (+4lb)"
-      },
-      {
-       "kind": "class",
-       "label": "Class / handicap mark",
-       "points": -4,
-       "detail": "Class rise Cl3 → Cl4"
-      }
-     ],
-     "changes": {
-      "trip": {
-       "delta_f": 0.11,
-       "drop_f": 0.0,
-       "direction": "same",
-       "label": "Same trip",
-       "today": "1m 3f 23y",
-       "last": "1m 2f 219y"
-      },
-      "claim": {
-       "unavailable": true,
-       "label": "Last jockey's allowance unavailable",
-       "today": 0,
-       "last": null,
-       "delta": null
-      },
-      "weight": {
-       "today": "9-6",
-       "last": "9-2",
-       "delta_lbs": 4,
-       "label": "4lb heavier"
-      },
-      "class": {
-       "today": "4",
-       "last": "3",
-       "delta": 1,
-       "label": "Cl4 (up from Cl3)"
-      },
-      "mark": {
-       "unavailable": true,
-       "label": "Mark unavailable"
-      },
-      "flat_prev": true
-     },
-     "last_run": {
-      "date": "2026-11-30",
-      "days_ago": 32,
-      "course": "Kempton",
-      "distance": "1m 2f 219y",
-      "distance_f": 11.0,
-      "race_name": "Unibet More Extra Place Races Maiden Fillies' Stakes (GBB/GBBPlus Race)",
-      "class": "3",
-      "run_type": "FLAT",
-      "going": "Standard / Slow",
-      "position": 2,
-      "runners": 6,
-      "result": "2nd",
-      "odds": "7/2",
-      "odds_dec": 4.5,
-      "weight": "9-2",
-      "bha": null,
-      "jockey": "",
-      "jockey_claim": null,
-      "comment": "Wore red hood to post, carried left start, mid-division, closed over 2f out, ridden and pressed leader over 1f out, kept on well, just held towards finish"
-     },
-     "today_result": "",
-     "today_pos": 0,
-     "rank": 4
-    },
-    {
      "horse": "Helga",
      "slug": "helga",
      "cloth": 7,
@@ -5315,7 +5076,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 5
+     "rank": 4
     },
     {
      "horse": "Maneater",
@@ -5439,7 +5200,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 6
+     "rank": 5
     },
     {
      "horse": "Caramay",
@@ -5460,7 +5221,7 @@
       "p"
      ],
      "official_rating": 73,
-     "jockey": "Marco Ghiani",
+     "jockey": "Lewis Edmunds",
      "jockey_claim": 0,
      "trainer": "W Muir & C Grassick",
      "odds": "12/1",
@@ -5579,7 +5340,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 7
+     "rank": 6
     },
     {
      "horse": "Sibling Rivelry",
@@ -5707,7 +5468,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 8
+     "rank": 7
     },
     {
      "horse": "Allaire",
@@ -5819,7 +5580,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 9
+     "rank": 8
     }
    ]
   },
@@ -9260,14 +9021,16 @@
    "going": "Standard",
    "surface": "ALLWEATHER",
    "verdict": "A competitive affair in which the upwardly-mobile GOLDWORK is fancied to complete the hat-trick. The Watcher has shaped well on both starts since returning and is also shortlisted, with Yorkshire and Walsingham also meriting strong consideration.",
-   "runners_total": 12,
-   "non_runners": [],
+   "runners_total": 11,
+   "non_runners": [
+    "Goldwork"
+   ],
    "settled": false,
    "top_score": 36,
    "top_horse": "Yorkshire",
    "top_grade": "live",
    "top_grade_label": "Live improver",
-   "flagged_count": 5,
+   "flagged_count": 4,
    "runners": [
     {
      "horse": "Yorkshire",
@@ -9680,136 +9443,6 @@
      "rank": 3
     },
     {
-     "horse": "Goldwork",
-     "slug": "goldwork",
-     "cloth": 7,
-     "draw": 7,
-     "age": 4,
-     "form": "644311-",
-     "days": 34,
-     "status": "RUNNER",
-     "doubtful": false,
-     "weight": "9-2",
-     "weight_lbs": 128,
-     "headgear": [],
-     "headgear_codes": [],
-     "official_rating": 90,
-     "jockey": "Charles Bishop",
-     "jockey_claim": 0,
-     "trainer": "Eve Johnson Houghton",
-     "odds": "11/2",
-     "odds_dec": 6.5,
-     "timeform_stars": 5,
-     "commentary": "Has looked a different proposition since equipment has been removed, scoring over 6f here in November before following up in impressive fashion over C&D 34 days ago. Another 9 lb rise may underestimate just how rapidly he's improving.",
-     "history": {
-      "course_distance_wins": 1,
-      "course_wins": 0,
-      "distance_wins": 0
-     },
-     "score": 24,
-     "grade": "radar",
-     "grade_label": "On the radar",
-     "flagged": true,
-     "factors": [
-      {
-       "kind": "note",
-       "label": "Late headway / kept on",
-       "points": 7,
-       "detail": "headway"
-      },
-      {
-       "kind": "weight",
-       "label": "Weight carried",
-       "points": 6,
-       "detail": "9-2 today vs 10-3 last time (-15lb)"
-      },
-      {
-       "kind": "class",
-       "label": "Class / handicap mark",
-       "points": 3,
-       "detail": "Class drop Cl5 → Cl2; OR 81 → 90 (+9)"
-      },
-      {
-       "kind": "course",
-       "label": "Proven C&D winner",
-       "points": 3,
-       "detail": "1 course-and-distance win"
-      },
-      {
-       "kind": "form",
-       "label": "Won last time",
-       "points": 3,
-       "detail": "Last-start winner"
-      },
-      {
-       "kind": "note",
-       "label": "In contention",
-       "points": 2,
-       "detail": "led"
-      }
-     ],
-     "changes": {
-      "trip": {
-       "delta_f": -0.0,
-       "drop_f": 0.0,
-       "direction": "same",
-       "label": "Same trip",
-       "today": "7f 14y",
-       "last": "7f 14y"
-      },
-      "claim": {
-       "unavailable": true,
-       "label": "Last jockey's allowance unavailable",
-       "today": 0,
-       "last": null,
-       "delta": null
-      },
-      "weight": {
-       "today": "9-2",
-       "last": "10-3",
-       "delta_lbs": -15,
-       "label": "15lb lighter"
-      },
-      "class": {
-       "today": "2",
-       "last": "5",
-       "delta": -3,
-       "label": "Cl2 (down from Cl5)"
-      },
-      "mark": {
-       "today": 90,
-       "last": 81,
-       "delta": 9,
-       "label": "OR 90 (+9 vs last time)"
-      },
-      "flat_prev": true
-     },
-     "last_run": {
-      "date": "2026-11-28",
-      "days_ago": 34,
-      "course": "Southwell",
-      "distance": "7f 14y",
-      "distance_f": 7.06,
-      "race_name": "Midnite A Next Generation Betting App Handicap (Div 1)",
-      "class": "5",
-      "run_type": "FLAT",
-      "going": "Standard",
-      "position": 1,
-      "runners": 12,
-      "result": "1st",
-      "odds": "10/3",
-      "odds_dec": 4.333,
-      "weight": "10-3",
-      "bha": 81,
-      "jockey": "",
-      "jockey_claim": null,
-      "comment": "Rear mid-division, smooth headway 2f out, pushed along and led over 1f out and drifted right, readily cleared away inside final furlong"
-     },
-     "today_result": "",
-     "today_pos": 0,
-     "rank": 4
-    },
-    {
      "horse": "The Watcher",
      "slug": "the-watcher",
      "cloth": 10,
@@ -9931,7 +9564,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 5
+     "rank": 4
     },
     {
      "horse": "Walsingham",
@@ -10061,7 +9694,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 6
+     "rank": 5
     },
     {
      "horse": "Sword",
@@ -10189,7 +9822,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 7
+     "rank": 6
     },
     {
      "horse": "Amada Mila",
@@ -10311,7 +9944,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 8
+     "rank": 7
     },
     {
      "horse": "Legal Reform",
@@ -10445,7 +10078,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 9
+     "rank": 8
     },
     {
      "horse": "Aurora Majesty",
@@ -10569,7 +10202,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 10
+     "rank": 9
     },
     {
      "horse": "Cavallo Bay",
@@ -10695,7 +10328,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 11
+     "rank": 10
     },
     {
      "horse": "Montassib",
@@ -10823,7 +10456,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 12
+     "rank": 11
     }
    ]
   },
