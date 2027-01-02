@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2027-01-02",
  "date_long": "Saturday 2 January 2027",
- "generated_at": "2027-01-02T15:31:47+00:00",
+ "generated_at": "2027-01-02T16:02:15+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Lingfield",
@@ -3282,7 +3282,7 @@
    "score": 20,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "7/1",
+   "odds": "22/1",
    "jockey": "Jack Doughty",
    "jockey_claim": 0,
    "trainer": "C Hobson",
@@ -3387,7 +3387,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "6th"
   },
   {
    "race_id": 956461,
@@ -15757,7 +15757,7 @@
    "verdict": "Having showed improved form when making a winning reappearance in a race over 6f here in September, NOT THAT GUY was unable to build further on that when fifth on handicap debut at Southwell a month later. However, the form of his previous effort worked out well and having switched to a yard that does well with new recruits, he looks worthy of another chance to confirm previous promise. Mythical Composer despite a wide draw, Prosewriter and Slack Bob are others to consider.",
    "runners_total": 12,
    "non_runners": [],
-   "settled": false,
+   "settled": true,
    "top_score": 20,
    "top_horse": "Slack Bob",
    "top_grade": "radar",
@@ -15782,8 +15782,8 @@
      "jockey": "Jack Doughty",
      "jockey_claim": 0,
      "trainer": "C Hobson",
-     "odds": "7/1",
-     "odds_dec": 8.0,
+     "odds": "22/1",
+     "odds_dec": 23.0,
      "timeform_stars": 3,
      "commentary": "Winner at Lingfield in May for Ed Dunlop. Proved a snip having changed hands for only 12,000 gns when making a winning yard debut over C&D 18 days ago, doing well to make up ground he did from last to edge out reopposing Mighty Vega. No reason why he won't go well again.",
      "history": {
@@ -15896,8 +15896,8 @@
       "jockey_claim": null,
       "comment": "Held up in rear, headway on inside 1f out, ran on and went second well inside final furlong, led near finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 1
     },
     {
@@ -15922,8 +15922,8 @@
      "jockey": "William Carson",
      "jockey_claim": 0,
      "trainer": "A W Carroll",
-     "odds": "12/1",
-     "odds_dec": 13.0,
+     "odds": "17/2",
+     "odds_dec": 9.5,
      "timeform_stars": 3,
      "commentary": "C&D winner who was lightly raced last year but encouraging he turned in his best effort after 6 months off when fourth in a C&D handicap 26 days ago, that despite being caught wide from a double-figure draw. Back down to last winning mark and not discounted with that under his belt.",
      "history": {
@@ -16024,8 +16024,8 @@
       "jockey_claim": null,
       "comment": "Towards rear, ridden over 1f out, soon headway, kept on well inside final furlong, ran on towards finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "7th",
+     "today_pos": 7,
      "rank": 2
     },
     {
@@ -16050,8 +16050,8 @@
      "jockey": "Kaiya Fraser",
      "jockey_claim": 0,
      "trainer": "P Morris",
-     "odds": "12/1",
-     "odds_dec": 13.0,
+     "odds": "9/1",
+     "odds_dec": 10.0,
      "timeform_stars": 3,
      "commentary": "Placed 2 starts prior to readily winning an 8-runner handicap at Newcastle (7f) on penultimate outing. Best not judged too harshly on his latest eighth over same C&D having been asked for his effort very late in the day but his best recent efforts have come at a lower level.",
      "history": {
@@ -16146,8 +16146,8 @@
       "jockey_claim": null,
       "comment": "Front mid-division, lost position over 2f out, soon beaten"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 3
     },
     {
@@ -16168,8 +16168,8 @@
      "jockey": "Callum Shepherd",
      "jockey_claim": 0,
      "trainer": "D Loughnane",
-     "odds": "25/1",
-     "odds_dec": 26.0,
+     "odds": "50/1",
+     "odds_dec": 51.0,
      "timeform_stars": 2,
      "commentary": "Landed a course novice (5f) as a juvenile for George Scott. Lightly raced and only one real effort of note for present stable and she failed to improve for the increase in trip when fourth in a C&D handicap 19 days ago.",
      "history": {
@@ -16276,8 +16276,8 @@
       "jockey_claim": null,
       "comment": "Mid-division, ridden 2f out, kept on one pace from over 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 4
     },
     {
@@ -16302,8 +16302,8 @@
      "jockey": "Callum Hutchinson",
      "jockey_claim": 0,
      "trainer": "S Dixon",
-     "odds": "7/1",
-     "odds_dec": 8.0,
+     "odds": "7/2",
+     "odds_dec": 4.5,
      "timeform_stars": 3,
      "commentary": "Back to form when scoring at Southwell (7f) at the start of last month prior to a good second next start. Not disgraced when fifth in what was a slightly stronger contest over same C&D 5 days ago but the assessor probably has him about right.",
      "history": {
@@ -16404,8 +16404,8 @@
       "jockey_claim": null,
       "comment": "Led, ridden over 2f out, soon headed, plugged on inside final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 5
     },
     {
@@ -16426,8 +16426,8 @@
      "jockey": "C Lee",
      "jockey_claim": 0,
      "trainer": "M & D Easterby",
-     "odds": "14/1",
-     "odds_dec": 15.0,
+     "odds": "28/1",
+     "odds_dec": 29.0,
      "timeform_stars": 2,
      "commentary": "Ended losing run in the mud at Ayr in October and quickly back to form when close third at Doncaster in November. However, well held both starts on all-weather last month and he rates best watched despite sliding mark.",
      "history": {
@@ -16528,8 +16528,8 @@
       "jockey_claim": null,
       "comment": "Always behind"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "9th",
+     "today_pos": 9,
      "rank": 6
     },
     {
@@ -16556,8 +16556,8 @@
      "jockey": "K T O'Neill",
      "jockey_claim": 0,
      "trainer": "S Dixon",
-     "odds": "7/1",
-     "odds_dec": 8.0,
+     "odds": "14/1",
+     "odds_dec": 15.0,
      "timeform_stars": 3,
      "commentary": "A dual 7f winner in the first half of 2026 and back to that sort of level of late with pair of in-the-frame efforts over C&D last month. Can give his running again but he may prove vulnerable to some for win purposes.",
      "history": {
@@ -16652,8 +16652,8 @@
       "jockey_claim": null,
       "comment": "Took keen hold, soon prominent, led over 1f out, edged right and headed inside final furlong, no extra towards finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 7
     },
     {
@@ -16678,8 +16678,8 @@
      "jockey": "L Morris",
      "jockey_claim": 0,
      "trainer": "A Watson",
-     "odds": "9/2",
-     "odds_dec": 5.5,
+     "odds": "25/1",
+     "odds_dec": 26.0,
      "timeform_stars": 4,
      "commentary": "Did well under the circumstances when making a winning debut at Southwell (6f) in October and matched that form at second attempt when second at Lingfield (6f) 4 weeks ago. Still lacked professionalism then so first-time cheekpieces ought to help now handicapping up in trip. Worth a second look.",
      "history": {
@@ -16774,8 +16774,8 @@
       "jockey_claim": null,
       "comment": "Handy in second, pushed along over 2f out, stayed on, edged left and no impression on winner over 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "11th",
+     "today_pos": 11,
      "rank": 8
     },
     {
@@ -16796,8 +16796,8 @@
      "jockey": "Myla Coppins",
      "jockey_claim": 5,
      "trainer": "A W Carroll",
-     "odds": "33/1",
-     "odds_dec": 34.0,
+     "odds": "28/1",
+     "odds_dec": 29.0,
      "timeform_stars": 3,
      "commentary": "Won 1m Leopardstown maiden for Edward Buckley in May 2025. Little impact since but first effort of any note on third start for new yard when 3 lengths eighth of 10 behind Slack Bob over C&D 18 days ago, headway when badly hampered inside final 1f. This ought to reveal more.",
      "history": {
@@ -16898,8 +16898,8 @@
       "jockey_claim": null,
       "comment": "Towards rear, not clear un when closing inside final furlong, never dangerous"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "8th",
+     "today_pos": 8,
      "rank": 9
     },
     {
@@ -16924,8 +16924,8 @@
      "jockey": "Joe Leavy",
      "jockey_claim": 0,
      "trainer": "C G Cox",
-     "odds": "4/1",
-     "odds_dec": 5.0,
+     "odds": "6/1",
+     "odds_dec": 7.0,
      "timeform_stars": 4,
      "commentary": "Benefited from the drop in class of late and, switched to blinkers, he again ran well when second in a C&D handicap 26 days ago, racing freely off the pace before seeing his race out well. Capable of playing a lead role again but his draw in 12 makes things tricky.",
      "history": {
@@ -17014,8 +17014,8 @@
       "jockey_claim": null,
       "comment": "Keen in rear, ridden over 1f out, headway inside final furlong, took second post, never nearer"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "12th",
+     "today_pos": 12,
      "rank": 10
     },
     {
@@ -17040,8 +17040,8 @@
      "jockey": "K Stott",
      "jockey_claim": 0,
      "trainer": "M Appleby",
-     "odds": "9/2",
-     "odds_dec": 5.5,
+     "odds": "5/4",
+     "odds_dec": 2.25,
      "timeform_stars": 5,
      "commentary": "Displayed race-by-race progress in novice events, making light of an 11-month absence to score over 6f here in September (solid form). Couldn't build on that when fifth on handicap debut at Southwell (7f) in October. Joined new yard for 27,000 gns since and he looks worth another chance.",
      "history": {
@@ -17148,8 +17148,8 @@
       "jockey_claim": null,
       "comment": "Led, pushed along and headed over 2f out, ran on until faded 110yds out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 11
     },
     {
@@ -17170,8 +17170,8 @@
      "jockey": "Matthew Slater",
      "jockey_claim": 7,
      "trainer": "K Frost",
-     "odds": "66/1",
-     "odds_dec": 67.0,
+     "odds": "40/1",
+     "odds_dec": 41.0,
      "timeform_stars": 2,
      "commentary": "Evergreen veteran who ended a losing run at Doncaster (7f) in August. Best effort since when second at Kempton in November but failed to repeat that effort from a poor position back up in class when last of 11 at Southwell 3 weeks ago. Still, others make greater appeal for win purposes.",
      "history": {
@@ -17272,8 +17272,8 @@
       "jockey_claim": null,
       "comment": "Always in rear"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "10th",
+     "today_pos": 10,
      "rank": 12
     }
    ]
@@ -22269,7 +22269,7 @@
       "p"
      ],
      "official_rating": 49,
-     "jockey": "S H James",
+     "jockey": "Rowan Scott",
      "jockey_claim": 0,
      "trainer": "Phillip Makin",
      "odds": "11/4",
