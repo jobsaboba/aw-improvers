@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2027-01-02",
  "date_long": "Saturday 2 January 2027",
- "generated_at": "2027-01-02T17:32:01+00:00",
+ "generated_at": "2027-01-02T18:02:11+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Lingfield",
@@ -2628,7 +2628,7 @@
    "score": 23,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "9/2",
+   "odds": "13/2",
    "jockey": "Gina Mangan",
    "jockey_claim": 0,
    "trainer": "Dr R Newland",
@@ -2727,7 +2727,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "6th"
   },
   {
    "race_id": 956121,
@@ -3068,7 +3068,7 @@
    "score": 22,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "6/1",
+   "odds": "13/2",
    "jockey": "Sean Kirrane",
    "jockey_claim": 0,
    "trainer": "M Dods",
@@ -3167,7 +3167,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "5th"
   },
   {
    "race_id": 956122,
@@ -3728,7 +3728,7 @@
    "score": 18,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "10/11",
+   "odds": "1/1",
    "jockey": "S M Levey",
    "jockey_claim": 0,
    "trainer": "M Herrington",
@@ -3827,7 +3827,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "2nd"
   }
  ],
  "races": [
@@ -20213,7 +20213,7 @@
    "verdict": "A competitive affair in which TOASTMASTER is fancied to complete a C&D hat-trick. The Anthony Gover hasn't put a foot wrong this winter and can pose a threat, with Tonal completing the shortlist.",
    "runners_total": 7,
    "non_runners": [],
-   "settled": false,
+   "settled": true,
    "top_score": 23,
    "top_horse": "The Anthony Gover",
    "top_grade": "radar",
@@ -20242,8 +20242,8 @@
      "jockey": "Gina Mangan",
      "jockey_claim": 0,
      "trainer": "Dr R Newland",
-     "odds": "9/2",
-     "odds_dec": 5.5,
+     "odds": "13/2",
+     "odds_dec": 7.5,
      "timeform_stars": 4,
      "commentary": "Thriving in late-2026, gaining his fourth win since September in a 10-runner C&D handicap (11/2) 25 days ago. Overcame a pace bias to do so there and he's a player after another 4 lb rise.",
      "history": {
@@ -20350,8 +20350,8 @@
       "jockey_claim": null,
       "comment": "Slowly away, in rear, good headway over 2f out, soon pushed along, bumped and led over 1f out, stayed on well"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 1
     },
     {
@@ -20376,8 +20376,8 @@
      "jockey": "Sean Kirrane",
      "jockey_claim": 0,
      "trainer": "M Dods",
-     "odds": "6/1",
-     "odds_dec": 7.0,
+     "odds": "13/2",
+     "odds_dec": 7.5,
      "timeform_stars": 3,
      "commentary": "Arrives on the back of 3 solid in-frame efforts, most recently when 2¼ lengths third of 10 to Toastmaster in handicap over C&D 31 days ago. May struggle to turn the tables but holds place claims again nonetheless.",
      "history": {
@@ -20484,8 +20484,8 @@
       "jockey_claim": null,
       "comment": "Mid-division, closed 2f out, pushed along over 1f out, went third towards finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 2
     },
     {
@@ -20506,8 +20506,8 @@
      "jockey": "S M Levey",
      "jockey_claim": 0,
      "trainer": "M Herrington",
-     "odds": "10/11",
-     "odds_dec": 1.909,
+     "odds": "1/1",
+     "odds_dec": 2.0,
      "timeform_stars": 5,
      "commentary": "Improver for this yard, opening his account at Doncaster (7f) in June. Has resumed his progress when winning back-to-back events over C&D in recent months and he's fancied to make a bold bid to complete the hat-trick.",
      "history": {
@@ -20614,8 +20614,8 @@
       "jockey_claim": null,
       "comment": "Mid-division, headway over 2f out, pushed along disputing third over 1f out, pressed leader over 110yds out, led closing stages"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 3
     },
     {
@@ -20636,8 +20636,8 @@
      "jockey": "Edward Greatrex",
      "jockey_claim": 0,
      "trainer": "Ian Williams",
-     "odds": "10/1",
-     "odds_dec": 11.0,
+     "odds": "13/2",
+     "odds_dec": 7.5,
      "timeform_stars": 4,
      "commentary": "Bagged 5 all-weather wins (including here) last winter and added to his tally at Ffos Las in June. Shaping up quite well of late, placed twice before being left with far too much to do at Wolverhampton last month. Remains one to be interested in.",
      "history": {
@@ -20732,8 +20732,8 @@
       "jockey_claim": null,
       "comment": "Dwelt, towards rear, some headway final furlong, never dangerous"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 4
     },
     {
@@ -20754,8 +20754,8 @@
      "jockey": "Conor Whiteley",
      "jockey_claim": 5,
      "trainer": "D O'Meara",
-     "odds": "10/1",
-     "odds_dec": 11.0,
+     "odds": "12/1",
+     "odds_dec": 13.0,
      "timeform_stars": 3,
      "commentary": "Won twice off higher marks last winter and was a good ¾-length second at Wolverhampton at the start of last month. Shaped as if amiss there 3 weeks ago, though.",
      "history": {
@@ -20862,8 +20862,8 @@
       "jockey_claim": null,
       "comment": "Held up behind leaders, outpaced over 2f out, well beaten over 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 5
     },
     {
@@ -20888,8 +20888,8 @@
      "jockey": "Dylan Hogan",
      "jockey_claim": 0,
      "trainer": "M Herrington",
-     "odds": "10/1",
-     "odds_dec": 11.0,
+     "odds": "13/2",
+     "odds_dec": 7.5,
      "timeform_stars": 3,
      "commentary": "Better than ever when winning back-to-back here in late October and has emerged with credit when placed from a much higher mark on both subsequent outings. Handicapper may now be in control but he can make the frame again.",
      "history": {
@@ -20996,8 +20996,8 @@
       "jockey_claim": null,
       "comment": "Towards rear, improved well over 2f out, pushed along into third over 1f out, one pace"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 6
     },
     {
@@ -21022,8 +21022,8 @@
      "jockey": "Jack Callan",
      "jockey_claim": 0,
      "trainer": "I Furtado",
-     "odds": "25/1",
-     "odds_dec": 26.0,
+     "odds": "33/1",
+     "odds_dec": 34.0,
      "timeform_stars": 3,
      "commentary": "Won at Sakhir in January for George Scott and back to form in a first-time visor for new yard with comfortable success in 9-runner handicap at Newcastle (1m) in October. Not in the same form there on either start since, though.",
      "history": {
@@ -21130,8 +21130,8 @@
       "jockey_claim": null,
       "comment": "Led and clear, headed 2f out and dropped away quickly"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "7th",
+     "today_pos": 7,
      "rank": 7
     }
    ]
