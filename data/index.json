@@ -1,6 +1,6 @@
 {
  "app": "aw-improvers",
- "generated_at": "2027-01-02T07:20:23+00:00",
+ "generated_at": "2027-01-02T13:01:33+00:00",
  "latest": "2027-01-02",
  "days": [
   {
@@ -11,8 +11,8 @@
     "Wolverhampton"
    ],
    "races": 20,
-   "runners": 178,
-   "flagged": 35
+   "runners": 175,
+   "flagged": 34
   },
   {
    "date": "2027-01-01",

@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2027-01-02",
  "date_long": "Saturday 2 January 2027",
- "generated_at": "2027-01-02T07:20:23+00:00",
+ "generated_at": "2027-01-02T13:01:33+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Lingfield",
@@ -11,9 +11,9 @@
  ],
  "counts": {
   "races": 20,
-  "runners": 178,
-  "flagged": 35,
-  "live_plus": 10,
+  "runners": 175,
+  "flagged": 34,
+  "live_plus": 9,
   "races_flagged": 15,
   "by_course": {
    "Lingfield": 8,
@@ -21,11 +21,11 @@
    "Wolverhampton": 5
   },
   "by_grade": {
-   "live": 8,
+   "live": 7,
    "radar": 25,
    "strong": 2,
-   "thin": 113,
-   "watch": 30
+   "thin": 112,
+   "watch": 29
   }
  },
  "leaders": [
@@ -481,7 +481,7 @@
    "score": 34,
    "grade": "live",
    "grade_label": "Live improver",
-   "odds": "25/1",
+   "odds": "50/1",
    "jockey": "Charlie Tucker",
    "jockey_claim": 5,
    "trainer": "S Hodgson",
@@ -562,7 +562,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "10th"
   },
   {
    "race_id": 956124,
@@ -684,119 +684,6 @@
      "last": 74,
      "delta": 1,
      "label": "OR 75 (+1 vs last time)"
-    },
-    "flat_prev": true
-   },
-   "today_result": ""
-  },
-  {
-   "race_id": 956099,
-   "time": "14:27",
-   "meeting": "Wolverhampton",
-   "race_name": "All Weather Championships Handicap",
-   "distance": "1m 142y",
-   "class": "5",
-   "horse": "San Juanito",
-   "slug": "san-juanito",
-   "score": 32,
-   "grade": "live",
-   "grade_label": "Live improver",
-   "odds": "9/4",
-   "jockey": "Callum Shepherd",
-   "jockey_claim": 0,
-   "trainer": "M Murphy",
-   "last_run": {
-    "date": "2026-12-20",
-    "days_ago": 13,
-    "course": "Lingfield",
-    "distance": "1m 1y",
-    "distance_f": 8.0,
-    "race_name": "AWC Trials Day - Lingfield 2nd Jan 2027 Handicap",
-    "class": "6",
-    "run_type": "FLAT",
-    "going": "Standard",
-    "position": 1,
-    "runners": 6,
-    "result": "1st",
-    "odds": "11/8",
-    "odds_dec": 2.375,
-    "weight": "9-12",
-    "bha": 67,
-    "jockey": "",
-    "jockey_claim": null,
-    "comment": "Led, headed but remained prominent over 5f out, shaken up and hampered over 2f out, soon headway, all out towards finish, led post, just prevailed"
-   },
-   "factors": [
-    {
-     "kind": "note",
-     "label": "Won despite trouble",
-     "points": 12,
-     "detail": "“hampered”"
-    },
-    {
-     "kind": "class",
-     "label": "Class / handicap mark",
-     "points": 6,
-     "detail": "Class drop Cl6 → Cl5"
-    },
-    {
-     "kind": "weight",
-     "label": "Weight carried",
-     "points": 6,
-     "detail": "9-6 today vs 9-12 last time (-6lb)"
-    },
-    {
-     "kind": "course",
-     "label": "Proven C&D winner",
-     "points": 3,
-     "detail": "3 course-and-distance wins"
-    },
-    {
-     "kind": "form",
-     "label": "Won last time",
-     "points": 3,
-     "detail": "Last-start winner"
-    },
-    {
-     "kind": "form",
-     "label": "Recent run",
-     "points": 2,
-     "detail": "13 days ago"
-    }
-   ],
-   "changes": {
-    "trip": {
-     "delta_f": 0.64,
-     "drop_f": 0.0,
-     "direction": "up",
-     "label": "Up 0.64f",
-     "today": "1m 142y",
-     "last": "1m 1y"
-    },
-    "claim": {
-     "unavailable": true,
-     "label": "Last jockey's allowance unavailable",
-     "today": 0,
-     "last": null,
-     "delta": null
-    },
-    "weight": {
-     "today": "9-6",
-     "last": "9-12",
-     "delta_lbs": -6,
-     "label": "6lb lighter"
-    },
-    "class": {
-     "today": "5",
-     "last": "6",
-     "delta": -1,
-     "label": "Cl5 (down from Cl6)"
-    },
-    "mark": {
-     "today": 69,
-     "last": 67,
-     "delta": 2,
-     "label": "OR 69 (+2 vs last time)"
     },
     "flat_prev": true
    },
@@ -2394,7 +2281,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "3rd"
   },
   {
    "race_id": 956122,
@@ -3514,7 +3401,7 @@
    "score": 18,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "6/1",
+   "odds": "12/1",
    "jockey": "Hugh Horgan",
    "jockey_claim": 3,
    "trainer": "M L W Bell",
@@ -3619,7 +3506,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "4th"
   },
   {
    "race_id": 956120,
@@ -3633,8 +3520,8 @@
    "score": 18,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "4/1",
-   "jockey": "Billy Loughnane",
+   "odds": "7/2",
+   "jockey": "Marco Ghiani",
    "jockey_claim": 0,
    "trainer": "A King",
    "last_run": {
@@ -3726,7 +3613,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "7th"
   },
   {
    "race_id": 956099,
@@ -3959,7 +3846,7 @@
    "verdict": "CONCERT PARTY has recaptured her form for Hugo Palmer and should be able to defy a penalty. Blue Samuna can make the placings for the fourth start in a row, with Champagne Beau completing the shortlist.",
    "runners_total": 11,
    "non_runners": [],
-   "settled": false,
+   "settled": true,
    "top_score": 34,
    "top_horse": "Glamerous",
    "top_grade": "live",
@@ -3988,8 +3875,8 @@
      "jockey": "Charlie Tucker",
      "jockey_claim": 5,
      "trainer": "S Hodgson",
-     "odds": "25/1",
-     "odds_dec": 26.0,
+     "odds": "50/1",
+     "odds_dec": 51.0,
      "timeform_stars": 2,
      "commentary": "Showed a bit more in first-time blinkers when seventh of 14 in handicap at this course (1¼m, all-weather, 125/1) 39 days ago but hard to see her troubling the judge from out of the weights. Cheekpieces back on.",
      "history": {
@@ -4078,8 +3965,8 @@
       "jockey_claim": null,
       "comment": "Hampered start, in rear, pushed along 2f out, stayed on 1f out, never a factor"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "10th",
+     "today_pos": 10,
      "rank": 1
     },
     {
@@ -4202,8 +4089,8 @@
       "jockey_claim": null,
       "comment": "Held up in rear, headway 1f out, kept on well and switched right inside final furlong, went third towards finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 2
     },
     {
@@ -4228,8 +4115,8 @@
      "jockey": "Hugh Horgan",
      "jockey_claim": 3,
      "trainer": "M L W Bell",
-     "odds": "6/1",
-     "odds_dec": 7.0,
+     "odds": "12/1",
+     "odds_dec": 13.0,
      "timeform_stars": 3,
      "commentary": "In decent heart in the second half of 2026, making the frame on 4 of his 5 last outings. Suited by the way the race developed when third of 11 in minor event (11/2) at Wolverhampton (1½m) but others make more win appeal after 129 days off.",
      "history": {
@@ -4342,8 +4229,8 @@
       "jockey_claim": null,
       "comment": "Held up in rear, plenty to do when making headway on far side from 2f out, ridden inside final furlong, kept on, took third towards finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 3
     },
     {
@@ -4368,8 +4255,8 @@
      "jockey": "Ashley Lewis",
      "jockey_claim": 0,
      "trainer": "H Palmer",
-     "odds": "2/1",
-     "odds_dec": 3.0,
+     "odds": "4/6",
+     "odds_dec": 1.667,
      "timeform_stars": 5,
      "commentary": "Lost way in Ireland but placed on her first 2 starts for this yard prior to overcoming a pace bias to win a 13-runner handicap at Southwell (11f) 5 days ago. Still some way down in the weights and she's the one to beat under a penalty.",
      "history": {
@@ -4464,8 +4351,8 @@
       "jockey_claim": null,
       "comment": "Held up towards rear, ridden over 2f out, switched left for clear run 1f out, headway to lead towards finish, ran on well"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 4
     },
     {
@@ -4490,8 +4377,8 @@
      "jockey": "Oliver Carmichael",
      "jockey_claim": 5,
      "trainer": "Ian Williams",
-     "odds": "12/1",
-     "odds_dec": 13.0,
+     "odds": "33/1",
+     "odds_dec": 34.0,
      "timeform_stars": 3,
      "commentary": "Remains a maiden but posted one of better efforts for Ian Williams when 4¼ lengths fourth of 7 in handicap at Lingfield (2m) last month. Failed to back that up at Wolverhampton 11 days ago, though.",
      "history": {
@@ -4586,8 +4473,8 @@
       "jockey_claim": null,
       "comment": "In touch in fourth, ridden into third from 2f out, weakened inside final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "8th",
+     "today_pos": 8,
      "rank": 5
     },
     {
@@ -4608,8 +4495,8 @@
      "jockey": "Christian Howarth",
      "jockey_claim": 0,
      "trainer": "James Owen",
-     "odds": "7/2",
-     "odds_dec": 4.5,
+     "odds": "9/2",
+     "odds_dec": 5.5,
      "timeform_stars": 4,
      "commentary": "Still winless but she arrives on the back of 3 solid placed efforts, sporting cheekpieces when third of 7 in handicap at Wolverhampton (8.6f, 9/4) 12 days ago. Looks worth a crack at this longer trip and she can be in the mix again.",
      "history": {
@@ -4704,8 +4591,8 @@
       "jockey_claim": null,
       "comment": "Prominent, led over 6f out, headed over 1f out, no impression on winner inside final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 6
     },
     {
@@ -4730,8 +4617,8 @@
      "jockey": "Ben Pollard",
      "jockey_claim": 7,
      "trainer": "P Butler",
-     "odds": "33/1",
-     "odds_dec": 34.0,
+     "odds": "250/1",
+     "odds_dec": 251.0,
      "timeform_stars": 2,
      "commentary": "Yet to make much of an impact on the Flat and is probably opposable returning for a new yard (left Declan Queally) after 19 months off.",
      "history": {
@@ -4836,8 +4723,8 @@
       "jockey_claim": null,
       "comment": "Mid-division, outpaced 3f out, made no impression"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "9th",
+     "today_pos": 9,
      "rank": 7
     },
     {
@@ -4858,8 +4745,8 @@
      "jockey": "Molly Gunn",
      "jockey_claim": 5,
      "trainer": "D Flood",
-     "odds": "20/1",
-     "odds_dec": 21.0,
+     "odds": "33/1",
+     "odds_dec": 34.0,
      "timeform_stars": 2,
      "commentary": "Successful 3 times at up to 1½m during the summer but more miss than hit in recent months.",
      "history": {
@@ -4966,8 +4853,8 @@
       "jockey_claim": null,
       "comment": "Raced in rear throughout, never a factor"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 8
     },
     {
@@ -5078,8 +4965,8 @@
       "jockey_claim": null,
       "comment": "In rear, lost touch well over 2f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "7th",
+     "today_pos": 7,
      "rank": 9
     },
     {
@@ -5106,8 +4993,8 @@
      "jockey": "Darragh O'Sullivan",
      "jockey_claim": 5,
      "trainer": "A W Carroll",
-     "odds": "10/1",
-     "odds_dec": 11.0,
+     "odds": "25/1",
+     "odds_dec": 26.0,
      "timeform_stars": 3,
      "commentary": "A 3-time winner (including here at up to 2m) in 2025 for William Muir & Chris Grassick but struggled for form in 2026. Is at least becoming well treated.",
      "history": {
@@ -5196,8 +5083,8 @@
       "jockey_claim": null,
       "comment": "Held up behind leaders, ridden 2f out, weakened final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "11th",
+     "today_pos": 11,
      "rank": 10
     },
     {
@@ -5326,8 +5213,8 @@
       "jockey_claim": null,
       "comment": "Led, headed over 5f out, chased leaders after, outpaced over 2f out, weakened over 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 11
     }
    ]
@@ -5347,7 +5234,7 @@
    "verdict": "A chance is taken that the step back up in trip will spark UPEPO back to form from this reduced mark. Electric Bass is in good form and can go well again from a wide draw, with the low-mileage Perzaaneh also considered.",
    "runners_total": 11,
    "non_runners": [],
-   "settled": false,
+   "settled": true,
    "top_score": 17,
    "top_horse": "Perzaaneh",
    "top_grade": "watch",
@@ -5468,8 +5355,8 @@
       "jockey_claim": null,
       "comment": "Slowly away, held up in rear, some headway after 5f, ridden and in touch with leaders 2f out, kept on entering final furlong, no extra towards finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 1
     },
     {
@@ -5494,8 +5381,8 @@
      "jockey": "Shay Farmer",
      "jockey_claim": 3,
      "trainer": "Ian Williams",
-     "odds": "6/1",
-     "odds_dec": 7.0,
+     "odds": "3/1",
+     "odds_dec": 4.0,
      "timeform_stars": 3,
      "commentary": "Regular slow starter but arrives here in decent heart, placed on 3 outings prior to a plugging-on sixth of 12 in handicap at Wolverhampton (9.5f) 7 days ago. Longer trip might suit but she's not the easiest to score with.",
      "history": {
@@ -5596,8 +5483,8 @@
       "jockey_claim": null,
       "comment": "Towards rear, pushed along to make some headway 2f out, hung right over 1f out, kept on"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 2
     },
     {
@@ -5714,8 +5601,8 @@
       "jockey_claim": null,
       "comment": "Raced in rear, ridden over 2f out, headway and kept on inside final furlong, took fifth towards finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 3
     },
     {
@@ -5740,8 +5627,8 @@
      "jockey": "Owen Lewis",
      "jockey_claim": 3,
      "trainer": "R A Teal",
-     "odds": "5/2",
-     "odds_dec": 3.5,
+     "odds": "3/1",
+     "odds_dec": 4.0,
      "timeform_stars": 4,
      "commentary": "Still a maiden after 19 runs but largely ran with credit in 2026, most recently when second of 12 in handicap at Southwell (11f) 25 days ago. Wide draw perhaps isn't ideal but he should give another good account.",
      "history": {
@@ -5830,8 +5717,8 @@
       "jockey_claim": null,
       "comment": "Mounted in chute, went to post early, chased leaders, pushed along 3f out, stayed on and went second 1f out, no match for winner"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "10th",
+     "today_pos": 10,
      "rank": 4
     },
     {
@@ -5856,8 +5743,8 @@
      "jockey": "Oliver Carmichael",
      "jockey_claim": 5,
      "trainer": "Stephanie Cassidy",
-     "odds": "7/1",
-     "odds_dec": 8.0,
+     "odds": "11/1",
+     "odds_dec": 12.0,
      "timeform_stars": 3,
      "commentary": "Remains a maiden after 25 Flat runs. Came in for a good ride when third of 8 in handicap at this C&D (AW) 16 days ago and holds place claims again.",
      "history": {
@@ -5958,8 +5845,8 @@
       "jockey_claim": null,
       "comment": "Close up with leaders, headway to lead over 2f out, soon ridden, headed but kept on over 1f out, held close home"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 5
     },
     {
@@ -5980,8 +5867,8 @@
      "jockey": "Darragh O'Sullivan",
      "jockey_claim": 5,
      "trainer": "A W Carroll",
-     "odds": "25/1",
-     "odds_dec": 26.0,
+     "odds": "9/2",
+     "odds_dec": 5.5,
      "timeform_stars": 5,
      "commentary": "Four-time C&D winner who has failed to make an impact over inadequate trips on 3 starts since returning from an absence. 7 lb below last winning mark and he's very interesting now going back up in distance.",
      "history": {
@@ -6082,8 +5969,8 @@
       "jockey_claim": null,
       "comment": "Slowly away, always in rear"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "11th",
+     "today_pos": 11,
      "rank": 6
     },
     {
@@ -6108,8 +5995,8 @@
      "jockey": "Ashley Lewis",
      "jockey_claim": 0,
      "trainer": "B J Murphy",
-     "odds": "10/1",
-     "odds_dec": 11.0,
+     "odds": "22/1",
+     "odds_dec": 23.0,
      "timeform_stars": 2,
      "commentary": "Benefited from a good ride when ending losing run in classified event over C&D in August for Pat Phelan. Posted a good third of 9 on yard debut in handicap at Brighton (1½m, good) but has shown his form only once across 4 recent starts over hurdles.",
      "history": {
@@ -6186,8 +6073,8 @@
       "jockey_claim": null,
       "comment": "Led, headed 3rd, tracked front pair, hit 6th, flattened 4 out, pushed along next and dropped away"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 7
     },
     {
@@ -6212,8 +6099,8 @@
      "jockey": "Charlie Tucker",
      "jockey_claim": 5,
      "trainer": "M Madgwick",
-     "odds": "12/1",
-     "odds_dec": 13.0,
+     "odds": "16/1",
+     "odds_dec": 17.0,
      "timeform_stars": 2,
      "commentary": "Winless in either code since 2024 and he was much too free after a 6-month break when eighth of 15 in handicap hurdle at Lingfield (19f, good, 40/1) 21 days ago. Others make more appeal.",
      "history": {
@@ -6296,8 +6183,8 @@
       "jockey_claim": null,
       "comment": "In touch with leaders, soon settled in midfield, outpaced after 3 out, weakened before 2 out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 8
     },
     {
@@ -6318,8 +6205,8 @@
      "jockey": "Jack Nicholls",
      "jockey_claim": 0,
      "trainer": "H J Evans",
-     "odds": "5/1",
-     "odds_dec": 6.0,
+     "odds": "14/1",
+     "odds_dec": 15.0,
      "timeform_stars": 3,
      "commentary": "Maiden on the Flat and over hurdles for Gavin Cromwell in Ireland but offered something to work with on her second outing for this yard when third of 8 in handicap (66/1) at Kempton (1½m) 24 days ago, involved until late on despite racing freely. Player if able to build on that.",
      "history": {
@@ -6414,8 +6301,8 @@
       "jockey_claim": null,
       "comment": "Chased leaders, ridden to chase winner over 1f out, kept on one pace final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "8th",
+     "today_pos": 8,
      "rank": 9
     },
     {
@@ -6436,8 +6323,8 @@
      "jockey": "Rose Dawes",
      "jockey_claim": 0,
      "trainer": "M Crawley",
-     "odds": "20/1",
-     "odds_dec": 21.0,
+     "odds": "22/1",
+     "odds_dec": 23.0,
      "timeform_stars": 3,
      "commentary": "Sole win came at Yarmouth in August 2025 but there was some encouragement to be taken from his fourth at Windsor on yard debut. Down the field in a Market Rasen novice hurdle since.",
      "history": {
@@ -6508,8 +6395,8 @@
       "jockey_claim": null,
       "comment": "Towards rear, made some headway before 2 out, weakened after last"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "9th",
+     "today_pos": 9,
      "rank": 10
     },
     {
@@ -6530,8 +6417,8 @@
      "jockey": "Finlay Bassett",
      "jockey_claim": 7,
      "trainer": "P Butler",
-     "odds": "16/1",
-     "odds_dec": 17.0,
+     "odds": "25/1",
+     "odds_dec": 26.0,
      "timeform_stars": 2,
      "commentary": "Minor promise only for Daniel McLoughlin in Ireland and she returns from 11 months off.",
      "history": {
@@ -6624,8 +6511,8 @@
       "jockey_claim": null,
       "comment": "Led, took keen hold, ridden and headed entering straight, weakened"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "7th",
+     "today_pos": 7,
      "rank": 11
     }
    ]
@@ -6647,7 +6534,7 @@
    "non_runners": [
     "Atherstone Warrior"
    ],
-   "settled": false,
+   "settled": true,
    "top_score": 18,
    "top_horse": "Believitanducan",
    "top_grade": "radar",
@@ -6669,11 +6556,11 @@
      "headgear": [],
      "headgear_codes": [],
      "official_rating": 91,
-     "jockey": "Billy Loughnane",
+     "jockey": "Marco Ghiani",
      "jockey_claim": 0,
      "trainer": "A King",
-     "odds": "4/1",
-     "odds_dec": 5.0,
+     "odds": "7/2",
+     "odds_dec": 4.5,
      "timeform_stars": 3,
      "commentary": "Completed a quick-fire hat-trick in Northumberland Vase at Newcastle (2m) in June. Emerged with plenty of credit when placed all 3 runs since, latest when 2l second of 13 to Align The Stars at Kempton (2m) 24 days ago. Can go well again.",
      "history": {
@@ -6774,8 +6661,8 @@
       "jockey_claim": null,
       "comment": "Chased leaders, headway to chase leader after 8f, ridden over 2f out, stayed on well from over 1f out, snatched second close home"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "7th",
+     "today_pos": 7,
      "rank": 1
     },
     {
@@ -6800,8 +6687,8 @@
      "jockey": "Daniel Muscutt",
      "jockey_claim": 0,
      "trainer": "C Johnston",
-     "odds": "11/4",
-     "odds_dec": 3.75,
+     "odds": "10/3",
+     "odds_dec": 4.333,
      "timeform_stars": 4,
      "commentary": "Landed the Northumberland Plate at Newcastle in June. Turf form dipped in the autumn but back from a break with ready success in 13-runner handicap at Kempton (2m) 24 days ago by 2l from Believitanducan. Up 4 lb but a likely player.",
      "history": {
@@ -6914,8 +6801,8 @@
       "jockey_claim": null,
       "comment": "Held up behind leaders, ridden over 2f out, stayed on strongly from over 1f out, led inside final furlong, pushed clear final 110 yards"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 2
     },
     {
@@ -6940,8 +6827,8 @@
      "jockey": "Pierre-Louis Jamin",
      "jockey_claim": 0,
      "trainer": "Tom Dascombe",
-     "odds": "8/1",
-     "odds_dec": 9.0,
+     "odds": "7/1",
+     "odds_dec": 8.0,
      "timeform_stars": 3,
      "commentary": "Not seen until October in 2026 but returned with victory in 2m handicap at Ascot. Has backed it up with solid efforts to twice make the frame at Kempton, fourth of 13 to Align The Stars on latter occasion. Possibilities.",
      "history": {
@@ -7036,8 +6923,8 @@
       "jockey_claim": null,
       "comment": "Mid-division, ridden over 2f out, kept on well from over 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "8th",
+     "today_pos": 8,
      "rank": 3
     },
     {
@@ -7062,8 +6949,8 @@
      "jockey": "Harry Davies",
      "jockey_claim": 0,
      "trainer": "S Crisford",
-     "odds": "5/1",
-     "odds_dec": 6.0,
+     "odds": "11/4",
+     "odds_dec": 3.75,
      "timeform_stars": 5,
      "commentary": "Doubled his tally for 2026 in emphatic style at Kempton (2m) in October when swooping from last to first. Backed it up with a solid sixth of 13 to Align The Stars there (2m) 24 days ago, especially given he wasn't ideally positioned in rear. Remains one to be interested in.",
      "history": {
@@ -7152,8 +7039,8 @@
       "jockey_claim": null,
       "comment": "Slowly into stride, in rear, ridden over 2f out, ran on well from over 1f out, never nearer"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 4
     },
     {
@@ -7178,8 +7065,8 @@
      "jockey": "H Crouch",
      "jockey_claim": 0,
      "trainer": "S Crisford",
-     "odds": "10/1",
-     "odds_dec": 11.0,
+     "odds": "14/1",
+     "odds_dec": 15.0,
      "timeform_stars": 3,
      "commentary": "As good as ever when recording a wide-margin win on heavy at Goodwood (2m) in September. Gave the impression the run was needed after a break when eighth of 10 at Wolverhampton (2m) 26 days ago and can take a step forward now.",
      "history": {
@@ -7286,8 +7173,8 @@
       "jockey_claim": null,
       "comment": "Prominent, shaken up over 3f out, weakened inside final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "10th",
+     "today_pos": 10,
      "rank": 5
     },
     {
@@ -7404,8 +7291,8 @@
       "jockey_claim": null,
       "comment": "Chased leader, led after 4f, ridden 2f out, headed inside final furlong, lost second close home"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 6
     },
     {
@@ -7430,8 +7317,8 @@
      "jockey": "S D Bowen",
      "jockey_claim": 0,
      "trainer": "Ian Williams",
-     "odds": "33/1",
-     "odds_dec": 34.0,
+     "odds": "80/1",
+     "odds_dec": 81.0,
      "timeform_stars": 2,
      "commentary": "Has proved more miss than hit since winning at Kempton last October. Again well held on return there after 9-month absence last month and now has a bit to prove.",
      "history": {
@@ -7538,8 +7425,8 @@
       "jockey_claim": null,
       "comment": "Held up behind leaders, strongly ridden over 2f out, weakened over 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "9th",
+     "today_pos": 9,
      "rank": 7
     },
     {
@@ -7560,8 +7447,8 @@
      "jockey": "Olivia Haines",
      "jockey_claim": 7,
      "trainer": "N B King",
-     "odds": "33/1",
-     "odds_dec": 34.0,
+     "odds": "20/1",
+     "odds_dec": 21.0,
      "timeform_stars": 3,
      "commentary": "Much improved for current yard with 5 wins in first half of 2026, including 3 over C&D. Comes here on the back of a good recent fourth over hurdles at Huntingdon so can't be dismissed.",
      "history": {
@@ -7638,8 +7525,8 @@
       "jockey_claim": null,
       "comment": "Led, not fluent 3 out, soon ridden and headed, weakened 2 out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 8
     },
     {
@@ -7660,8 +7547,8 @@
      "jockey": "Charlie Tucker",
      "jockey_claim": 7,
      "trainer": "A M Balding",
-     "odds": "10/1",
-     "odds_dec": 11.0,
+     "odds": "28/1",
+     "odds_dec": 29.0,
      "timeform_stars": 3,
      "commentary": "Bagged 4 wins in an excellent 2025, gaining final one at Goodwood (2m) in August. Very lightly raced since but resumed from 6 months off with an encouraging fourth at Kempton (2m) in March. Back from another absence now but he's no forlorn hope.",
      "history": {
@@ -7768,8 +7655,8 @@
       "jockey_claim": null,
       "comment": "Mid-division, ridden over 2f out, kept on from over 1f out, never nearer"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 9
     },
     {
@@ -7790,8 +7677,8 @@
      "jockey": "Jack Nicholls",
      "jockey_claim": 3,
      "trainer": "Miss A Murphy",
-     "odds": "16/1",
-     "odds_dec": 17.0,
+     "odds": "40/1",
+     "odds_dec": 41.0,
      "timeform_stars": 2,
      "commentary": "Scored at Fairyhouse in June and shaped as if in good form in 3 subsequent runs for Willie Mullins, tongue tied and drawn wide when eleventh at Leopardstown in October. Makes yard/polytrack debut after a break and needs to hit the ground running.",
      "history": {
@@ -7890,8 +7777,8 @@
       "jockey_claim": null,
       "comment": "Towards rear, pushed along early straight, ridden in rear of mid-division over 1f out, no impression and kept on one pace"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 10
     }
    ]
@@ -8593,8 +8480,10 @@
    "going": "Standard",
    "surface": "POLYTRACK",
    "verdict": "This is wide open and it could pay to side with the returning COOL HOOF LUKE who rates the pick at the weights and should find this speed-favouring track to his liking. Royal Zabeel is also greatly respected despite the lack of a recent run, while recent C&D scorers Uncle Don and Hucklesbrook can also play a prominent role in this cracking sprint.",
-   "runners_total": 12,
-   "non_runners": [],
+   "runners_total": 11,
+   "non_runners": [
+    "Ancient State"
+   ],
    "settled": false,
    "top_score": 31,
    "top_horse": "Hucklesbrook",
@@ -9231,130 +9120,6 @@
      "rank": 5
     },
     {
-     "horse": "Ancient State",
-     "slug": "ancient-state",
-     "cloth": 9,
-     "draw": 9,
-     "age": 5,
-     "form": "52631-7",
-     "days": 1,
-     "status": "RUNNER",
-     "doubtful": false,
-     "weight": "8-6",
-     "weight_lbs": 118,
-     "headgear": [
-      "Blinkers",
-      "Tongue strap"
-     ],
-     "headgear_codes": [
-      "b",
-      "t"
-     ],
-     "official_rating": 90,
-     "jockey": "Shay Farmer",
-     "jockey_claim": 5,
-     "trainer": "Adam Kirby",
-     "odds": "5/1",
-     "odds_dec": 6.0,
-     "timeform_stars": 3,
-     "commentary": "Much improved for current yard in 2026, making it 5 wins for the year when scoring at Newcastle (5f) in December despite hanging left in first-time blinkers. Not so good at Southwell on Friday.",
-     "history": {
-      "course_distance_wins": 0,
-      "course_wins": 1,
-      "distance_wins": 1
-     },
-     "score": 14,
-     "grade": "watch",
-     "grade_label": "Watch",
-     "flagged": false,
-     "factors": [
-      {
-       "kind": "weight",
-       "label": "Weight carried",
-       "points": 6,
-       "detail": "8-6 today vs 9-4 last time (-12lb)"
-      },
-      {
-       "kind": "claim",
-       "label": "Jockey allowance",
-       "points": 5,
-       "detail": "5lb claimer keeps the ride"
-      },
-      {
-       "kind": "form",
-       "label": "Recent run",
-       "points": 2,
-       "detail": "1 day ago"
-      },
-      {
-       "kind": "course",
-       "label": "Proven at course/distance",
-       "points": 1,
-       "detail": "1 course win; 1 distance win"
-      }
-     ],
-     "changes": {
-      "trip": {
-       "delta_f": 1.03,
-       "drop_f": 0.0,
-       "direction": "up",
-       "label": "Up 1.03f",
-       "today": "6f 1y",
-       "last": "4f 214y"
-      },
-      "claim": {
-       "today": 5,
-       "last": 5,
-       "delta": 0,
-       "label": "5lb claimer again",
-       "jockey_last": "Shay Farmer"
-      },
-      "weight": {
-       "today": "8-6",
-       "last": "9-4",
-       "delta_lbs": -12,
-       "label": "12lb lighter"
-      },
-      "class": {
-       "today": "2",
-       "last": "2",
-       "delta": 0,
-       "label": "Same class (Cl2)"
-      },
-      "mark": {
-       "today": 90,
-       "last": 90,
-       "delta": 0,
-       "label": "Same mark (OR 90)"
-      },
-      "flat_prev": true
-     },
-     "last_run": {
-      "date": "2027-01-01",
-      "days_ago": 1,
-      "course": "Southwell",
-      "distance": "4f 214y",
-      "distance_f": 4.97,
-      "race_name": "Make The Move To Midnite Handicap",
-      "class": "2",
-      "run_type": "FLAT",
-      "going": "Standard",
-      "position": 7,
-      "runners": 10,
-      "result": "7th",
-      "odds": "13/2",
-      "odds_dec": 7.5,
-      "weight": "9-4",
-      "bha": 90,
-      "jockey": "Shay Farmer",
-      "jockey_claim": 5,
-      "comment": "Never better than midfield"
-     },
-     "today_result": "",
-     "today_pos": 0,
-     "rank": 6
-    },
-    {
      "horse": "So Darn Hot",
      "slug": "so-darn-hot",
      "cloth": 8,
@@ -9470,7 +9235,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 7
+     "rank": 6
     },
     {
      "horse": "Dandana",
@@ -9598,7 +9363,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 8
+     "rank": 7
     },
     {
      "horse": "Cool Hoof Luke",
@@ -9722,7 +9487,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 9
+     "rank": 8
     },
     {
      "horse": "Lakers",
@@ -9846,7 +9611,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 10
+     "rank": 9
     },
     {
      "horse": "Royal Zabeel",
@@ -9863,8 +9628,8 @@
      "headgear": [],
      "headgear_codes": [],
      "official_rating": 110,
-     "jockey": "Cieren Fallon",
-     "jockey_claim": 0,
+     "jockey": "Ashley Lewis",
+     "jockey_claim": 3,
      "trainer": "M Appleby",
      "odds": "8/1",
      "odds_dec": 9.0,
@@ -9929,7 +9694,7 @@
       "claim": {
        "unavailable": true,
        "label": "Last jockey's allowance unavailable",
-       "today": 0,
+       "today": 3,
        "last": null,
        "delta": null
       },
@@ -9976,7 +9741,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 11
+     "rank": 10
     },
     {
      "horse": "Mitbaahy",
@@ -10110,7 +9875,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 12
+     "rank": 11
     }
    ]
   },
@@ -12335,14 +12100,16 @@
    "going": "Standard",
    "surface": "ALLWEATHER",
    "verdict": "MOONLIT SURF faces a sterner assignment than for her breakthrough C&D victory 4 days ago, yet she remains sufficiently lightly raced to think she has yet to reach her ceiling and could be the answer turned out quickly under a penalty. There are several potential dangers, headed up by hat-trick seeking San Juanito, Enricher and Mini Mac. Leopards Rock could also be of interest if responding to the fitting of a visor.",
-   "runners_total": 11,
-   "non_runners": [],
+   "runners_total": 10,
+   "non_runners": [
+    "San Juanito"
+   ],
    "settled": false,
    "top_score": 37,
    "top_horse": "Law Supreme",
    "top_grade": "live",
    "top_grade_label": "Live improver",
-   "flagged_count": 3,
+   "flagged_count": 2,
    "runners": [
     {
      "horse": "Law Supreme",
@@ -12469,140 +12236,6 @@
      "rank": 1
     },
     {
-     "horse": "San Juanito",
-     "slug": "san-juanito",
-     "cloth": 6,
-     "draw": 10,
-     "age": 5,
-     "form": "210211-",
-     "days": 13,
-     "status": "RUNNER",
-     "doubtful": false,
-     "weight": "9-6",
-     "weight_lbs": 132,
-     "headgear": [
-      "Cheek pieces"
-     ],
-     "headgear_codes": [
-      "p"
-     ],
-     "official_rating": 69,
-     "jockey": "Callum Shepherd",
-     "jockey_claim": 0,
-     "trainer": "M Murphy",
-     "odds": "9/4",
-     "odds_dec": 3.25,
-     "timeform_stars": 4,
-     "commentary": "Going through a good spell, better placed than most when making it 3 wins from last 5 starts at Lingfield (1m) 13 days ago. Remains with handicapping scope following a 2 lb rise and definite claims for all he's drawn wider than ideal on this occasion.",
-     "history": {
-      "course_distance_wins": 3,
-      "course_wins": 0,
-      "distance_wins": 0
-     },
-     "score": 32,
-     "grade": "live",
-     "grade_label": "Live improver",
-     "flagged": true,
-     "factors": [
-      {
-       "kind": "note",
-       "label": "Won despite trouble",
-       "points": 12,
-       "detail": "“hampered”"
-      },
-      {
-       "kind": "class",
-       "label": "Class / handicap mark",
-       "points": 6,
-       "detail": "Class drop Cl6 → Cl5"
-      },
-      {
-       "kind": "weight",
-       "label": "Weight carried",
-       "points": 6,
-       "detail": "9-6 today vs 9-12 last time (-6lb)"
-      },
-      {
-       "kind": "course",
-       "label": "Proven C&D winner",
-       "points": 3,
-       "detail": "3 course-and-distance wins"
-      },
-      {
-       "kind": "form",
-       "label": "Won last time",
-       "points": 3,
-       "detail": "Last-start winner"
-      },
-      {
-       "kind": "form",
-       "label": "Recent run",
-       "points": 2,
-       "detail": "13 days ago"
-      }
-     ],
-     "changes": {
-      "trip": {
-       "delta_f": 0.64,
-       "drop_f": 0.0,
-       "direction": "up",
-       "label": "Up 0.64f",
-       "today": "1m 142y",
-       "last": "1m 1y"
-      },
-      "claim": {
-       "unavailable": true,
-       "label": "Last jockey's allowance unavailable",
-       "today": 0,
-       "last": null,
-       "delta": null
-      },
-      "weight": {
-       "today": "9-6",
-       "last": "9-12",
-       "delta_lbs": -6,
-       "label": "6lb lighter"
-      },
-      "class": {
-       "today": "5",
-       "last": "6",
-       "delta": -1,
-       "label": "Cl5 (down from Cl6)"
-      },
-      "mark": {
-       "today": 69,
-       "last": 67,
-       "delta": 2,
-       "label": "OR 69 (+2 vs last time)"
-      },
-      "flat_prev": true
-     },
-     "last_run": {
-      "date": "2026-12-20",
-      "days_ago": 13,
-      "course": "Lingfield",
-      "distance": "1m 1y",
-      "distance_f": 8.0,
-      "race_name": "AWC Trials Day - Lingfield 2nd Jan 2027 Handicap",
-      "class": "6",
-      "run_type": "FLAT",
-      "going": "Standard",
-      "position": 1,
-      "runners": 6,
-      "result": "1st",
-      "odds": "11/8",
-      "odds_dec": 2.375,
-      "weight": "9-12",
-      "bha": 67,
-      "jockey": "",
-      "jockey_claim": null,
-      "comment": "Led, headed but remained prominent over 5f out, shaken up and hampered over 2f out, soon headway, all out towards finish, led post, just prevailed"
-     },
-     "today_result": "",
-     "today_pos": 0,
-     "rank": 2
-    },
-    {
      "horse": "Phone Tag",
      "slug": "phone-tag",
      "cloth": 5,
@@ -12718,7 +12351,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 3
+     "rank": 2
     },
     {
      "horse": "R P Mcmurphy",
@@ -12852,7 +12485,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 4
+     "rank": 3
     },
     {
      "horse": "Mini Mac",
@@ -12980,7 +12613,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 5
+     "rank": 4
     },
     {
      "horse": "Moonlit Surf",
@@ -13114,7 +12747,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 6
+     "rank": 5
     },
     {
      "horse": "Enricher",
@@ -13254,7 +12887,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 7
+     "rank": 6
     },
     {
      "horse": "Oratorical",
@@ -13370,7 +13003,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 8
+     "rank": 7
     },
     {
      "horse": "He's A Gentleman",
@@ -13498,7 +13131,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 9
+     "rank": 8
     },
     {
      "horse": "Leopards Rock",
@@ -13608,7 +13241,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 10
+     "rank": 9
     },
     {
      "horse": "Red Hat Eagle",
@@ -13744,7 +13377,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 11
+     "rank": 10
     }
    ]
   },
@@ -17658,8 +17291,10 @@
    "going": "Standard",
    "surface": "ALLWEATHER",
    "verdict": "An open-looking handicap with a chance taken on KINNALARGY. David O'Meara's 4-y-o wasn't seen to best effect over 7f here last time and, now returned to sprinting in a first-time visor, could represent a spot of value from a career-low mark. Lieutenant Kije is an obvious danger having found only a thriving sort too good last time, although if Teardrops were to line up bidding for a 5-timer after Friday's Newcastle success he'd have to be considered the one to beat.",
-   "runners_total": 7,
-   "non_runners": [],
+   "runners_total": 6,
+   "non_runners": [
+    "Teardrops"
+   ],
    "settled": false,
    "top_score": 37,
    "top_horse": "General Assembly",
@@ -18202,152 +17837,6 @@
      "rank": 4
     },
     {
-     "horse": "Teardrops",
-     "slug": "teardrops",
-     "cloth": 3,
-     "draw": 3,
-     "age": 5,
-     "form": "33111-1",
-     "days": 1,
-     "status": "RUNNER",
-     "doubtful": false,
-     "weight": "10-0",
-     "weight_lbs": 140,
-     "headgear": [
-      "Blinkers"
-     ],
-     "headgear_codes": [
-      "b"
-     ],
-     "official_rating": 67,
-     "jockey": "Myla Coppins",
-     "jockey_claim": 5,
-     "trainer": "A W Carroll",
-     "odds": "11/8",
-     "odds_dec": 2.375,
-     "timeform_stars": 4,
-     "commentary": "Has really found his feet since the blinkers went back on, getting the 4-timer up with a last-gasp success at Newcastle (5f) on Friday. This is open but he has to be feared if turned out again quickly under a penalty.",
-     "history": {
-      "course_distance_wins": 0,
-      "course_wins": 0,
-      "distance_wins": 3
-     },
-     "score": 5,
-     "grade": "thin",
-     "grade_label": "Thin case",
-     "flagged": false,
-     "factors": [
-      {
-       "kind": "note",
-       "label": "Late headway / kept on",
-       "points": 7,
-       "detail": "headway"
-      },
-      {
-       "kind": "form",
-       "label": "Won last time",
-       "points": 3,
-       "detail": "Last-start winner"
-      },
-      {
-       "kind": "note",
-       "label": "In contention",
-       "points": 2,
-       "detail": "pressed, led"
-      },
-      {
-       "kind": "form",
-       "label": "Recent run",
-       "points": 2,
-       "detail": "1 day ago"
-      },
-      {
-       "kind": "course",
-       "label": "Proven at course/distance",
-       "points": 1,
-       "detail": "3 distance wins"
-      },
-      {
-       "kind": "claim",
-       "label": "Allowance lost",
-       "points": -2,
-       "detail": "5lb claim now vs 7lb last time"
-      },
-      {
-       "kind": "class",
-       "label": "Class / handicap mark",
-       "points": -4,
-       "detail": "Class rise Cl4 → Cl5"
-      },
-      {
-       "kind": "weight",
-       "label": "Weight carried",
-       "points": -4,
-       "detail": "10-0 today vs 8-10 last time (+18lb)"
-      }
-     ],
-     "changes": {
-      "trip": {
-       "delta_f": 0.1,
-       "drop_f": 0.0,
-       "direction": "same",
-       "label": "Same trip",
-       "today": "5f 21y",
-       "last": "5f"
-      },
-      "claim": {
-       "today": 5,
-       "last": 7,
-       "delta": -2,
-       "label": "-2lb less allowance",
-       "jockey_last": "Charlie Tucker"
-      },
-      "weight": {
-       "today": "10-0",
-       "last": "8-10",
-       "delta_lbs": 18,
-       "label": "18lb heavier"
-      },
-      "class": {
-       "today": "5",
-       "last": "4",
-       "delta": 1,
-       "label": "Cl5 (up from Cl4)"
-      },
-      "mark": {
-       "today": 67,
-       "last": 67,
-       "delta": 0,
-       "label": "Same mark (OR 67)"
-      },
-      "flat_prev": true
-     },
-     "last_run": {
-      "date": "2027-01-01",
-      "days_ago": 1,
-      "course": "Newcastle",
-      "distance": "5f",
-      "distance_f": 5.0,
-      "race_name": "Midnite It's Actually Pretty Good Handicap",
-      "class": "4",
-      "run_type": "FLAT",
-      "going": "Standard",
-      "position": 1,
-      "runners": 10,
-      "result": "1st",
-      "odds": "5/1",
-      "odds_dec": 6.0,
-      "weight": "8-10",
-      "bha": 67,
-      "jockey": "Charlie Tucker",
-      "jockey_claim": 7,
-      "comment": "Held up towards rear far side, rapid headway over 1f out, led inside final 110yds, just held on when pressed final strides"
-     },
-     "today_result": "",
-     "today_pos": 0,
-     "rank": 5
-    },
-    {
      "horse": "Lieutenant Kije",
      "slug": "lieutenant-kije",
      "cloth": 1,
@@ -18463,7 +17952,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 6
+     "rank": 5
     },
     {
      "horse": "Hint Of Humour",
@@ -18593,7 +18082,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 7
+     "rank": 6
     }
    ]
   },
