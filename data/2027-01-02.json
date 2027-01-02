@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2027-01-02",
  "date_long": "Saturday 2 January 2027",
- "generated_at": "2027-01-02T14:31:38+00:00",
+ "generated_at": "2027-01-02T15:01:47+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Lingfield",
@@ -576,7 +576,7 @@
    "score": 34,
    "grade": "live",
    "grade_label": "Live improver",
-   "odds": "8/1",
+   "odds": "15/2",
    "jockey": "Marco Ghiani",
    "jockey_claim": 0,
    "trainer": "M Botti",
@@ -687,7 +687,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "2nd"
   },
   {
    "race_id": 956124,
@@ -806,7 +806,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "6th"
   },
   {
    "race_id": 956122,
@@ -2402,7 +2402,7 @@
    "score": 24,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "7/1",
+   "odds": "14/1",
    "jockey": "Ashley Lewis",
    "jockey_claim": 3,
    "trainer": "E Walker",
@@ -2501,7 +2501,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "8th"
   },
   {
    "race_id": 956097,
@@ -3714,7 +3714,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "7th"
   },
   {
    "race_id": 956091,
@@ -12104,7 +12104,7 @@
    "non_runners": [
     "San Juanito"
    ],
-   "settled": false,
+   "settled": true,
    "top_score": 37,
    "top_horse": "Law Supreme",
    "top_grade": "live",
@@ -12349,8 +12349,8 @@
       "jockey_claim": null,
       "comment": "Mid-division, not clear run over 1f out, not clear run inside final furlong, never had chance to close"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "7th",
+     "today_pos": 7,
      "rank": 2
     },
     {
@@ -12483,8 +12483,8 @@
       "jockey_claim": null,
       "comment": "Held up behind leaders, ridden to chase leader 2f out, weakened final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "10th",
+     "today_pos": 10,
      "rank": 3
     },
     {
@@ -12611,8 +12611,8 @@
       "jockey_claim": null,
       "comment": "Prominent, ridden over 2f out, headway to lead over 1f out, headed inside final furlong, kept on"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 4
     },
     {
@@ -12745,8 +12745,8 @@
       "jockey_claim": 0,
       "comment": "Towards rear, closed on inner 3f out, pushed along into third 2f out, kept on well and led final 110yds, ran on"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "8th",
+     "today_pos": 8,
      "rank": 5
     },
     {
@@ -12885,8 +12885,8 @@
       "jockey_claim": null,
       "comment": "Chased leaders, steadied 4f out, headway over 1f out, kept on and went third well inside final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 6
     },
     {
@@ -13239,8 +13239,8 @@
       "jockey_claim": null,
       "comment": "Tracked front pair, pushed along 2f out, weakened inside final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "9th",
+     "today_pos": 9,
      "rank": 9
     },
     {
@@ -13396,7 +13396,7 @@
    "verdict": "This is wide open. ZOOELLA bagged a fourth win of the season here last time and with that form having been well advertised since she is taken to defy a 3 lb weights rise and go in again. Handle With Care has an excellent record round here and is next on the list, while Um Wadi and Ziggy's Queen can also play a prominent role.",
    "runners_total": 8,
    "non_runners": [],
-   "settled": false,
+   "settled": true,
    "top_score": 34,
    "top_horse": "Handle With Care",
    "top_grade": "live",
@@ -13425,8 +13425,8 @@
      "jockey": "Marco Ghiani",
      "jockey_claim": 0,
      "trainer": "M Botti",
-     "odds": "8/1",
-     "odds_dec": 9.0,
+     "odds": "15/2",
+     "odds_dec": 8.5,
      "timeform_stars": 4,
      "commentary": "All 3 career victories have been gained here (2 over C&D). Back on song in first-time blinkers (retained) with second of 6 in handicap at Wolverhampton (7f) 19 days ago. Must enter calculations back here.",
      "history": {
@@ -13545,8 +13545,8 @@
       "jockey_claim": null,
       "comment": "Led, ridden and headed over 1f out, kept on final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 1
     },
     {
@@ -13687,8 +13687,8 @@
       "jockey_claim": null,
       "comment": "Held up towards rear, headway 2f out, ridden and kept on from over 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 2
     },
     {
@@ -13709,8 +13709,8 @@
      "jockey": "Ashley Lewis",
      "jockey_claim": 3,
      "trainer": "E Walker",
-     "odds": "7/1",
-     "odds_dec": 8.0,
+     "odds": "14/1",
+     "odds_dec": 15.0,
      "timeform_stars": 3,
      "commentary": "Got right back on track on her all-weather debut with success in 10-runner handicap at Wolverhampton (6f) 33 days ago, getting up late on. Effective over this longer trip and not taken lightly on polytrack debut.",
      "history": {
@@ -13817,8 +13817,8 @@
       "jockey_claim": null,
       "comment": "Held up in rear, waiting for room on inside over 2f out, good headway from over 1f out, ran on well inside final furlong, went second close home, led post"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "8th",
+     "today_pos": 8,
      "rank": 3
     },
     {
@@ -13845,8 +13845,8 @@
      "jockey": "Billy Loughnane",
      "jockey_claim": 0,
      "trainer": "G Boughey",
-     "odds": "3/1",
-     "odds_dec": 4.0,
+     "odds": "2/1",
+     "odds_dec": 3.0,
      "timeform_stars": 3,
      "commentary": "Has made a bright start for current yard with handicap wins at Wolverhampton and Kempton this winter. Good third of 5 back at Wolverhampton last time. Can go well again with cheekpieces added for first time.",
      "history": {
@@ -13953,8 +13953,8 @@
       "jockey_claim": null,
       "comment": "Held up towards rear, ridden 2f out, switched right and kept on well from over 1f out, never nearer"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 4
     },
     {
@@ -13975,8 +13975,8 @@
      "jockey": "H Crouch",
      "jockey_claim": 0,
      "trainer": "R M Beckett",
-     "odds": "11/8",
-     "odds_dec": 2.375,
+     "odds": "7/2",
+     "odds_dec": 4.5,
      "timeform_stars": 5,
      "commentary": "Is enjoying a fine season and notched success number 4 in 5-runner handicap here (6f) in November. Up 3 lb but runner-up has gone in since so rates a big player.",
      "history": {
@@ -14083,8 +14083,8 @@
       "jockey_claim": null,
       "comment": "Tracked leader, headway to lead over 1f out, soon briefly headed, ran on gamely to lead again inside final furlong, always doing enough towards finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 5
     },
     {
@@ -14109,8 +14109,8 @@
      "jockey": "Paddy Bradley",
      "jockey_claim": 0,
      "trainer": "C Fellowes",
-     "odds": "12/1",
-     "odds_dec": 13.0,
+     "odds": "13/2",
+     "odds_dec": 7.5,
      "timeform_stars": 3,
      "commentary": "Consistent sort who doubled her tally for 2026 in 7f handicap at Wolverhampton in November. Backed it up with a solid fifth of 8 there (7f) since. Can make her presence felt.",
      "history": {
@@ -14217,8 +14217,8 @@
       "jockey_claim": null,
       "comment": "Midfield, ridden over 1f out, kept on one pace inside final 110yds"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 6
     },
     {
@@ -14239,8 +14239,8 @@
      "jockey": "Daniel Muscutt",
      "jockey_claim": 0,
      "trainer": "J R Fanshawe",
-     "odds": "12/1",
-     "odds_dec": 13.0,
+     "odds": "5/1",
+     "odds_dec": 6.0,
      "timeform_stars": 3,
      "commentary": "C&D winner in April who doubled her tally at Yarmouth (7f) in September. Respectable fourth of 8 in handicap at Chelmsford (7f) last time. Considered.",
      "history": {
@@ -14341,8 +14341,8 @@
       "jockey_claim": null,
       "comment": "Wore hood to post, midfield, ridden over 2f out, kept on inside final furlong, soon no extra"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 7
     },
     {
@@ -14462,8 +14462,8 @@
       "jockey_claim": null,
       "comment": "Prominent, ridden and dropped to 5th 2f out, weakened"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "7th",
+     "today_pos": 7,
      "rank": 8
     }
    ]
