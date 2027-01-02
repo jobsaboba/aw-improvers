@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2027-01-02",
  "date_long": "Saturday 2 January 2027",
- "generated_at": "2027-01-02T01:12:40+00:00",
+ "generated_at": "2027-01-02T07:20:23+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Lingfield",
@@ -11,7 +11,7 @@
  ],
  "counts": {
   "races": 20,
-  "runners": 179,
+  "runners": 178,
   "flagged": 35,
   "live_plus": 10,
   "races_flagged": 15,
@@ -24,7 +24,7 @@
    "live": 8,
    "radar": 25,
    "strong": 2,
-   "thin": 114,
+   "thin": 113,
    "watch": 30
   }
  },
@@ -6643,8 +6643,10 @@
    "going": "Standard",
    "surface": "POLYTRACK",
    "verdict": "BOATSWAIN wasn't seen to best advantage when sixth to Align The Stars at Kempton last time but had really impressed when scoring there previously and is taken to bounce back in style here given the likely good gallop should see him in a much better light. Charlie Johnston's Northumberland Plate hero still rates the main danger, while Believitanducan, Level Look and Hot Fuss all need factoring in too.",
-   "runners_total": 11,
-   "non_runners": [],
+   "runners_total": 10,
+   "non_runners": [
+    "Atherstone Warrior"
+   ],
    "settled": false,
    "top_score": 18,
    "top_horse": "Believitanducan",
@@ -7407,124 +7409,6 @@
      "rank": 6
     },
     {
-     "horse": "Atherstone Warrior",
-     "slug": "atherstone-warrior",
-     "cloth": 6,
-     "draw": 3,
-     "age": 5,
-     "form": "113/207-",
-     "days": 26,
-     "status": "DOUBTFUL",
-     "doubtful": true,
-     "weight": "9-2",
-     "weight_lbs": 128,
-     "headgear": [],
-     "headgear_codes": [],
-     "official_rating": 93,
-     "jockey": "",
-     "jockey_claim": 0,
-     "trainer": "M R Hoad",
-     "odds": "20/1",
-     "odds_dec": 21.0,
-     "timeform_stars": 3,
-     "commentary": "A 2-time winner for Gary & Josh Moore in 2025. Lightly raced since but has made a solid start for his new yard, in mid-field in Doncaster's November Handicap before suffering a less-than-ideal passage when seventh of 10 at Wolverhampton (2m). Not out of it on his polytrack debut.",
-     "history": {
-      "course_distance_wins": 0,
-      "course_wins": 0,
-      "distance_wins": 0
-     },
-     "score": 7,
-     "grade": "thin",
-     "grade_label": "Thin case",
-     "flagged": false,
-     "factors": [
-      {
-       "kind": "trip",
-       "label": "Distance drop",
-       "points": 11,
-       "detail": "-0.78f today (2m 120y → 1m 7f 169y)"
-      },
-      {
-       "kind": "weight",
-       "label": "Weight carried",
-       "points": 6,
-       "detail": "9-2 today vs 9-12 last time (-10lb)"
-      },
-      {
-       "kind": "class",
-       "label": "Class / handicap mark",
-       "points": 2,
-       "detail": "OR 95 → 93 (-2)"
-      },
-      {
-       "kind": "note",
-       "label": "Never involved",
-       "points": -12,
-       "detail": "never on terms"
-      }
-     ],
-     "changes": {
-      "trip": {
-       "delta_f": -0.78,
-       "drop_f": 0.78,
-       "direction": "drop",
-       "label": "Drops 0.78f",
-       "today": "1m 7f 169y",
-       "last": "2m 120y"
-      },
-      "claim": {
-       "unavailable": true,
-       "label": "Last jockey's allowance unavailable",
-       "today": 0,
-       "last": null,
-       "delta": null
-      },
-      "weight": {
-       "today": "9-2",
-       "last": "9-12",
-       "delta_lbs": -10,
-       "label": "10lb lighter"
-      },
-      "class": {
-       "today": "2",
-       "last": "2",
-       "delta": 0,
-       "label": "Same class (Cl2)"
-      },
-      "mark": {
-       "today": 93,
-       "last": 95,
-       "delta": -2,
-       "label": "OR 93 (-2 vs last time)"
-      },
-      "flat_prev": true
-     },
-     "last_run": {
-      "date": "2026-12-07",
-      "days_ago": 26,
-      "course": "Wolverhampton",
-      "distance": "2m 120y",
-      "distance_f": 16.55,
-      "race_name": "Midnite It's Actually Pretty Good Handicap (GBBPlus Race)",
-      "class": "2",
-      "run_type": "FLAT",
-      "going": "Standard",
-      "position": 7,
-      "runners": 10,
-      "result": "7th",
-      "odds": "25/1",
-      "odds_dec": 26.0,
-      "weight": "9-12",
-      "bha": 95,
-      "jockey": "",
-      "jockey_claim": null,
-      "comment": "Raced in rear, ridden over 3f out, plugged on and minor headway inside final furlong, never on terms to challenge"
-     },
-     "today_result": "",
-     "today_pos": 0,
-     "rank": 7
-    },
-    {
      "horse": "Sheradann",
      "slug": "sheradann",
      "cloth": 9,
@@ -7656,7 +7540,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 8
+     "rank": 7
     },
     {
      "horse": "Arc Zoosve",
@@ -7756,7 +7640,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 9
+     "rank": 8
     },
     {
      "horse": "Belgravian",
@@ -7886,7 +7770,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 10
+     "rank": 9
     },
     {
      "horse": "Night Moon",
@@ -8008,7 +7892,7 @@
      },
      "today_result": "",
      "today_pos": 0,
-     "rank": 11
+     "rank": 10
     }
    ]
   },
