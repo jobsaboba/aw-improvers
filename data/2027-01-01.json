@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2027-01-01",
  "date_long": "Friday 1 January 2027",
- "generated_at": "2027-01-01T18:03:18+00:00",
+ "generated_at": "2027-01-02T01:08:05+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Newcastle",
@@ -1618,7 +1618,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "BD"
   },
   {
    "race_id": 955892,
@@ -4548,7 +4548,7 @@
     "Bintnaseefa",
     "Allaire"
    ],
-   "settled": false,
+   "settled": true,
    "top_score": 23,
    "top_horse": "Aequitas",
    "top_grade": "radar",
@@ -4687,7 +4687,7 @@
       "jockey_claim": null,
       "comment": "Towards rear, came towards near side over 2f out, chased leaders over 1f out, kept on"
      },
-     "today_result": "",
+     "today_result": "BD",
      "today_pos": 0,
      "rank": 1
     },
@@ -5075,7 +5075,7 @@
       "jockey_claim": null,
       "comment": "Keen, led, ridden over 2f out, kept on inside final furlong, soon headed, weakened inside final 110yds"
      },
-     "today_result": "",
+     "today_result": "F",
      "today_pos": 0,
      "rank": 4
     },

@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2026-12-31",
  "date_long": "Thursday 31 December 2026",
- "generated_at": "2026-12-31T16:01:34+00:00",
+ "generated_at": "2027-01-02T01:08:04+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Lingfield"
@@ -6249,7 +6249,7 @@
    "non_runners": [
     "Gallant Pioneer"
    ],
-   "settled": false,
+   "settled": true,
    "top_score": 29,
    "top_horse": "Enough Already",
    "top_grade": "radar",
@@ -6976,7 +6976,7 @@
       "jockey_claim": null,
       "comment": "Rear mid-division, plugged on, never showed"
      },
-     "today_result": "",
+     "today_result": "UR",
      "today_pos": 0,
      "rank": 6
     },
@@ -7348,7 +7348,7 @@
       "jockey_claim": null,
       "comment": "Prominent, ridden over 2f out, soon beaten, no extra inside final furlong"
      },
-     "today_result": "",
+     "today_result": "PU",
      "today_pos": 0,
      "rank": 9
     },
