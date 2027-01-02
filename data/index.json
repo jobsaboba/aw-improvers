@@ -1,8 +1,19 @@
 {
  "app": "aw-improvers",
- "generated_at": "2027-01-01T18:03:18+00:00",
- "latest": "2027-01-01",
+ "generated_at": "2027-01-02T01:12:40+00:00",
+ "latest": "2027-01-02",
  "days": [
+  {
+   "date": "2027-01-02",
+   "meetings": [
+    "Lingfield",
+    "Southwell",
+    "Wolverhampton"
+   ],
+   "races": 20,
+   "runners": 179,
+   "flagged": 35
+  },
   {
    "date": "2027-01-01",
    "meetings": [
