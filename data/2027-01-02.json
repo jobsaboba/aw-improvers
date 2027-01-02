@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2027-01-02",
  "date_long": "Saturday 2 January 2027",
- "generated_at": "2027-01-02T13:01:33+00:00",
+ "generated_at": "2027-01-02T13:31:38+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Lingfield",
@@ -1724,7 +1724,7 @@
    "score": 26,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "8/1",
+   "odds": "4/1",
    "jockey": "Jack Nicholls",
    "jockey_claim": 3,
    "trainer": "K R Burke",
@@ -1829,7 +1829,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "2nd"
   },
   {
    "race_id": 956123,
@@ -2075,7 +2075,7 @@
    "score": 25,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "6/4",
+   "odds": "13/8",
    "jockey": "S D Bowen",
    "jockey_claim": 0,
    "trainer": "R Varian",
@@ -2174,7 +2174,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "4th"
   },
   {
    "race_id": 956461,
@@ -2741,7 +2741,7 @@
    "score": 22,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "2/1",
+   "odds": "6/1",
    "jockey": "Billy Loughnane",
    "jockey_claim": 0,
    "trainer": "G Boughey",
@@ -2840,7 +2840,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "5th"
   },
   {
    "race_id": 956125,
@@ -7798,7 +7798,7 @@
    "verdict": "HAYATE looks one to follow now venturing into handicap company from a BHA mark in the low 90s having impressed in a pair of all-weather novices in recent months and is taken to bring up the hat-trick. Dowman has taken really well to all-weather racing and may not yet have reached his limit, while Queen of Christmas's pedigree is an ongoing recommendation.",
    "runners_total": 5,
    "non_runners": [],
-   "settled": false,
+   "settled": true,
    "top_score": 26,
    "top_horse": "Queen Of Christmas",
    "top_grade": "radar",
@@ -7823,8 +7823,8 @@
      "jockey": "Jack Nicholls",
      "jockey_claim": 3,
      "trainer": "K R Burke",
-     "odds": "8/1",
-     "odds_dec": 9.0,
+     "odds": "4/1",
+     "odds_dec": 5.0,
      "timeform_stars": 4,
      "commentary": "€305,000 yearling, half-sister to 3 useful winners in France. Failed to set the world alight in a trio of starts in maiden company but improved plenty to open her account on her nursery debut over C&D recently, keeping on well. This is a stronger race but her pedigree is an ongoing recommendation.",
      "history": {
@@ -7937,8 +7937,8 @@
       "jockey_claim": null,
       "comment": "Chased leader, pushed along and led well over 1f out, stayed on strongly inside final furlong, edged right last 110yds, always doing enough"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 1
     },
     {
@@ -7959,8 +7959,8 @@
      "jockey": "S D Bowen",
      "jockey_claim": 0,
      "trainer": "R Varian",
-     "odds": "6/4",
-     "odds_dec": 2.5,
+     "odds": "13/8",
+     "odds_dec": 2.625,
      "timeform_stars": 5,
      "commentary": "230,000 gns breeze-up purchase who built on his turf debut promise when comfortably dispatching 7 rivals in 6f Kempton novice in October, despite still looking decidedly green. Didn't need to improve to defy a penalty in cosy style at Southwell and there's surely better to come now handicapping.",
      "history": {
@@ -8067,8 +8067,8 @@
       "jockey_claim": null,
       "comment": "Tracked leader, ridden over 2f out, kept on well to lead over 1f out, asserted inside final furlong, ran on"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 2
     },
     {
@@ -8093,8 +8093,8 @@
      "jockey": "Billy Loughnane",
      "jockey_claim": 0,
      "trainer": "G Boughey",
-     "odds": "2/1",
-     "odds_dec": 3.0,
+     "odds": "6/1",
+     "odds_dec": 7.0,
      "timeform_stars": 4,
      "commentary": "Has taken really well to all-weather, defying a double penalty to complete a 10-day hat-trick at Chelmsford (6f) last month. Limit may not yet have been reached and he's much respected in pursuit of the 4-timer.",
      "history": {
@@ -8201,8 +8201,8 @@
       "jockey_claim": null,
       "comment": "Tracked leaders, led over 1f out, ridden and edged right inside final furlong, kept on"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 3
     },
     {
@@ -8223,8 +8223,8 @@
      "jockey": "Isobelle Chalmers",
      "jockey_claim": 7,
      "trainer": "G Boughey",
-     "odds": "12/1",
-     "odds_dec": 13.0,
+     "odds": "17/2",
+     "odds_dec": 9.5,
      "timeform_stars": 3,
      "commentary": "Took a step forward to get off the mark in 8-runner nursery here (7f) in November, going clear final 100 yds and closed down only late on. Paid for going off too hard at Southwell subsequently and it shouldn't yet be assumed he's reached his limit. Has been gelded.",
      "history": {
@@ -8331,8 +8331,8 @@
       "jockey_claim": null,
       "comment": "Led, pushed along over 2f out, headed over 1f out and dropped away tamely"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 4
     },
     {
@@ -8353,8 +8353,8 @@
      "jockey": "Finley Marsh",
      "jockey_claim": 0,
      "trainer": "R Hughes",
-     "odds": "9/2",
-     "odds_dec": 5.5,
+     "odds": "5/2",
+     "odds_dec": 3.5,
      "timeform_stars": 3,
      "commentary": "Made up into a useful and likeable juvenile, finishing fourth of 10 in Group 2 Gimcrack at York in August. Returned to that sort of level when runner-up in a listed event there on final outing in October but may find at least a couple better treated on this belated switch to handicap company.",
      "history": {
@@ -8461,8 +8461,8 @@
       "jockey_claim": null,
       "comment": "Mid-division, pushed along well over 1f out and improved, ridden and every chance in close second 1f out, held closing stages"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 5
     }
    ]
