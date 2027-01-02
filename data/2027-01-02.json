@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2027-01-02",
  "date_long": "Saturday 2 January 2027",
- "generated_at": "2027-01-02T17:01:44+00:00",
+ "generated_at": "2027-01-02T17:32:01+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Lingfield",
@@ -247,7 +247,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "2nd"
   },
   {
    "race_id": 956099,
@@ -2955,7 +2955,7 @@
    "score": 22,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "11/2",
+   "odds": "22/1",
    "jockey": "George Wood",
    "jockey_claim": 0,
    "trainer": "A Wintle",
@@ -3054,7 +3054,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "9th"
   },
   {
    "race_id": 956091,
@@ -18101,7 +18101,7 @@
    "verdict": "DREAM ILLUSION showed a lot more spark here last time and could be set to resume winning ways. Al Ghariya looks the danger.",
    "runners_total": 6,
    "non_runners": [],
-   "settled": false,
+   "settled": true,
    "top_score": 45,
    "top_horse": "Dream Illusion",
    "top_grade": "strong",
@@ -18234,8 +18234,8 @@
       "jockey_claim": null,
       "comment": "Early to post, prominent, rear of midfield, headway when not clear run 2f out, ridden and switched right approaching 1f out, kept on inside final furlong, every chance 110yds out, always held"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 1
     },
     {
@@ -18368,8 +18368,8 @@
       "jockey_claim": null,
       "comment": "Prominent on outer, pushed along well over 2f out, hung left well over 1f out and beaten"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 2
     },
     {
@@ -18502,8 +18502,8 @@
       "jockey_claim": null,
       "comment": "Soon led, headed over 3f out, weakened 2f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 3
     },
     {
@@ -18620,8 +18620,8 @@
       "jockey_claim": null,
       "comment": "Prominent, outpaced over 2f out, rallied inside final furlong, every chance towards finish, kept on"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 4
     },
     {
@@ -18748,8 +18748,8 @@
       "jockey_claim": null,
       "comment": "Took keen hold, led, ridden and pressed for lead over 2f out, edged right and headed over 1f out, weakened final 110yds"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 5
     },
     {
@@ -18888,8 +18888,8 @@
       "jockey_claim": null,
       "comment": "Held up in rear, ridden 2f out, no impression on leaders"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 6
     }
    ]
@@ -18909,7 +18909,7 @@
    "verdict": "ROY LANE is easily one of the least exposed and confirmed the promise of his stable debut when opening his account at Kempton in October. Hailing from a good sprinting family that progresses with age, he's the type to rate higher still and earns the vote now fitted with a hood. A Lott Of Kane, Mehmar and Cosmic Clarets have all been exchanging punches here in recent weeks and ought to be on the premises again, too.",
    "runners_total": 10,
    "non_runners": [],
-   "settled": false,
+   "settled": true,
    "top_score": 22,
    "top_horse": "Luna Beaux",
    "top_grade": "radar",
@@ -18934,8 +18934,8 @@
      "jockey": "George Wood",
      "jockey_claim": 0,
      "trainer": "A Wintle",
-     "odds": "11/2",
-     "odds_dec": 6.5,
+     "odds": "22/1",
+     "odds_dec": 23.0,
      "timeform_stars": 3,
      "commentary": "Dual C&D winner who is compiling a solid record here and she found only one too good for the second successive start here 18 days ago. This looks a deeper contest but another holding each-way claims.",
      "history": {
@@ -19042,8 +19042,8 @@
       "jockey_claim": null,
       "comment": "Mid-division, headway on inside over 1f out, led inside final furlong, soon headed, held by winner towards finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "9th",
+     "today_pos": 9,
      "rank": 1
     },
     {
@@ -19064,8 +19064,8 @@
      "jockey": "Callum Shepherd",
      "jockey_claim": 0,
      "trainer": "Jack Jones",
-     "odds": "4/1",
-     "odds_dec": 5.0,
+     "odds": "6/4",
+     "odds_dec": 2.5,
      "timeform_stars": 4,
      "commentary": "Made a sound start for his present yard, landing back-to-back 7f handicaps at Southwell last month. Confirmed he remains in top form when a close-up third behind Cosmic Clarets over C&D 6 days ago but that effort again highlighted he's probably better over 7f nowadays.",
      "history": {
@@ -19166,8 +19166,8 @@
       "jockey_claim": null,
       "comment": "Raced in touch with leaders, shaken up over 1f out, kept on well inside final furlong, just held close home"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 2
     },
     {
@@ -19192,8 +19192,8 @@
      "jockey": "K T O'Neill",
      "jockey_claim": 0,
      "trainer": "S Dixon",
-     "odds": "13/2",
-     "odds_dec": 7.5,
+     "odds": "5/1",
+     "odds_dec": 6.0,
      "timeform_stars": 4,
      "commentary": "Steadily eased in the weights last year and confirmed previous promise when landing back-to-back C&D handicaps last month, latterly with reopposing A Lott Of Kane and Mehmar in second/third respectively. Showed a good attitude then and respected under a penalty despite wide draw.",
      "history": {
@@ -19300,8 +19300,8 @@
       "jockey_claim": null,
       "comment": "Close up with leaders, ridden over 2f out, headway inside final furlong, led final strides, gamely"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 3
     },
     {
@@ -19326,8 +19326,8 @@
      "jockey": "Alexandra Egan",
      "jockey_claim": 5,
      "trainer": "J G M O'Shea",
-     "odds": "25/1",
-     "odds_dec": 26.0,
+     "odds": "33/1",
+     "odds_dec": 34.0,
      "timeform_stars": 2,
      "commentary": "Won over 6f at Chepstow and Ffos Las in June. Largely struggled on both turf/all-weather since and whilst he ran better than for a while under more patient tactics when sixth over 6f here 25 days ago, he wouldn't be certain to build on that here.",
      "history": {
@@ -19422,8 +19422,8 @@
       "jockey_claim": null,
       "comment": "Slowly into stride, towards rear, kept on inside final furlong, never on terms"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 4
     },
     {
@@ -19448,8 +19448,8 @@
      "jockey": "T Eaves",
      "jockey_claim": 0,
      "trainer": "A D Brown",
-     "odds": "20/1",
-     "odds_dec": 21.0,
+     "odds": "16/1",
+     "odds_dec": 17.0,
      "timeform_stars": 2,
      "commentary": "Veteran who cashed in off a career-low mark at Southwell (6f) in November. Faced a very stiff task in selling company next time prior to getting back on track when fifth at Southwell latest but others look stronger here on balance.",
      "history": {
@@ -19556,8 +19556,8 @@
       "jockey_claim": null,
       "comment": "Handy, pushed along 2f out, stayed on, not pace to challenge"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 5
     },
     {
@@ -19582,8 +19582,8 @@
      "jockey": "Kaiya Fraser",
      "jockey_claim": 0,
      "trainer": "J R Fanshawe",
-     "odds": "5/2",
-     "odds_dec": 3.5,
+     "odds": "6/1",
+     "odds_dec": 7.0,
      "timeform_stars": 5,
      "commentary": "Low-mileage son of Showcasing who is getting the hang of things now and he built on a promising stable debut second when opening his account in 12-runner handicap at Kempton (6f) in October. From a good sprinting family that progresses with age and of firm interest again with a hood applied.",
      "history": {
@@ -19696,8 +19696,8 @@
       "jockey_claim": null,
       "comment": "Awkward start and slow away, took keen hold and soon mid-division, headway 2f out, led entering final furlong, ran on"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "10th",
+     "today_pos": 10,
      "rank": 6
     },
     {
@@ -19718,8 +19718,8 @@
      "jockey": "Jack Doughty",
      "jockey_claim": 0,
      "trainer": "A W Carroll",
-     "odds": "33/1",
-     "odds_dec": 34.0,
+     "odds": "40/1",
+     "odds_dec": 41.0,
      "timeform_stars": 2,
      "commentary": "Free-going sort whose 6 career wins have all come here (2 over C&D). Below her best of late though, her finishing effort impacted by racing freely when fifth in a C&D contest 11 days ago. Eased another 1 lb ahead of this but others appeal more.",
      "history": {
@@ -19826,8 +19826,8 @@
       "jockey_claim": null,
       "comment": "Chased leaders, outpaced 2f out, no impression after"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "8th",
+     "today_pos": 8,
      "rank": 7
     },
     {
@@ -19848,8 +19848,8 @@
      "jockey": "Joey Haynes",
      "jockey_claim": 0,
      "trainer": "C Banham",
-     "odds": "7/2",
-     "odds_dec": 4.5,
+     "odds": "5/2",
+     "odds_dec": 3.5,
      "timeform_stars": 4,
      "commentary": "Gained a fourth win of 2026 over C&D in October and holding his form really well in defeat of late, the fact he was a little lit up early arguably the difference between victory and defeat when neck second behind Cosmic Clarets here 6 days ago. Obvious claims again.",
      "history": {
@@ -19944,8 +19944,8 @@
       "jockey_claim": null,
       "comment": "Led, headed but remained prominent after 1f, ridden over 1f out, soon led, headed towards finish, no extra"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 8
     },
     {
@@ -19966,8 +19966,8 @@
      "jockey": "William Carson",
      "jockey_claim": 0,
      "trainer": "C Banham",
-     "odds": "33/1",
-     "odds_dec": 34.0,
+     "odds": "100/1",
+     "odds_dec": 101.0,
      "timeform_stars": 3,
      "commentary": "Reacted well to the refitting of blinkers this summer, scoring twice including over C&D. No better than mid-field in handful of starts since but shaped as if he'd strip fitter for last month's Lingfield sixth over this trip. Worth noting if the market speaks in his favour. Headgear discarded.",
      "history": {
@@ -20062,8 +20062,8 @@
       "jockey_claim": null,
       "comment": "Rear mid-division, pushed along 2f out, plugged on, never involved"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "7th",
+     "today_pos": 7,
      "rank": 9
     },
     {
@@ -20090,8 +20090,8 @@
      "jockey": "L Morris",
      "jockey_claim": 0,
      "trainer": "A W Carroll",
-     "odds": "14/1",
-     "odds_dec": 15.0,
+     "odds": "28/1",
+     "odds_dec": 29.0,
      "timeform_stars": 3,
      "commentary": "Successful at Ripon (6f) in July and ran well to make the frame on next 3 starts on turf. Exploits have been mixed since but he found himself left poorly placed under change of tactics when staying on for fourth over C&D 25 days ago. No forlorn hope from a handy draw.",
      "history": {
@@ -20192,8 +20192,8 @@
       "jockey_claim": null,
       "comment": "Towards rear, headway from 1f out, went never nearer fourth well inside final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 10
     }
    ]
