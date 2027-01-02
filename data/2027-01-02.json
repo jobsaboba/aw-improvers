@@ -2,7 +2,7 @@
  "app": "aw-improvers",
  "date": "2027-01-02",
  "date_long": "Saturday 2 January 2027",
- "generated_at": "2027-01-02T15:01:47+00:00",
+ "generated_at": "2027-01-02T15:31:47+00:00",
  "source": "Sporting Life racecards via racing-scripts cache",
  "meetings": [
   "Lingfield",
@@ -1046,7 +1046,7 @@
    "score": 28,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "25/1",
+   "odds": "22/1",
    "jockey": "Jack Nicholls",
    "jockey_claim": 3,
    "trainer": "Ian Williams",
@@ -1139,7 +1139,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "7th"
   },
   {
    "race_id": 956125,
@@ -1153,7 +1153,7 @@
    "score": 28,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "4/1",
+   "odds": "5/2",
    "jockey": "Marco Ghiani",
    "jockey_claim": 0,
    "trainer": "M Botti",
@@ -1258,7 +1258,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "2nd"
   },
   {
    "race_id": 956103,
@@ -1611,7 +1611,7 @@
    "score": 27,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "7/1",
+   "odds": "12/1",
    "jockey": "Laura Pearson",
    "jockey_claim": 0,
    "trainer": "Gihan Arnolda",
@@ -1710,7 +1710,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "10th"
   },
   {
    "race_id": 956121,
@@ -2854,7 +2854,7 @@
    "score": 22,
    "grade": "radar",
    "grade_label": "On the radar",
-   "odds": "10/1",
+   "odds": "22/1",
    "jockey": "Pierre-Louis Jamin",
    "jockey_claim": 0,
    "trainer": "A W Carroll",
@@ -2941,7 +2941,7 @@
     },
     "flat_prev": true
    },
-   "today_result": ""
+   "today_result": "5th"
   },
   {
    "race_id": 956104,
@@ -14483,7 +14483,7 @@
    "verdict": "WAR HAWK showed a good turn of foot to complete a hat-trick over C&D last month and could prove the answer in this cracking handicap. The handily-weighted Wyld Bill rates a big threat though on the back of a first win for Gihan Arnolda at Chelmsford, while in-form duo McMurray and Roi De Coeur can both go well too. 2025 victor The Glen Rovers completes the shortlist.",
    "runners_total": 10,
    "non_runners": [],
-   "settled": false,
+   "settled": true,
    "top_score": 28,
    "top_horse": "Parlando",
    "top_grade": "radar",
@@ -14512,8 +14512,8 @@
      "jockey": "Jack Nicholls",
      "jockey_claim": 3,
      "trainer": "Ian Williams",
-     "odds": "25/1",
-     "odds_dec": 26.0,
+     "odds": "22/1",
+     "odds_dec": 23.0,
      "timeform_stars": 3,
      "commentary": "Scored at Chester in July and proved consistent after, not seen to ideal effect when sixth of 7 in handicap at Wolverhampton (1½m) 7 days ago. Visor replaces usual cheekpieces here.",
      "history": {
@@ -14614,8 +14614,8 @@
       "jockey_claim": null,
       "comment": "Held up towards rear, dropped to last before halfway, rallied when ridden over 1f out, some headway inside final furlong, kept on"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "7th",
+     "today_pos": 7,
      "rank": 1
     },
     {
@@ -14636,8 +14636,8 @@
      "jockey": "Marco Ghiani",
      "jockey_claim": 0,
      "trainer": "M Botti",
-     "odds": "4/1",
-     "odds_dec": 5.0,
+     "odds": "5/2",
+     "odds_dec": 3.5,
      "timeform_stars": 3,
      "commentary": "Progressive and likeable sort who completed a hat-trick in 11-runner handicap at Newcastle (1¼m) 28 days ago. Up 4 lb and seen to ideal effect there but he still needs considering.",
      "history": {
@@ -14750,8 +14750,8 @@
       "jockey_claim": null,
       "comment": "Always led, led, ridden to assert 2f out, ran on gamely from over 1f out"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "2nd",
+     "today_pos": 2,
      "rank": 2
     },
     {
@@ -14776,8 +14776,8 @@
      "jockey": "Laura Pearson",
      "jockey_claim": 0,
      "trainer": "Gihan Arnolda",
-     "odds": "7/1",
-     "odds_dec": 8.0,
+     "odds": "12/1",
+     "odds_dec": 13.0,
      "timeform_stars": 4,
      "commentary": "Multiple all-weather scorer (including over C&D) for Denis Quinn. Gained a first win for current yard in 5-runner handicap at Chelmsford City (1¼m) 30 days ago by 1¾ lengths from Parlando. Weighted to go well again nudged up 2 lb.",
      "history": {
@@ -14884,8 +14884,8 @@
       "jockey_claim": null,
       "comment": "Chased leaders, challenged over 2f out, led over 1f out, kept on well inside final furlong"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "10th",
+     "today_pos": 10,
      "rank": 3
     },
     {
@@ -14910,8 +14910,8 @@
      "jockey": "Pierre-Louis Jamin",
      "jockey_claim": 0,
      "trainer": "A W Carroll",
-     "odds": "10/1",
-     "odds_dec": 11.0,
+     "odds": "22/1",
+     "odds_dec": 23.0,
      "timeform_stars": 3,
      "commentary": "Sole success in 2026 came over C&D in April but largely acquitted himself well after, signing off for Daniel & Claire Kubler when making the frame for the seventh consecutive start at Kempton (11f) 38 days ago. Much respected for new yard.",
      "history": {
@@ -15006,8 +15006,8 @@
       "jockey_claim": null,
       "comment": "In rear, pushed along and headway 2f out, ridden and switched right over 1f out, ran on inside final furlong, nearest finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "5th",
+     "today_pos": 5,
      "rank": 4
     },
     {
@@ -15032,8 +15032,8 @@
      "jockey": "Billy Loughnane",
      "jockey_claim": 0,
      "trainer": "G Boughey",
-     "odds": "3/1",
-     "odds_dec": 4.0,
+     "odds": "9/2",
+     "odds_dec": 5.5,
      "timeform_stars": 4,
      "commentary": "Completed a 4-timer at Chester (7.5f) in May. Lightly raced since but posted an excellent second of 6 in first-time cheekpieces (retained) in 6-runner handicap at Wolverhampton (9.5f) 7 days ago. Very much one to consider on polytrack debut.",
      "history": {
@@ -15134,8 +15134,8 @@
       "jockey_claim": null,
       "comment": "Midfield, travelled strongly and took second 2f out, pestered winner and briefly led inside final furlong, headed but still every chance inside final 110yds, no extra towards finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "4th",
+     "today_pos": 4,
      "rank": 5
     },
     {
@@ -15156,8 +15156,8 @@
      "jockey": "Charlie Tucker",
      "jockey_claim": 7,
      "trainer": "A M Balding",
-     "odds": "12/1",
-     "odds_dec": 13.0,
+     "odds": "14/1",
+     "odds_dec": 15.0,
      "timeform_stars": 3,
      "commentary": "Landed Group 2 Jockey Club at Newmarket last May. Well held in good company all 4 runs subsequently, though still shaped as if in need of the run when sixth of 8 in handicap at Newmarket (1½m, good to firm) 8 months ago. Needs to hit the ground running on his polytrack debut.",
      "history": {
@@ -15264,8 +15264,8 @@
       "jockey_claim": null,
       "comment": "Prominent, ridden 3f out, lost position 2f out, soon faded"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "8th",
+     "today_pos": 8,
      "rank": 6
     },
     {
@@ -15290,8 +15290,8 @@
      "jockey": "Harry Davies",
      "jockey_claim": 0,
      "trainer": "S Crisford",
-     "odds": "7/2",
-     "odds_dec": 4.5,
+     "odds": "5/2",
+     "odds_dec": 3.5,
      "timeform_stars": 5,
      "commentary": "Ended 2026 on the up and completed a hat-trick in 6-runner handicap over C&D 19 days ago, doing well to come from last in a sprint finish. Up 4 lb but remains one to be interested in.",
      "history": {
@@ -15398,8 +15398,8 @@
       "jockey_claim": null,
       "comment": "Midfield, pushed along and headway 2f out, ridden and outpaced over 1f out, stayed on well inside final furlong, hung left and bumped rival last 110yds, led near finish"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "3rd",
+     "today_pos": 3,
      "rank": 7
     },
     {
@@ -15420,8 +15420,8 @@
      "jockey": "S D Bowen",
      "jockey_claim": 0,
      "trainer": "L Wadham",
-     "odds": "20/1",
-     "odds_dec": 21.0,
+     "odds": "33/1",
+     "odds_dec": 34.0,
      "timeform_stars": 3,
      "commentary": "Fine servant who landed the Easter Classic at Newcastle on Good Friday. Off since a poor run at Sandown (1¼m, soft) in August but took this in 2025 and can't be totally dismissed.",
      "history": {
@@ -15516,8 +15516,8 @@
       "jockey_claim": null,
       "comment": "Always behind"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "6th",
+     "today_pos": 6,
      "rank": 8
     },
     {
@@ -15624,8 +15624,8 @@
       "jockey_claim": null,
       "comment": ""
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "1st",
+     "today_pos": 1,
      "rank": 9
     },
     {
@@ -15646,8 +15646,8 @@
      "jockey": "Jason Watson",
      "jockey_claim": 0,
      "trainer": "J G Portman",
-     "odds": "16/1",
-     "odds_dec": 17.0,
+     "odds": "11/1",
+     "odds_dec": 12.0,
      "timeform_stars": 3,
      "commentary": "Failed to win last year but he's proved largely consistent on all-weather. Rare below-par effort in handicap at Chelmsford last time but he's the sort to bounce back.",
      "history": {
@@ -15736,8 +15736,8 @@
       "jockey_claim": null,
       "comment": "Held up towards rear, ridden 2f out, kept on, no impression on leaders"
      },
-     "today_result": "",
-     "today_pos": 0,
+     "today_result": "9th",
+     "today_pos": 9,
      "rank": 10
     }
    ]
